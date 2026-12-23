@@ -3,7 +3,7 @@
  "fecha": "2026-12-23",
  "hora": "14:00",
  "tipo": "placa",
- "publicada": false,
+ "publicada": true,
  "titulo": "Rusia y Ucrania, a horas de su primera tregua navideña",
  "bajada": "El jueves 24 empieza la primera de tres pausas de 48 horas. Kiev quiere extenderlas; el Kremlin dice que por ahora son tres.",
  "etiqueta": "Diplomacia, Rusia y Ucrania",
@@ -90,5 +90,6 @@
    "medio": "Meduza",
    "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
   }
- ]
+ ],
+ "instagram": "https://www.instagram.com/p/DhSXbOfDBF8/"
 }
