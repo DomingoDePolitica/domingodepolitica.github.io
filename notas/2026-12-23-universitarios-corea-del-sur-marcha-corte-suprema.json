@@ -3,7 +3,7 @@
  "fecha": "2026-12-23",
  "hora": "16:30",
  "tipo": "placa",
- "publicada": false,
+ "publicada": true,
  "titulo": "Universitarios de Corea del Sur marchan contra el juicio político al presidente de la Corte Suprema",
  "bajada": "Convocaron estudiantes de unas 30 universidades. El caso ya está en manos de la Corte Constitucional.",
  "etiqueta": "Justicia, Corea del Sur",
@@ -121,5 +121,6 @@
    "medio": "SBS News",
    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008897635"
   }
- ]
+ ],
+ "instagram": "https://www.instagram.com/p/DhSXcdDDPHS/"
 }
