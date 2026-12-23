@@ -3,7 +3,7 @@
  "fecha": "2026-12-11",
  "hora": "19:30",
  "titulo": "Perú: el canciller Carlos Espá se salva de la censura en el Congreso",
- "bajada": "La Cámara de Diputados rechazó este viernes la moción contra el canciller: 50 votos a favor, 55 en contra y 1 abstención. Hacían falta 66 para censurarlo, así que la moción pasó al archivo y Espá sigue en el cargo.",
+ "bajada": "La oposición decía tener los votos, pero en el recinto le faltaron 16. El canciller sigue en el cargo con el respaldo de Keiko Fujimori.",
  "etiqueta": "Política, Perú",
  "secciones": [
   "politica"
@@ -11,10 +11,9 @@
  "regiones": [
   "latam"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "La Cámara de Diputados rechazó este viernes la moción contra el canciller: 50 votos a favor, 55 en contra y 1 abstención. Hacían falta 66 para censurarlo, así que la moción pasó al archivo y Espá sigue en el cargo."
+   "p": "La Cámara de Diputados de Perú rechazó el viernes 11 de diciembre la moción de censura contra el canciller Carlos Espá. Hubo 50 votos a favor, 55 en contra y una abstención. Como hacían falta 66, la moción pasó al archivo. Si se aprobaba, Espá tenía que renunciar."
   },
   {
    "g": "barras",
@@ -23,35 +22,77 @@
    "items": [
     {
      "n": "Hacían falta",
-     "v": 66
+     "v": 66,
+     "t": "66"
     },
     {
      "n": "A favor",
      "v": 50,
+     "t": "50",
      "d": true
     },
     {
      "n": "En contra",
-     "v": 55
+     "v": 55,
+     "t": "55"
     },
     {
      "n": "Abstención",
-     "v": 1
+     "v": 1,
+     "t": "1"
     }
    ],
    "fuente": "Andina"
   },
   {
-   "p": "La impulsaron cuatro bancadas de oposición (Partido del Buen Gobierno, Juntos por el Perú, Ahora Nación y Obras). Le cuestionaban las fallas técnicas en la misa del papa León XIV en Lima y la adhesión de Perú al Escudo de las Américas, la alianza contra el crimen transnacional impulsada por Estados Unidos."
+   "h": "Por qué lo cuestionaban"
+  },
+  {
+   "p": "La moción la presentaron cuatro bancadas de oposición: Juntos por el Perú, Partido del Buen Gobierno, Obras y Ahora Nación. Le reprochaban dos cosas:"
+  },
+  {
+   "li": "Las fallas técnicas en la última misa del papa León XIV en Lima."
+  },
+  {
+   "li": "La adhesión de Perú al Escudo de las Américas, la alianza contra el crimen transnacional que impulsa Estados Unidos."
+  },
+  {
+   "h": "Una mayoría que no apareció"
+  },
+  {
+   "p": "En la previa, esas bancadas aseguraban reunir 74 votos. La votación estaba prevista para el jueves y se postergó un día. Cuando llegó el momento, 24 de esos apoyos no se tradujeron en votos."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Dos días de definición",
+   "items": [
+    {
+     "f": "10 de diciembre",
+     "t": "Diputados debate la moción y posterga la votación."
+    },
+    {
+     "f": "11 de diciembre",
+     "t": "La censura se rechaza y va al archivo."
+    }
+   ],
+   "fuente": "Andina, La República y EFE"
   },
   {
    "p": "La presidenta Keiko Fujimori y el jefe del gabinete, Luis Galarreta, respaldaron públicamente al canciller."
   }
  ],
- "pregunta": "¿Cómo creés que sigue el debate sobre el Escudo de las Américas en Perú?",
  "fuentes": [
   {
-   "medio": "Andina · Caretas, 11 de diciembre de 2026"
+   "medio": "La República",
+   "url": "https://larepublica.pe/politica/2026/12/10/censura-de-carlos-espa-en-vivo-camara-de-diputados-debate-mocion-por-fallas-en-misa-papal-y-politica-exterior-hnews-457569"
+  },
+  {
+   "medio": "El Comercio",
+   "url": "https://elcomercio.pe/politica/mocion-de-censura-a-carlos-espa-que-bancadas-respaldan-su-salida-de-la-cancilleria-noticia/"
+  },
+  {
+   "medio": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/11/la-camara-de-diputados-de-peru-posterga-para-el-viernes-la-votacion-de-censura-al-canciller-espa/"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg0azKwBxnZ/",
@@ -60,5 +101,20 @@
   "paises": [
    "PER"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "50",
+   "texto": "votos a favor de la censura"
+  },
+  {
+   "valor": "66",
+   "texto": "hacían falta para aprobarla"
+  },
+  {
+   "valor": "74",
+   "texto": "decían sumar las bancadas que la impulsaban"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

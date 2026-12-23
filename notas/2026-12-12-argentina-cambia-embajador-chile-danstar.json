@@ -3,7 +3,7 @@
  "fecha": "2026-12-12",
  "hora": "12:30",
  "titulo": "Argentina cambia a su embajador en Chile en plena tensión por el Danstar",
- "bajada": "El Gobierno de Javier Milei ordenó el regreso de Jorge Faurie a Buenos Aires.",
+ "bajada": "Jorge Faurie vuelve a Buenos Aires mientras los dos países discuten si un carguero chileno puede navegar hasta las Islas Malvinas sin permiso argentino.",
  "etiqueta": "Diplomacia, Argentina y Chile",
  "secciones": [
   "geopolitica"
@@ -11,19 +11,60 @@
  "regiones": [
   "latam"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El Gobierno de Javier Milei ordenó el regreso de Jorge Faurie a Buenos Aires. La Casa Rosada dice que no es una señal contra Chile, pero llega en medio de la disputa por el Danstar, un carguero chileno que quiere abrir una ruta entre Punta Arenas y las Malvinas."
+   "p": "El gobierno de Javier Milei ordenó el regreso de Jorge Faurie, su embajador en Chile. La Casa Rosada dice que no es una señal contra el país vecino, pero la decisión llega en plena disputa por el Danstar, un carguero de bandera chilena que quiere unir Punta Arenas con las Islas Malvinas."
   },
   {
-   "p": "Argentina exige un permiso previo por el decreto 256/2010 y evalúa sanciones contra la naviera. Chile, tras reunir a su Consejo de excancilleres, descartó pedirlo y defiende la libre navegación. Milei dice que las cancillerías negocian un protocolo."
+   "h": "El fondo de la discusión"
+  },
+  {
+   "p": "La ruta comercial se reactivaría después de más de quince años. Las posiciones son opuestas:"
+  },
+  {
+   "li": "Argentina exige un permiso previo, según el decreto 256/2010, y evalúa sanciones contra la naviera."
+  },
+  {
+   "li": "Chile, después de reunir a su Consejo de excancilleres, descartó pedirlo y defiende la libre navegación. Su canciller, Francisco Pérez Mackenna, dijo que ningún barco necesita autorización para navegar desde y hacia el estrecho de Magallanes."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo creció la tensión",
+   "items": [
+    {
+     "f": "12 de diciembre",
+     "t": "Faurie confirma que será reemplazado."
+    },
+    {
+     "f": "18 de diciembre",
+     "t": "Se suspende una cumbre de integración energética entre los dos países, según La Tercera."
+    }
+   ],
+   "fuente": "EFE, AFP, La Tercera y MercoPress"
+  },
+  {
+   "h": "Qué viene"
+  },
+  {
+   "p": "Milei dijo que las cancillerías negocian un protocolo. Los dos gobiernos sostienen que la relación sigue siendo buena."
   }
  ],
- "pregunta": "¿Cómo creés que debería resolverse esta disputa?",
  "fuentes": [
   {
-   "medio": "BioBioChile, Infobae y La Prensa Austral"
+   "medio": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/12/embajador-argentino-en-chile-confirma-que-sera-remplazado-en-medio-de-tension-por-malvinas/"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-retira-a-su-embajador-en-chile-en-medio-de-la-disputa-maritima-por-las-islas-malvinas/"
+  },
+  {
+   "medio": "France 24 (AFP)",
+   "url": "https://www.france24.com/es/minuto-a-minuto/20261214-el-embajador-de-argentina-en-chile-confirma-su-salida-cuando-aumentan-las-tensiones-por-el-estrecho-de-magallanes"
+  },
+  {
+   "medio": "Emol",
+   "url": "https://www.emol.com/noticias/Nacional/2026/12/16/1220027/analistas-caso-danstar-tension-argentina.html"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg2WID9hr1f/",
@@ -33,5 +74,20 @@
    "ARG",
    "CHL"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "256/2010",
+   "texto": "es el decreto argentino en discusión"
+  },
+  {
+   "valor": "15 años",
+   "texto": "hacía que la ruta no funcionaba, al menos"
+  },
+  {
+   "valor": "18/12",
+   "texto": "era la cumbre energética que se suspendió"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

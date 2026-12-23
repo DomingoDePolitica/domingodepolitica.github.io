@@ -1,0 +1,133 @@
+{
+ "slug": "gasto-militar-2025-estados-unidos-ranking-sipri",
+ "fecha": "2026-12-22",
+ "hora": "11:30",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhPytZkDTlj/",
+ "titulo": "Estados Unidos gasta en defensa casi lo mismo que los siete países que le siguen juntos",
+ "bajada": "El gasto militar mundial creció por undécimo año seguido y llegó a un récord, aunque el de Estados Unidos bajó.",
+ "etiqueta": "Defensa, Mundo",
+ "secciones": [
+  "geopolitica",
+  "economia"
+ ],
+ "regiones": [
+  "eeuu",
+  "europa",
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "USA"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "US$ 954.000 M",
+   "texto": "gastó Estados Unidos en 2025"
+  },
+  {
+   "valor": "US$ 2,9 billones",
+   "texto": "fue el gasto mundial, un récord"
+  },
+  {
+   "valor": "2,5 %",
+   "texto": "de la economía mundial va a gasto militar"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Estados Unidos destinó 954.000 millones de dólares a sus fuerzas armadas en 2025, según el instituto sueco SIPRI. Los siete países que le siguen suman unos 988.000 millones."
+  },
+  {
+   "g": "barras",
+   "titulo": "Una distancia enorme con el resto",
+   "sub": "Gasto militar en 2025, en miles de millones de dólares",
+   "items": [
+    {
+     "n": "Estados Unidos",
+     "v": 954,
+     "t": "954",
+     "d": true
+    },
+    {
+     "n": "China (e)",
+     "v": 336,
+     "t": "336"
+    },
+    {
+     "n": "Rusia (e)",
+     "v": 190,
+     "t": "190"
+    },
+    {
+     "n": "Alemania",
+     "v": 114,
+     "t": "114"
+    },
+    {
+     "n": "India",
+     "v": 92.1,
+     "t": "92,1"
+    },
+    {
+     "n": "Reino Unido",
+     "v": 89,
+     "t": "89"
+    },
+    {
+     "n": "Ucrania (e)",
+     "v": 84.1,
+     "t": "84,1"
+    },
+    {
+     "n": "Arabia Saudita (e)",
+     "v": 83.2,
+     "t": "83,2"
+    }
+   ],
+   "fuente": "SIPRI, abril de 2026. (e) = estimación"
+  },
+  {
+   "g": "puntos",
+   "n": 33,
+   "titulo": "Un tercio del total",
+   "grande": "33 de cada 100",
+   "texto": "dólares que el mundo gasta en defensa los pone Estados Unidos.",
+   "fuente": "SIPRI, 2025"
+  },
+  {
+   "h": "Bajó en Estados Unidos, subió en el resto"
+  },
+  {
+   "p": "El gasto estadounidense cayó 7,5 % respecto de 2024, sobre todo porque ese año no se aprobó nueva ayuda militar para Ucrania. Sin contar a Estados Unidos, el gasto del resto del mundo creció 9,2 %."
+  },
+  {
+   "p": "SIPRI advierte que la baja puede durar poco: lo aprobado por el Congreso para 2026 ya supera el billón de dólares."
+  },
+  {
+   "h": "Ucrania, el caso extremo"
+  },
+  {
+   "p": "Es el país que más gasta en relación con su tamaño: el equivalente al 40 % de su economía. En Rusia, la proporción es del 7,5 %."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "SIPRI",
+   "titulo": "Trends in World Military Expenditure, 2025",
+   "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf"
+  },
+  {
+   "medio": "SIPRI",
+   "titulo": "Yearbook 2026: gasto militar",
+   "url": "https://www.sipri.org/yearbook/2026/05"
+  },
+  {
+   "medio": "Al-Ahram (AFP)",
+   "titulo": "Global military spending surges on insecurity: Report",
+   "url": "https://english.ahram.org.eg/News/566769.aspx"
+  }
+ ]
+}

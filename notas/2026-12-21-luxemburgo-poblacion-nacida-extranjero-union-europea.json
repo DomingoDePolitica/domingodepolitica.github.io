@@ -1,0 +1,151 @@
+{
+ "slug": "luxemburgo-poblacion-nacida-extranjero-union-europea",
+ "fecha": "2026-12-21",
+ "hora": "11:30",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhNNuq7GLlc/",
+ "titulo": "En Luxemburgo, uno de cada dos vecinos nació en otro país",
+ "bajada": "Es la proporción más alta de la Unión Europea. En cantidad de personas, el primer lugar es de Alemania.",
+ "etiqueta": "Migración, Unión Europea",
+ "secciones": [
+  "sociedad"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "region": "europa"
+ },
+ "datos": [
+  {
+   "valor": "51,5 %",
+   "texto": "de los residentes de Luxemburgo nació en el extranjero"
+  },
+  {
+   "valor": "46,7 M",
+   "texto": "de personas en la UE nacieron fuera del bloque"
+  },
+  {
+   "valor": "10,4 %",
+   "texto": "de la población de la UE representan"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Más de la mitad de los habitantes de Luxemburgo nació en otro país: el 51,5 %, según los datos de Eurostat al 1 de enero de 2025. Le siguen dos islas del Mediterráneo, Malta y Chipre."
+  },
+  {
+   "g": "barras",
+   "titulo": "Los países chicos encabezan la lista",
+   "sub": "Residentes nacidos en el extranjero, en % de la población (1 de enero de 2025)",
+   "items": [
+    {
+     "n": "Luxemburgo",
+     "v": 51.5,
+     "t": "51,5 %",
+     "d": true
+    },
+    {
+     "n": "Malta",
+     "v": 32,
+     "t": "32 %"
+    },
+    {
+     "n": "Chipre",
+     "v": 27.6,
+     "t": "27,6 %"
+    },
+    {
+     "n": "Irlanda",
+     "v": 23.3,
+     "t": "23,3 %"
+    },
+    {
+     "n": "Austria",
+     "v": 22.5,
+     "t": "22,5 %"
+    },
+    {
+     "n": "Suecia",
+     "v": 20.8,
+     "t": "20,8 %"
+    },
+    {
+     "n": "Alemania",
+     "v": 20.5,
+     "t": "20,5 %"
+    },
+    {
+     "n": "España",
+     "v": 19.3,
+     "t": "19,3 %"
+    }
+   ],
+   "fuente": "Eurostat"
+  },
+  {
+   "h": "En cantidad, la historia es otra"
+  },
+  {
+   "p": "Si se cuentan personas y no porcentajes, los primeros son los países más poblados."
+  },
+  {
+   "g": "barras",
+   "titulo": "Alemania tiene la mayor cantidad",
+   "sub": "Residentes nacidos en el extranjero, en millones (1 de enero de 2025)",
+   "items": [
+    {
+     "n": "Alemania",
+     "v": 17.2,
+     "t": "17,2 M",
+     "d": true
+    },
+    {
+     "n": "Francia",
+     "v": 9.6,
+     "t": "9,6 M"
+    },
+    {
+     "n": "España",
+     "v": 9.5,
+     "t": "9,5 M"
+    },
+    {
+     "n": "Italia",
+     "v": 6.9,
+     "t": "6,9 M"
+    }
+   ],
+   "fuente": "Eurostat"
+  },
+  {
+   "h": "El otro extremo"
+  },
+  {
+   "p": "En Polonia, Rumania, Bulgaria y Eslovaquia, los nacidos en el extranjero son menos del 5 % de la población."
+  },
+  {
+   "h": "El debate en Europa"
+  },
+  {
+   "p": "En toda la Unión, 46,7 millones de personas nacieron fuera del bloque, 1,9 millones más que un año antes. En Portugal, el gobierno acaba de presentar un Plan Nacional de Integración, con cursos, un piloto de controles médicos previos a la llegada y un programa de retorno voluntario."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "SigmaLive (datos de Eurostat)",
+   "titulo": "Cyprus ranks third in EU for foreign-born population share",
+   "url": "https://en.sigmalive.com/cyprus-ranks-third-in-eu-for-foreign-born-population-share/"
+  },
+  {
+   "medio": "Comisión Europea",
+   "titulo": "Statistics on migration to Europe",
+   "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/migration-statistics-eu_en?prefLang=el"
+  },
+  {
+   "medio": "Euronews",
+   "url": "https://euronews.com/2026/12/18/portugal-unveils-national-integration-plan-for-migrants-with-medical-tests-and-voluntary-r"
+  }
+ ]
+}

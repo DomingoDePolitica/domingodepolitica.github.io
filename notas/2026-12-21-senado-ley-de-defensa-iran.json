@@ -3,7 +3,7 @@
  "fecha": "2026-12-21",
  "hora": "19:30",
  "titulo": "La guerra con Irán le frena a EE. UU. su ley de defensa",
- "bajada": "El Senado votó 56 a 42 para avanzar con la ley de defensa, de más de 1 billón de dólares, pero necesitaba 60 votos. El Congreso la aprobaba todos los años desde 1961.",
+ "bajada": "El proyecto necesitaba 60 votos y tuvo 56. Los demócratas querían sumar un límite a las operaciones militares contra Irán.",
  "etiqueta": "Congreso, Estados Unidos",
  "secciones": [
   "politica",
@@ -13,10 +13,9 @@
   "eeuu",
   "medio"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El Senado votó 56 a 42 para avanzar con la ley de defensa, de más de 1 billón de dólares, pero necesitaba 60 votos. El Congreso la aprobaba todos los años desde 1961."
+   "p": "El Senado de Estados Unidos no logró avanzar con la ley anual de defensa, de más de 1 billón de dólares. Tuvo 56 votos a favor y 42 en contra, pero necesitaba 60. El Congreso la aprobaba todos los años desde 1961."
   },
   {
    "g": "hemiciclo",
@@ -42,16 +41,58 @@
    "fuente": "CBS News"
   },
   {
-   "p": "Los demócratas pedían sumar un límite a las operaciones militares ofensivas contra Irán, con una enmienda de Tammy Duckworth y Tim Kaine. Trump había advertido que vetaría una ley con esas restricciones."
+   "h": "El motivo es Irán"
   },
   {
-   "p": "El 3 de enero los demócratas toman el control de las dos cámaras y el proyecto puede volver. Sin esta ley, el Pentágono no se queda sin fondos."
+   "p": "Los demócratas pedían incluir una enmienda de Tammy Duckworth y Tim Kaine, senadores de su partido, para limitar las operaciones militares ofensivas contra Irán. Trump había advertido que vetaría una ley con esas restricciones."
+  },
+  {
+   "h": "Ya venía trabada"
+  },
+  {
+   "p": "En la Cámara de Representantes el proyecto también había tropezado, por diferencias entre los propios republicanos."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Tres tropiezos en dos semanas",
+   "items": [
+    {
+     "f": "10 de diciembre",
+     "t": "La Cámara de Representantes rechaza una votación de procedimiento, 197 a 224."
+    },
+    {
+     "f": "15 de diciembre",
+     "t": "Vuelve a fracasar en la Cámara, 212 a 216."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "El Senado no llega a los 60 votos."
+    },
+    {
+     "f": "3 de enero de 2027",
+     "t": "Asume el nuevo Congreso, con mayoría demócrata en las dos cámaras."
+    }
+   ],
+   "fuente": "The Hill, Yahoo News y CBS News"
+  },
+  {
+   "h": "Qué pasa ahora"
+  },
+  {
+   "p": "El proyecto puede volver con el nuevo Congreso. Sin esta ley, el Pentágono no se queda sin fondos: el dinero se aprueba por otra vía."
   }
  ],
- "pregunta": "¿El Congreso debería poder ponerle límites a una guerra?",
  "fuentes": [
   {
-   "medio": "CBS News · Reuters · The Defense Post"
+   "medio": "The Hill",
+   "url": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/"
+  },
+  {
+   "medio": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/house-again-fails-advance-crucial-001351626.html"
+  },
+  {
+   "medio": "CBS News"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhOLWcuh_oD/",
@@ -62,5 +103,20 @@
     38.89
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "56 a 42",
+   "texto": "fue la votación en el Senado"
+  },
+  {
+   "valor": "60",
+   "texto": "votos hacían falta para avanzar"
+  },
+  {
+   "valor": "1961",
+   "texto": "es el año desde el que se aprobaba sin falta"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

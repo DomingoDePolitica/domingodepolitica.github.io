@@ -2,8 +2,8 @@
  "slug": "g20-miami-doral-trump",
  "fecha": "2026-12-14",
  "hora": "12:30",
- "titulo": "El G20 se reúne en el club de golf de Trump: ausencias, agenda y Xi",
- "bajada": "Las mayores economías del mundo se reúnen hoy y mañana en Doral, cerca de Miami.",
+ "titulo": "El G20 en el club de golf de Trump: ausencias, agenda y una declaración sin Brasil",
+ "bajada": "La cumbre se hizo el 14 y 15 de diciembre en Doral, cerca de Miami. Sudáfrica no fue invitada, Putin no viajó y Brasil no firmó el documento final.",
  "etiqueta": "Cumbre, G20",
  "secciones": [
   "geopolitica",
@@ -12,22 +12,55 @@
  "regiones": [
   "eeuu"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "Las mayores economías del mundo se reúnen hoy y mañana en Doral, cerca de Miami. Es la primera cumbre del G20 en Estados Unidos desde 2009: 19 países, la Unión Europea y la Unión Africana, con cerca del 85 % de la economía mundial."
+   "p": "Las mayores economías del mundo se reunieron el 14 y 15 de diciembre en Doral, en un club de golf de Donald Trump cerca de Miami. Fue la primera cumbre del G20 en Estados Unidos desde 2009."
   },
   {
-   "p": "Sudáfrica, miembro fundador, no fue invitada. Putin no viajó: Rusia está representada por su canciller, Serguéi Lavrov, y Trump dijo que Putin se sumaría por video. Ucrania tampoco fue invitada."
+   "g": "puntos",
+   "n": 85,
+   "titulo": "El peso del G20",
+   "grande": "85 de cada 100",
+   "texto": "dólares que produce la economía mundial salen de los miembros del grupo (cifra aproximada).",
+   "fuente": "Al Jazeera"
   },
   {
-   "p": "La agenda de la Casa Blanca: menos regulaciones, más energía e innovación tecnológica. El martes, Trump cena con Xi Jinping. Todavía no está claro si habrá una declaración final firmada por todos."
+   "h": "Quiénes faltaron"
+  },
+  {
+   "li": "Sudáfrica, miembro fundador, no fue invitada."
+  },
+  {
+   "li": "Vladímir Putin no viajó: Rusia estuvo representada por su canciller, Serguéi Lavrov."
+  },
+  {
+   "li": "Ucrania pidió participar y tampoco fue invitada."
+  },
+  {
+   "h": "Qué se discutió"
+  },
+  {
+   "p": "La Casa Blanca propuso una agenda con menos regulaciones, más energía e innovación tecnológica. Trump también cenó con el presidente chino, Xi Jinping, que habló de un diálogo entre los dos países sobre inteligencia artificial."
+  },
+  {
+   "h": "Cómo terminó"
+  },
+  {
+   "p": "Hubo declaración final, pero Brasil fue el único país que no la firmó. Luiz Inácio Lula da Silva la calificó de \"inoperante\". México y Canadá se fueron sin un acuerdo para bajar los aranceles de Estados Unidos sobre autos, acero y aluminio."
   }
  ],
- "pregunta": "¿Qué debería salir de esta cumbre?",
  "fuentes": [
   {
-   "medio": "Al Jazeera, \"Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion\" (13/12/2026)"
+   "medio": "Al Jazeera",
+   "titulo": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion"
+  },
+  {
+   "medio": "SBT News",
+   "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-critica-trump-mas-nega-antagonismo-nao-reconheceu-nossa-vitoria"
+  },
+  {
+   "medio": "Mexico News Daily",
+   "url": "https://mexiconewsdaily.com/news/sheinbaum-g20-agenda-trump-meeting/"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg7f9R6zNAV/",
@@ -42,5 +75,20 @@
     25.82
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "19",
+   "texto": "países integran el grupo, con la UE y la Unión Africana"
+  },
+  {
+   "valor": "2009",
+   "texto": "fue la última cumbre del G20 en Estados Unidos"
+  },
+  {
+   "valor": "1",
+   "texto": "país no firmó la declaración: Brasil"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

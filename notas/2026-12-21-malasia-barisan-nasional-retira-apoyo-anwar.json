@@ -1,0 +1,91 @@
+{
+ "slug": "malasia-barisan-nasional-retira-apoyo-anwar",
+ "fecha": "2026-12-21",
+ "hora": "09:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhNNs6lj9rC/",
+ "titulo": "El socio clave le soltó la mano a Anwar en Malasia",
+ "bajada": "Barisan Nasional retira a sus ministros y pide disolver el Parlamento. El primer ministro conserva una mayoría ajustada.",
+ "etiqueta": "Política, Malasia",
+ "secciones": [
+  "politica"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "MYS"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "2/3",
+   "texto": "del Parlamento pierde Anwar, la mayoría para reformar la Constitución"
+  },
+  {
+   "valor": "Feb. 2028",
+   "texto": "es el límite para hacer elecciones"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Barisan Nasional, la alianza que incluye al histórico partido UMNO, anunció que retira a todos sus ministros del gobierno de unidad de Malasia y le quita el apoyo al primer ministro, Anwar Ibrahim."
+  },
+  {
+   "p": "Su líder, Ahmad Zahid Hamidi, dijo que perdió la confianza en Anwar y que el Parlamento debería disolverse."
+  },
+  {
+   "h": "Qué le queda a Anwar"
+  },
+  {
+   "p": "Mantiene una mayoría simple, aunque ajustada. Lo que pierde son los dos tercios de las bancas, que necesitaba para aprobar cambios en la Constitución."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "La crisis, en fechas",
+   "items": [
+    {
+     "f": "Mediados de diciembre de 2026",
+     "t": "Un aliado de Anwar, Gabungan Parti Sarawak, arrasa en la elección de Sarawak."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "Barisan Nasional anuncia su salida del gobierno."
+    },
+    {
+     "f": "Febrero de 2028",
+     "t": "Vence el plazo para las elecciones generales, si no se adelantan."
+    }
+   ],
+   "fuente": "CNBC, AsiaOne y Bernama"
+  },
+  {
+   "h": "Quién pasa a ser decisivo"
+  },
+  {
+   "p": "Con la salida de Barisan Nasional, crece el peso de los partidos de los estados de Borneo. Gabungan Parti Sarawak, socio del gobierno federal, ganó al menos 76 de las 82 bancas de la asamblea de Sarawak."
+  },
+  {
+   "h": "Qué viene"
+  },
+  {
+   "p": "La pregunta es si Anwar puede gobernar con ese margen o si va a tener que adelantar las elecciones."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html"
+  },
+  {
+   "medio": "AsiaOne",
+   "url": "https://www.asiaone.com/malaysia/key-bloc-malaysias-ruling-alliance-pulls-support-pm-anwar"
+  },
+  {
+   "medio": "Bernama",
+   "url": "https://bernama.com/en/news.php?id=2641797"
+  }
+ ]
+}

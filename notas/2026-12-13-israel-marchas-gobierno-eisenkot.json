@@ -3,7 +3,7 @@
  "fecha": "2026-12-13",
  "hora": "12:30",
  "titulo": "Israel se divide en las calles tras la salida de Netanyahu",
- "bajada": "El Parlamento aprobó el gobierno de Gadi Eisenkot por 58 votos contra 50, con 11 abstenciones de partidos árabes. Es un gobierno en minoría: no llega a los 61 escaños de los 120.",
+ "bajada": "Gadi Eisenkot reemplazó a Benjamín Netanyahu con un gobierno en minoría. Dos días después, oficialistas y opositores marcharon en Tel Aviv.",
  "etiqueta": "Política, Israel",
  "secciones": [
   "politica"
@@ -11,19 +11,64 @@
  "regiones": [
   "medio"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El Parlamento aprobó el gobierno de Gadi Eisenkot por 58 votos contra 50, con 11 abstenciones de partidos árabes. Es un gobierno en minoría: no llega a los 61 escaños de los 120."
+   "p": "El Parlamento israelí aprobó el 10 de diciembre el gobierno de Gadi Eisenkot, exjefe del Ejército. Benjamín Netanyahu dejó el cargo después de más de seis semanas de negociaciones, que empezaron tras las elecciones de octubre."
   },
   {
-   "p": "El sábado hubo marchas rivales en Tel Aviv. En la opositora, convocada por Netanyahu, cientos de manifestantes cortaron la autopista Ayalon y la policía usó cañones de agua y gases. Itamar Ben Gvir, líder de Poder Judío, fue alcanzado por el agua y llamó a derribar al gobierno. Eisenkot prometió sanar las divisiones del país."
+   "g": "hemiciclo",
+   "titulo": "Un gobierno que no llega a la mayoría",
+   "sub": "Votación en la Knéset, 120 bancas",
+   "partes": [
+    {
+     "n": "A favor",
+     "v": 58
+    },
+    {
+     "n": "En contra",
+     "v": 50
+    },
+    {
+     "n": "Abstenciones y ausentes",
+     "v": 12
+    }
+   ],
+   "total": 120,
+   "centro": "58",
+   "pie": "mayoría: 61",
+   "fuente": "Al Jazeera y The Times of Israel"
+  },
+  {
+   "p": "Es un gobierno en minoría: ganó 58 a 50 gracias a las abstenciones, sobre todo de partidos árabes. Para cada ley va a necesitar apoyos externos."
+  },
+  {
+   "h": "Dos marchas el mismo día"
+  },
+  {
+   "p": "El sábado 12 de diciembre hubo movilizaciones rivales en Tel Aviv. En la opositora, convocada por Netanyahu, cientos de personas cortaron la autopista Ayalon y la policía las dispersó con cañones de agua y gases."
+  },
+  {
+   "p": "Itamar Ben Gvir, líder del partido Poder Judío, fue alcanzado por el agua y llamó a hacer caer al gobierno. Eisenkot prometió sanar las divisiones del país."
+  },
+  {
+   "h": "Cómo sigue"
+  },
+  {
+   "p": "El primer desafío es sostenerse sin mayoría propia. En lo externo, el nuevo gobierno busca recomponer la relación con Europa: el canciller francés, Jean-Noël Barrot, viajó a Jerusalén y se reunió con su par israelí, Yair Lapid."
   }
  ],
- "pregunta": "¿Qué futuro le ves al nuevo gobierno de Israel?",
  "fuentes": [
   {
-   "medio": "Al Jazeera, France 24 y Anadolu"
+   "medio": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
+  },
+  {
+   "medio": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
+  },
+  {
+   "medio": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/temas-del-dia-de-internacional-del-domingo-20-de-diciembre-1200-gmt/"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg46smpBWWt/",
@@ -32,5 +77,20 @@
   "paises": [
    "ISR"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "58",
+   "texto": "votos tuvo el nuevo gobierno"
+  },
+  {
+   "valor": "61",
+   "texto": "es la mayoría en un Parlamento de 120"
+  },
+  {
+   "valor": "15.º",
+   "texto": "primer ministro del país es Eisenkot"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

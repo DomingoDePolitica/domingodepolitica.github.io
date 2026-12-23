@@ -3,7 +3,7 @@
  "fecha": "2026-12-16",
  "hora": "12:30",
  "titulo": "Rusia y Ucrania hacen el mayor canje de prisioneros de la guerra",
- "bajada": "El intercambio se hace en Gómel, Bielorrusia, cerca de la frontera con Ucrania. Según Estados Unidos, son 3.404 prisioneros de guerra: 1.702 de cada lado. Moscú y Kiev todavía no confirmaron la cifra final.",
+ "bajada": "El intercambio se hizo en Bielorrusia con mediación de Estados Unidos. Las partes también acordaron tres treguas por las fiestas.",
  "etiqueta": "Guerra, Rusia y Ucrania",
  "secciones": [
   "geopolitica"
@@ -11,22 +11,76 @@
  "regiones": [
   "europa"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El intercambio se hace en Gómel, Bielorrusia, cerca de la frontera con Ucrania. Según Estados Unidos, son 3.404 prisioneros de guerra: 1.702 de cada lado. Moscú y Kiev todavía no confirmaron la cifra final."
+   "p": "Rusia y Ucrania hicieron el 15 y 16 de diciembre el mayor canje de prisioneros desde que empezó la guerra. Fue en Gómel, Bielorrusia, cerca de la frontera ucraniana."
   },
   {
-   "p": "El martes cada país liberó a 500 personas y este miércoles empezó la segunda etapa. El acuerdo salió de las conversaciones de noviembre en Abu Dabi, y los enviados estadounidenses Steve Witkoff y Jared Kushner viajaron para seguirlo."
+   "g": "columnas",
+   "titulo": "El canje se hizo en dos etapas",
+   "sub": "Prisioneros liberados por cada país, según el acuerdo",
+   "items": [
+    {
+     "n": "Primer día",
+     "v": 500,
+     "t": "500"
+    },
+    {
+     "n": "Total acordado",
+     "v": 1702,
+     "t": "1.702",
+     "d": true
+    }
+   ],
+   "fuente": "AP y France 24"
   },
   {
-   "p": "Las partes acordaron tres treguas por las fiestas, pero siguen lejos de un acuerdo sobre el territorio. Durante la primera etapa, un ataque con misiles dejó al menos siete muertos en Kiev, según autoridades ucranianas."
+   "p": "El martes 15 cada país liberó a 500 personas y el miércoles empezó la segunda etapa. El total, 3.404 prisioneros de guerra, es la cifra que informó Estados Unidos."
+  },
+  {
+   "h": "Cómo se llegó al acuerdo"
+  },
+  {
+   "p": "Salió de las conversaciones de noviembre en Abu Dabi. Los enviados estadounidenses Steve Witkoff y Jared Kushner viajaron para seguir el intercambio. Volodímir Zelenski dijo después que espera el regreso de otros 700 prisioneros durante las fiestas."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Las tres treguas",
+   "items": [
+    {
+     "f": "24 al 26 de diciembre",
+     "t": "Primera pausa de 48 horas."
+    },
+    {
+     "f": "31 de diciembre al 2 de enero",
+     "t": "Segunda pausa."
+    },
+    {
+     "f": "6 al 8 de enero",
+     "t": "Tercera pausa, por la Navidad ortodoxa."
+    }
+   ],
+   "fuente": "Meduza, Al Jazeera e Infobae"
+  },
+  {
+   "h": "Lo que sigue lejos"
+  },
+  {
+   "p": "No hay acuerdo sobre el territorio. Y durante la primera etapa del canje continuaron las acciones militares: autoridades ucranianas informaron víctimas por un ataque con misiles sobre Kiev."
   }
  ],
- "pregunta": "¿Qué tiene que pasar para que este tipo de acuerdos lleve a la paz?",
  "fuentes": [
   {
-   "medio": "Reuters, AP y Euronews · 15 y 16 de diciembre de 2026"
+   "medio": "France 24",
+   "url": "https://www.france24.com/en/live-news/20261216-russian-strikes-on-kyiv-kill-seven-as-prisoner-exchange-in-belarus-underway"
+  },
+  {
+   "medio": "The Boston Globe (AP)",
+   "url": "https://www.bostonglobe.com/2026/12/16/world/russia-ukraine-war/"
+  },
+  {
+   "medio": "Kyiv Independent",
+   "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhAp7fBBcw7/",
@@ -40,5 +94,20 @@
     52.44
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "3.404",
+   "texto": "prisioneros, según Estados Unidos"
+  },
+  {
+   "valor": "1.702",
+   "texto": "de cada lado"
+  },
+  {
+   "valor": "3",
+   "texto": "treguas acordadas para las fiestas"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

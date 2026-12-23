@@ -1,0 +1,137 @@
+{
+ "slug": "lanzamientos-orbitales-2025-estados-unidos-china",
+ "fecha": "2026-12-20",
+ "hora": "11:30",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhKpazBHxZV/",
+ "titulo": "Estados Unidos lanzó más cohetes que todo el resto del mundo junto",
+ "bajada": "En 2025 hizo 193 lanzamientos al espacio, casi seis de cada diez. Una sola empresa, SpaceX, explica la mayor parte.",
+ "etiqueta": "Espacio, Mundo",
+ "secciones": [
+  "ciencia"
+ ],
+ "regiones": [
+  "eeuu",
+  "asia",
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "USA"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "193",
+   "texto": "lanzamientos orbitales hizo EE. UU. en 2025"
+  },
+  {
+   "valor": "165",
+   "texto": "fueron del cohete Falcon 9, de SpaceX"
+  },
+  {
+   "valor": "25 %",
+   "texto": "más lanzamientos que en 2024 en todo el mundo"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Los lanzadores de Estados Unidos hicieron 193 vuelos orbitales en 2025, el 59 % del total mundial, según la consultora BryceTech. China quedó segunda, con 93, y Rusia, muy lejos, con 17."
+  },
+  {
+   "g": "barras",
+   "titulo": "Dos países hacen casi todo",
+   "sub": "Lanzamientos orbitales en 2025",
+   "items": [
+    {
+     "n": "Estados Unidos",
+     "v": 193,
+     "t": "193",
+     "d": true
+    },
+    {
+     "n": "China",
+     "v": 93,
+     "t": "93"
+    },
+    {
+     "n": "Rusia",
+     "v": 17,
+     "t": "17"
+    },
+    {
+     "n": "Europa",
+     "v": 8,
+     "t": "8"
+    },
+    {
+     "n": "India",
+     "v": 5,
+     "t": "5"
+    },
+    {
+     "n": "Japón",
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "fuente": "BryceTech y Aviation Week"
+  },
+  {
+   "h": "El peso de SpaceX"
+  },
+  {
+   "p": "La empresa de Elon Musk lanzó 165 veces su cohete Falcon 9. Ella sola superó a toda China. La mayoría de esos vuelos, 123, fueron para poner en órbita satélites de su propia red de internet, Starlink."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Un récord detrás de otro",
+   "sub": "Lanzamientos orbitales en todo el mundo",
+   "items": [
+    {
+     "n": "2023",
+     "v": 221,
+     "t": "221"
+    },
+    {
+     "n": "2024",
+     "v": 259,
+     "t": "259"
+    },
+    {
+     "n": "2025",
+     "v": 324,
+     "t": "324",
+     "d": true
+    }
+   ],
+   "fuente": "SpaceNews"
+  },
+  {
+   "h": "Lo que pasó después"
+  },
+  {
+   "p": "El 22 de diciembre de 2026, SpaceX completó otro hito: en el vuelo 16 de Starship recuperó por primera vez las dos partes de un cohete orbital. La torre de lanzamiento, en Texas, atrapó al propulsor y, 22 horas más tarde, a la nave."
+  },
+  {
+   "p": "Los totales cambian un poco según quién cuente, porque algunos incluyen vuelos que no llegaron a la órbita prevista."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "BryceTech",
+   "titulo": "Orbital Launches 2025",
+   "url": "https://www.brycetech.com/reports/report-documents/global-orbital-activity-2025/BryceTech_Orbital_Launches_2025.pdf"
+  },
+  {
+   "medio": "Aviation Week",
+   "titulo": "SpaceOps: Global Orbital Launch Rate Jumped 25% In 2025",
+   "url": "https://aviationweek.com/space/launch-vehicles-propulsion/spaceops-global-orbital-launch-rate-jumped-25-2025"
+  },
+  {
+   "medio": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
+  }
+ ]
+}

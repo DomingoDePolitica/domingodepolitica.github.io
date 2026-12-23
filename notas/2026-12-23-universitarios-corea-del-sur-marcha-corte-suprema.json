@@ -1,0 +1,125 @@
+{
+ "slug": "universitarios-corea-del-sur-marcha-corte-suprema",
+ "fecha": "2026-12-23",
+ "hora": "16:30",
+ "tipo": "placa",
+ "publicada": false,
+ "titulo": "Universitarios de Corea del Sur marchan contra el juicio político al presidente de la Corte Suprema",
+ "bajada": "Convocaron estudiantes de unas 30 universidades. El caso ya está en manos de la Corte Constitucional.",
+ "etiqueta": "Justicia, Corea del Sur",
+ "secciones": [
+  "justicia",
+  "politica"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "mapa": {
+  "puntos": [
+   [
+    126.94,
+    37.55
+   ]
+  ]
+ },
+ "datos": [
+  {
+   "valor": "30",
+   "texto": "universidades convocaron, aproximadamente"
+  },
+  {
+   "valor": "180",
+   "texto": "días tiene la Corte Constitucional para decidir"
+  },
+  {
+   "valor": "1.ª",
+   "texto": "vez que un jefe de la Corte va a juicio político"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Estudiantes de unas 30 universidades de Corea del Sur convocaron para el 23 de diciembre una marcha en Seúl, desde Sinchon hasta la Asamblea Nacional. Protestan contra el juicio político a Cho Hee-dae, presidente de la Corte Suprema."
+  },
+  {
+   "h": "Qué rechazan"
+  },
+  {
+   "p": "Consideran que el proceso amenaza la independencia de la Justicia. Antes se habían pronunciado en el mismo sentido jueces y organizaciones civiles. El oficialismo sostiene que Cho tiene que responder por su actuación durante la ley marcial de 2024."
+  },
+  {
+   "g": "barras",
+   "titulo": "Así votó el Parlamento",
+   "sub": "Votos sobre el juicio político, 10 de diciembre de 2026",
+   "items": [
+    {
+     "n": "A favor",
+     "v": 169,
+     "t": "169",
+     "d": true
+    },
+    {
+     "n": "En contra",
+     "v": 4,
+     "t": "4"
+    },
+    {
+     "n": "Abstenciones",
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "n": "Nulos",
+     "v": 4,
+     "t": "4"
+    }
+   ],
+   "fuente": "SBS News y The Korea Herald"
+  },
+  {
+   "p": "La oposición no participó de la votación."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "La protesta creció en dos semanas",
+   "items": [
+    {
+     "f": "10 de diciembre",
+     "t": "El Parlamento aprueba el juicio político."
+    },
+    {
+     "f": "13 de diciembre",
+     "t": "Se movilizan estudiantes de 15 universidades."
+    },
+    {
+     "f": "17 de diciembre",
+     "t": "La Corte Constitucional empieza a deliberar."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "La convocatoria llega a unas 30 universidades."
+    }
+   ],
+   "fuente": "The Korea Herald y Kyunghyang Shinmun"
+  },
+  {
+   "h": "Qué viene"
+  },
+  {
+   "p": "La Corte Constitucional tiene hasta 180 días. Para destituir a Cho hacen falta seis de sus nueve jueces."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Kyunghyang Shinmun",
+   "url": "https://www.khan.co.kr/en/article/202612202330007"
+  },
+  {
+   "medio": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10967479"
+  },
+  {
+   "medio": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008897635"
+  }
+ ]
+}

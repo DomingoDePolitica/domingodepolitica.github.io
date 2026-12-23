@@ -1,0 +1,100 @@
+{
+ "slug": "china-asia-central-comercio-kazajistan",
+ "fecha": "2026-12-20",
+ "hora": "14:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhKpcWlgFbU/",
+ "titulo": "Kazajistán es el gran socio de China en Asia Central",
+ "bajada": "Concentra casi la mitad de un comercio que llegó a un récord en 2025. Pekín reunió a los cinco cancilleres de la región para preparar una cumbre.",
+ "etiqueta": "Comercio, Asia Central",
+ "secciones": [
+  "economia",
+  "geopolitica"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "KAZ",
+   "KGZ",
+   "UZB",
+   "TJK",
+   "TKM"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "US$ 106.300 M",
+   "texto": "fue el comercio de China con la región en 2025"
+  },
+  {
+   "valor": "US$ 48.600 M",
+   "texto": "fueron con Kazajistán"
+  },
+  {
+   "valor": "5",
+   "texto": "países forman Asia Central"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El comercio de China con los cinco países de Asia Central llegó a un récord de 106.300 millones de dólares en 2025, según las aduanas chinas. Kazajistán concentró 48.600 millones, casi la mitad."
+  },
+  {
+   "g": "barras",
+   "titulo": "Kazajistán pesa como los demás juntos",
+   "sub": "Comercio con China en 2025, en miles de millones de dólares",
+   "items": [
+    {
+     "n": "Kazajistán",
+     "v": 48.6,
+     "t": "48,6",
+     "d": true
+    },
+    {
+     "n": "Kirguistán",
+     "v": 27.2,
+     "t": "27,2"
+    },
+    {
+     "n": "Uzbekistán",
+     "v": 16.2,
+     "t": "16,2"
+    },
+    {
+     "n": "Tayikistán y Turkmenistán",
+     "v": 14.3,
+     "t": "14,3"
+    }
+   ],
+   "fuente": "Administración General de Aduanas de China"
+  },
+  {
+   "p": "La cifra de Tayikistán y Turkmenistán es la diferencia entre el total de la región y los otros tres países."
+  },
+  {
+   "h": "La reunión de Quanzhou"
+  },
+  {
+   "p": "El canciller chino, Wang Yi, recibió el 20 y 21 de diciembre a sus pares de Kazajistán, Kirguistán, Tayikistán, Uzbekistán y Turkmenistán. El encuentro sirvió para preparar la tercera cumbre entre China y Asia Central."
+  },
+  {
+   "h": "Una región disputada"
+  },
+  {
+   "p": "Asia Central queda entre China, Rusia, Irán y Afganistán, y varias potencias compiten por ella. Días antes, Kazajistán y Uzbekistán habían firmado con Estados Unidos la ampliación de la \"Ruta Trump\", un corredor que conecta la zona con Turquía sin pasar por Rusia ni por Irán."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "The Times of Central Asia",
+   "url": "https://timesca.com/central-asia-trade-with-china-tops-record-100-billion-in-2025/"
+  },
+  {
+   "medio": "Cancillería de China",
+   "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261217_12081628.html"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "burnham-vivienda-social-thatcher-reino-unido",
+ "fecha": "2026-12-20",
+ "hora": "16:30",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhKpd5ijDWO/",
+ "titulo": "Burnham va contra la herencia de Thatcher en vivienda",
+ "bajada": "El primer ministro británico anunció el mayor plan de vivienda social en 40 años. Busca revertir la venta masiva de casas públicas de los años 80.",
+ "etiqueta": "Vivienda, Reino Unido",
+ "secciones": [
+  "politica",
+  "economia"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "GBR"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "£ 60.000 M",
+   "texto": "tendrá el fondo"
+  },
+  {
+   "valor": "6,2 M",
+   "texto": "creció la población de Inglaterra en 15 años"
+  },
+  {
+   "valor": "214.000",
+   "texto": "viviendas municipales se perdieron en ese tiempo"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El primer ministro del Reino Unido, Andy Burnham, anunció un fondo de 60.000 millones de libras para construir viviendas sociales. Según el Gobierno, es el plan más grande de este tipo en 40 años."
+  },
+  {
+   "h": "Qué quiere revertir"
+  },
+  {
+   "p": "En los años 80, el gobierno de Margaret Thatcher lanzó el \"Right to Buy\", el derecho a comprar: los inquilinos de casas públicas podían quedarse con ellas a un precio rebajado. Muchas familias se hicieron propietarias, pero el Estado se quedó con menos viviendas para alquilar."
+  },
+  {
+   "h": "Los números del Gobierno"
+  },
+  {
+   "li": "La población de Inglaterra creció 6,2 millones en 15 años."
+  },
+  {
+   "li": "En el mismo período se perdieron 214.000 viviendas municipales."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cuatro décadas de vivienda pública",
+   "items": [
+    {
+     "f": "Años 80",
+     "t": "Thatcher impulsa la venta de casas públicas a sus inquilinos."
+    },
+    {
+     "f": "Últimos 15 años",
+     "t": "Inglaterra suma 6,2 millones de habitantes y pierde 214.000 viviendas municipales."
+    },
+    {
+     "f": "17 de diciembre de 2026",
+     "t": "Burnham anuncia el fondo de 60.000 millones de libras."
+    }
+   ],
+   "fuente": "Gobierno del Reino Unido y LBC"
+  },
+  {
+   "h": "La discusión de fondo"
+  },
+  {
+   "p": "Quienes defienden el \"Right to Buy\" destacan que permitió a muchos trabajadores tener casa propia. Quienes lo critican sostienen que esas viviendas no se repusieron y que eso empujó los alquileres hacia arriba."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Gobierno del Reino Unido",
+   "url": "https://www.gov.uk/government/news/pm-announces-60bn-fund-for-biggest-council-house-building-revolution-in-40-years-17-december-2026"
+  },
+  {
+   "medio": "LBC",
+   "url": "https://www.lbc.co.uk/article/burnham-council-house-fund-5Hjdpbb_2/"
+  }
+ ]
+}

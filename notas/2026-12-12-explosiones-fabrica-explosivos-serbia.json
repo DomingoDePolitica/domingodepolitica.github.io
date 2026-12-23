@@ -2,8 +2,8 @@
  "slug": "explosiones-fabrica-explosivos-serbia",
  "fecha": "2026-12-12",
  "hora": "19:30",
- "titulo": "Serbia: explosiones destruyen una fábrica de explosivos y dejan al menos 11 muertos",
- "bajada": "Una serie de detonaciones arrasó de madrugada la planta Prva Iskra, en Barič, a unos 29 km de Belgrado. Según el gobierno serbio, más de 1.700 personas pidieron atención en hospitales. Las cifras son preliminares.",
+ "titulo": "Serbia: explosiones destruyen una fábrica de explosivos cerca de Belgrado",
+ "bajada": "Las autoridades elevaron a 20 la cifra de muertos por las explosiones de Barič. La causa sigue en investigación y Rusia negó tener relación con el hecho.",
  "etiqueta": "Tragedia, Serbia",
  "secciones": [
   "sociedad"
@@ -11,22 +11,70 @@
  "regiones": [
   "europa"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "Una serie de detonaciones arrasó de madrugada la planta Prva Iskra, en Barič, a unos 29 km de Belgrado. Según el gobierno serbio, más de 1.700 personas pidieron atención en hospitales. Las cifras son preliminares."
+   "p": "Una serie de detonaciones destruyó en la madrugada del 12 de diciembre la planta Prva Iskra, en Barič, a unos 30 kilómetros de Belgrado. El primer balance hablaba de 11 muertos; el 22 de diciembre, las autoridades serbias informaron que ya eran 20."
   },
   {
-   "p": "Las autoridades evacuaron Barič, de unos 6.000 habitantes, y pidieron no tomar el agua de la zona. La causa se investiga: el ministro de Defensa, Bratislav Gašić, dijo que no se descarta ninguna hipótesis, incluido un sabotaje."
+   "p": "Más de 1.700 personas pidieron atención en hospitales. Barič, de unos 6.000 habitantes, fue evacuada, y se pidió no tomar el agua de la zona. El gobierno decretó tres días de duelo nacional."
   },
   {
-   "p": "El gobierno decretó tres días de duelo nacional, del 13 al 15 de diciembre."
+   "g": "tiempo",
+   "titulo": "Lo que se sabe hasta ahora",
+   "items": [
+    {
+     "f": "12 de diciembre",
+     "t": "Más de diez detonaciones destruyen la planta después de un incendio."
+    },
+    {
+     "f": "13 al 15 de diciembre",
+     "t": "Duelo nacional en Serbia."
+    },
+    {
+     "f": "20 de diciembre",
+     "t": "The New York Times publica que la inteligencia de Estados Unidos sospecha de Rusia."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "Moscú rechaza la acusación. Llega una delegación de Eurojust."
+    },
+    {
+     "f": "22 de diciembre",
+     "t": "El balance oficial sube a 20 muertos."
+    }
+   ],
+   "fuente": "AP, Euronews, Al Jazeera y Swissinfo"
+  },
+  {
+   "h": "La investigación"
+  },
+  {
+   "p": "La causa no está confirmada. El gobierno serbio no descarta ninguna hipótesis, incluido un sabotaje, y pidió ayuda internacional."
+  },
+  {
+   "p": "Según The New York Times, funcionarios de Estados Unidos creen que la inteligencia militar rusa estuvo detrás. Es una versión de inteligencia, no una conclusión oficial. Rusia la negó y se ofreció a participar en la investigación."
+  },
+  {
+   "h": "Por qué importa la planta"
+  },
+  {
+   "p": "Prva Iskra era una de las pocas instalaciones europeas capaces de producir TNT y abastecía a fabricantes de munición de Serbia y de otros países del continente."
   }
  ],
- "pregunta": "¿Qué debería pasar con las fábricas de explosivos cerca de zonas habitadas?",
  "fuentes": [
   {
-   "medio": "Associated Press · Euronews · Kurir (12/12/2026)"
+   "medio": "Al Jazeera",
+   "titulo": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "url": "https://aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
+  },
+  {
+   "medio": "El Imparcial",
+   "titulo": "Serbia recurre a expertos extranjeros para investigar la explosión de una fábrica de explosivos",
+   "url": "https://www.elimparcial.com/mundo/2026/12/21/serbia-recurre-a-expertos-extranjeros-para-investigar-la-explosion-de-una-fabrica-de-explosivos-que-dejo-16-muertos-y-mas-de-mil-700-heridos/"
+  },
+  {
+   "medio": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg2_gz1qU1O/",
@@ -35,5 +83,20 @@
   "paises": [
    "SRB"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "30 km",
+   "texto": "separan a la planta de Belgrado, aproximadamente"
+  },
+  {
+   "valor": "1.700",
+   "texto": "personas pidieron atención médica, al menos"
+  },
+  {
+   "valor": "6.000",
+   "texto": "habitantes tiene Barič, que fue evacuada"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

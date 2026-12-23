@@ -1,0 +1,121 @@
+{
+ "slug": "inflacion-argentina-brasil-chile-mexico-noviembre",
+ "fecha": "2026-12-18",
+ "hora": "14:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhFfcw3ibax/",
+ "titulo": "Argentina baja su inflación, pero sigue muy lejos de sus vecinos",
+ "bajada": "Noviembre dejó el dato mensual más bajo del año. En Brasil, Chile, México, Colombia y Perú, en cambio, los precios se aceleran.",
+ "etiqueta": "Inflación, América Latina",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "ARG"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "31,9 %",
+   "texto": "es la inflación anual de Argentina"
+  },
+  {
+   "valor": "1,5 %",
+   "texto": "fue la de noviembre, la más baja de 2026"
+  },
+  {
+   "valor": "4,82 %",
+   "texto": "es la de Brasil, por encima de su meta"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "La inflación anual de Argentina bajó al 31,9 % en noviembre, desde el 33,1 % de octubre. En el mes, los precios subieron 1,5 %, el registro más bajo de 2026, según el INDEC. Vivienda y servicios lideraron las subas."
+  },
+  {
+   "g": "barras",
+   "titulo": "Argentina baja, pero desde muy arriba",
+   "sub": "Inflación de los últimos 12 meses, en % (noviembre de 2026)",
+   "items": [
+    {
+     "n": "Argentina",
+     "v": 31.9,
+     "t": "31,9 %",
+     "d": true
+    },
+    {
+     "n": "Bolivia",
+     "v": 7.83,
+     "t": "7,83 %"
+    },
+    {
+     "n": "Colombia",
+     "v": 6.62,
+     "t": "6,62 %"
+    },
+    {
+     "n": "Perú",
+     "v": 6.27,
+     "t": "6,27 %"
+    },
+    {
+     "n": "Uruguay",
+     "v": 5.04,
+     "t": "5,04 %"
+    },
+    {
+     "n": "Brasil",
+     "v": 4.82,
+     "t": "4,82 %"
+    },
+    {
+     "n": "Chile",
+     "v": 4.8,
+     "t": "4,8 %"
+    },
+    {
+     "n": "México",
+     "v": 3.88,
+     "t": "3,88 %"
+    }
+   ],
+   "fuente": "Institutos de estadística de cada país, vía Bloomberg Línea"
+  },
+  {
+   "h": "La región va en la dirección contraria"
+  },
+  {
+   "p": "En la mayoría de las economías grandes de América Latina, la inflación sube, empujada por los combustibles. Brasil pasó de 4,63 % a 4,82 %; Chile, de 4,5 % a 4,8 %, y México, de 3,75 % a 3,88 %."
+  },
+  {
+   "p": "Brasil, Chile, Colombia y Perú ya superan el límite que se fijaron sus bancos centrales. México todavía está dentro del rango."
+  },
+  {
+   "h": "El caso aparte"
+  },
+  {
+   "p": "Venezuela tiene la inflación más alta de la región: 307 % anual. Aun así, es menos de la mitad del pico de mayo, que fue de 649,5 %. No está en el gráfico porque taparía la diferencia entre los demás."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "Así cerró la inflación de noviembre 2026 en América Latina, de México a Argentina",
+   "url": "https://bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+  },
+  {
+   "medio": "Emol",
+   "titulo": "IPC de noviembre sube más de lo esperado e inflación anual llega a 4,8%",
+   "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219261/ipc-noviembre-2026.html"
+  },
+  {
+   "medio": "El Doce",
+   "url": "https://eldoce.tv/politica/2026/12/15/la-inflacion-fue-del-15-en-noviembre-y-alcanzo-el-nivel-mas-bajo-de-2026/"
+  }
+ ]
+}

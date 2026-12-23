@@ -3,7 +3,7 @@
  "fecha": "2026-12-18",
  "hora": "12:30",
  "titulo": "Irán dice que 4 petroleros explotaron en Ormuz y anuncia una \"nueva fase\" de control",
- "bajada": "Según la Guardia Revolucionaria, los buques chocaron con minas al usar rutas no autorizadas al este del estrecho, y algunos iban con escolta aérea de EE. UU.",
+ "bajada": "La Guardia Revolucionaria dice que los barcos chocaron con minas fuera de las rutas autorizadas. Estados Unidos rechaza esa versión.",
  "etiqueta": "Ormuz, Irán",
  "secciones": [
   "geopolitica",
@@ -12,22 +12,62 @@
  "regiones": [
   "medio"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "Según la Guardia Revolucionaria, los buques chocaron con minas al usar rutas no autorizadas al este del estrecho, y algunos iban con escolta aérea de EE. UU. También advirtió que vigilará más de cerca los trasbordos de crudo entre barcos."
+   "p": "Irán afirmó que cuatro petroleros explotaron en el estrecho de Ormuz al chocar con minas. Según la Guardia Revolucionaria, usaban rutas no autorizadas al este del paso y algunos iban con escolta aérea de Estados Unidos. El cuerpo militar habló de una \"nueva fase\" de control del tránsito."
   },
   {
-   "p": "Fuentes de seguridad marítima contaron al menos seis petroleros atacados en dos días, en Ormuz, frente a Fuyaira (Emiratos) y junto a Basora (Irak): la mayor ola desde que empezó la guerra, en febrero. EE. UU., que bloquea el petróleo iraní, rechaza la versión de las minas y dice que los canales principales están despejados."
+   "g": "puntos",
+   "n": 20,
+   "titulo": "Por qué importa Ormuz",
+   "grande": "20 de cada 100",
+   "texto": "barriles de petróleo que consume el mundo pasan por este estrecho (cifra aproximada).",
+   "fuente": "Reuters"
   },
   {
-   "p": "Por Ormuz pasa cerca de una quinta parte del petróleo del mundo."
+   "h": "La otra versión"
+  },
+  {
+   "p": "Fuentes de seguridad marítima contaron al menos seis petroleros atacados en dos días: en Ormuz, frente a Fuyaira, en Emiratos, y junto a Basora, en Irak. Es la mayor ola desde el comienzo de la guerra. Estados Unidos, que bloquea el petróleo iraní, rechazó la versión de las minas y dijo que los canales principales están despejados."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Una semana de incidentes",
+   "items": [
+    {
+     "f": "17 de diciembre",
+     "t": "Irán informa los primeros casos y anuncia la \"nueva fase\"."
+    },
+    {
+     "f": "18 de diciembre",
+     "t": "Ya son al menos seis los petroleros alcanzados."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "El centro marítimo británico informa otros tres, uno cerca de Omán."
+    }
+   ],
+   "fuente": "Reuters, Euronews y ABC News"
+  },
+  {
+   "h": "Sin negociación a la vista"
+  },
+  {
+   "p": "El canciller iraní, Abbas Araghchi, dijo que hoy no hay una negociación seria con Washington. Las versiones de las dos partes no tienen todavía una verificación independiente completa."
   }
  ],
- "pregunta": "¿quién controla hoy el estrecho de Ormuz?",
  "fuentes": [
   {
-   "medio": "Euronews, Reuters y Gulf News (17 y 18/12/2026)"
+   "medio": "Euronews",
+   "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+  },
+  {
+   "medio": "US News (Reuters)",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-17/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase"
+  },
+  {
+   "medio": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhFzTL7NDKm/",
@@ -41,5 +81,20 @@
     26.55
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "6",
+   "texto": "petroleros alcanzados en dos días, al menos"
+  },
+  {
+   "valor": "1/5",
+   "texto": "del petróleo del mundo pasa por Ormuz, aproximadamente"
+  },
+  {
+   "valor": "Febrero",
+   "texto": "es el mes en que empezó la guerra"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

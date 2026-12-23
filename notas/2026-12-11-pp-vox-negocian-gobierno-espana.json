@@ -3,7 +3,7 @@
  "fecha": "2026-12-11",
  "hora": "13:26",
  "titulo": "España, a un paso de un nuevo gobierno: PP y Vox ya negocian cara a cara",
- "bajada": "En las elecciones del 29 de noviembre, el Partido Popular obtuvo 132 escaños y Vox, 52. Juntos suman 184, por encima de la mayoría absoluta de 176.",
+ "bajada": "El Partido Popular ganó las elecciones, pero necesita a Vox para llegar a la mayoría absoluta. Los dos partidos confirmaron sus primeras reuniones presenciales.",
  "etiqueta": "Política, España",
  "secciones": [
   "politica"
@@ -11,22 +11,92 @@
  "regiones": [
   "europa"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "En las elecciones del 29 de noviembre, el Partido Popular obtuvo 132 escaños y Vox, 52. Juntos suman 184, por encima de la mayoría absoluta de 176. El PSOE quedó segundo con 117 y Pedro Sánchez sigue como presidente en funciones."
+   "p": "El Partido Popular y Vox empezaron a negociar en persona un acuerdo para que Alberto Núñez Feijóo sea el próximo presidente del Gobierno de España. Los dos partidos confirmaron las reuniones el jueves 10 de diciembre."
   },
   {
-   "p": "Feijóo y Abascal armaron un equipo negociador reservado y este jueves los dos partidos confirmaron sus primeras reuniones presenciales. El PP quiere cerrar el acuerdo de programa antes del 23 de diciembre, cuando se constituyen las Cortes; la investidura se espera para enero."
+   "g": "hemiciclo",
+   "titulo": "PP y Vox pasan la mayoría por ocho escaños",
+   "sub": "Congreso de los Diputados, 350 escaños",
+   "partes": [
+    {
+     "n": "PP",
+     "v": 132
+    },
+    {
+     "n": "Vox",
+     "v": 52
+    },
+    {
+     "n": "PSOE",
+     "v": 117
+    },
+    {
+     "n": "Otros partidos",
+     "v": 49
+    }
+   ],
+   "total": 350,
+   "centro": "184",
+   "pie": "mayoría: 176",
+   "fuente": "El Español y Euronews"
   },
   {
-   "p": "Lo que sigue abierto: Feijóo prefiere una coalición, mientras que Vox todavía no aclaró si pedirá entrar al gabinete ni qué papel tendría Abascal."
+   "p": "En las elecciones generales del 29 de noviembre, el PP obtuvo 132 escaños y Vox, 52. El PSOE quedó segundo, con 117, y Pedro Sánchez sigue como presidente en funciones."
+  },
+  {
+   "h": "Qué se negocia"
+  },
+  {
+   "p": "Feijóo y Santiago Abascal, líder de Vox, armaron un equipo negociador reservado. El objetivo del PP era cerrar un acuerdo de programa antes del 23 de diciembre, el día en que se constituyen las nuevas Cortes."
+  },
+  {
+   "h": "Lo que sigue abierto"
+  },
+  {
+   "p": "Feijóo prefiere una coalición. Vox todavía no aclaró si va a pedir ministerios ni qué papel tendría Abascal."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El camino a la investidura",
+   "items": [
+    {
+     "f": "29 de noviembre",
+     "t": "El PP gana las elecciones generales."
+    },
+    {
+     "f": "10 de diciembre",
+     "t": "PP y Vox confirman sus reuniones."
+    },
+    {
+     "f": "14 de diciembre",
+     "t": "Sánchez y Feijóo se reúnen en La Moncloa para ordenar el traspaso."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Se constituyen las Cortes."
+    },
+    {
+     "f": "Enero de 2027",
+     "t": "Se espera la investidura."
+    }
+   ],
+   "fuente": "El Español, Infobae y La Moncloa"
   }
  ],
- "pregunta": "¿Qué tipo de gobierno creés que saldrá de esta negociación?",
  "fuentes": [
   {
-   "medio": "El Español, Infobae (EFE), Euronews y Demócrata"
+   "medio": "El Español",
+   "url": "https://www.elespanol.com/espana/politica/20261211/pp-vox-avanzan-acuerdo-programatico-hacer-presidente-feijoo-niegan-tratado-rol-abascal/1003744490252_0.html"
+  },
+  {
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/espana/2026/12/10/pp-y-vox-ven-un-entendimiento-total-para-fijar-las-bases-del-futuro-ejecutivo-tras-sus-primeras-negociaciones/"
+  },
+  {
+   "medio": "La Moncloa",
+   "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/141226-sanchez-reuni-n-feijoo.aspx"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg0J0AeBPLq/",
@@ -35,5 +105,20 @@
   "paises": [
    "ESP"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "184",
+   "texto": "escaños suman PP y Vox"
+  },
+  {
+   "valor": "176",
+   "texto": "hacen falta para la mayoría absoluta"
+  },
+  {
+   "valor": "29/11",
+   "texto": "fue la elección general"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

@@ -3,7 +3,7 @@
  "fecha": "2026-12-19",
  "hora": "12:30",
  "titulo": "Trump amenaza con sacar sus tropas de Corea del Sur si no hay acuerdo comercial",
- "bajada": "En la cumbre con Lee Jae-myung en Mar-a-Lago, Trump dijo que Estados Unidos tiene un déficit comercial de 90.000 millones de dólares con Corea del Sur y que además paga su defensa.",
+ "bajada": "El presidente de Estados Unidos ató la presencia militar al déficit comercial. Seúl asegura que nunca se habló de un retiro.",
  "etiqueta": "Defensa, Corea del Sur",
  "secciones": [
   "geopolitica",
@@ -13,13 +13,12 @@
   "asia",
   "eeuu"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "En la cumbre con Lee Jae-myung en Mar-a-Lago, Trump dijo que Estados Unidos tiene un déficit comercial de 90.000 millones de dólares con Corea del Sur y que además paga su defensa. \"Si no podemos (llegar a un acuerdo), vamos a tener que irnos\", afirmó."
+   "p": "Donald Trump dijo que podría retirar las tropas de Estados Unidos de Corea del Sur si los dos países no llegan a un acuerdo comercial. Fue después de recibir al presidente Lee Jae-myung en Mar-a-Lago, Florida."
   },
   {
-   "p": "En Corea del Sur hay unos 28.500 soldados estadounidenses (Trump habló de 45.000). Seúl aporta unos 1.100 millones de dólares por año, con un acuerdo vigente hasta 2030."
+   "p": "\"Si no podemos, vamos a tener que irnos\", afirmó. Sostuvo que su país tiene un déficit comercial de 90.000 millones de dólares con Corea del Sur y que además paga su defensa."
   },
   {
    "g": "barras",
@@ -41,13 +40,48 @@
    "fuente": "The Korea Herald"
   },
   {
-   "p": "Lee respondió que cada país debe hacerse cargo de su propia defensa, y su gobierno dijo que la frase apunta al comercio. No hubo anuncio de retiro ni acuerdo nuevo: la negociación sigue."
+   "h": "Cuánto paga Seúl"
+  },
+  {
+   "p": "Corea del Sur aporta unos 1.100 millones de dólares por año para sostener esa presencia, con un acuerdo vigente hasta 2030."
+  },
+  {
+   "h": "La respuesta"
+  },
+  {
+   "p": "Lee dijo que cada país debe hacerse cargo de su propia defensa, y su gobierno interpretó que la frase apunta al comercio. Días después, el Ministerio de Defensa surcoreano aseguró que un retiro o una reducción no apareció en ninguna consulta con Washington."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Qué pasó desde la cumbre",
+   "items": [
+    {
+     "f": "19 de diciembre",
+     "t": "Se conocen las declaraciones de Trump tras su reunión con Lee."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "Seúl dice que nunca se habló de retirar tropas."
+    }
+   ],
+   "fuente": "The Star, UPI y US News"
+  },
+  {
+   "p": "No hubo anuncio de retiro ni acuerdo comercial nuevo. La negociación sigue."
   }
  ],
- "pregunta": "¿Creés que Trump va a cumplir la amenaza?",
  "fuentes": [
   {
-   "medio": "Euronews, The Korea Herald y The Korea Times, 19/12/2026"
+   "medio": "The Star",
+   "url": "https://www.thestar.com.my/news/world/2026/12/19/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+  },
+  {
+   "medio": "CTV News",
+   "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/"
+  },
+  {
+   "medio": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/21/korea-US-Korea-Trump-troop-withdrawal-no-discussion-Defense-Ministry/7631797844237"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhIX7nlh1uX/",
@@ -55,5 +89,20 @@
   "paises": [
    "KOR"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "28.500",
+   "texto": "soldados de EE. UU. hay en Corea del Sur, aproximadamente"
+  },
+  {
+   "valor": "US$ 90.000 M",
+   "texto": "es el déficit comercial, según Trump"
+  },
+  {
+   "valor": "2030",
+   "texto": "vence el acuerdo de reparto de gastos"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

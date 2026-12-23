@@ -3,7 +3,7 @@
  "fecha": "2026-12-17",
  "hora": "12:30",
  "titulo": "Mueren cuatro cascos azules de Nepal en el sur de Siria",
- "bajada": "Según la ONU, el miércoles 16 de diciembre una posición de la misión de observación en el Golán, cerca del monte Hermón, recibió fuego de artillería del ejército israelí.",
+ "bajada": "Una posición de la ONU en el Golán recibió fuego de artillería israelí. Israel dijo que fue involuntario. El Consejo de Seguridad renovó la misión al día siguiente.",
  "etiqueta": "ONU, Siria",
  "secciones": [
   "geopolitica"
@@ -12,22 +12,68 @@
   "medio",
   "asia"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "Según la ONU, el miércoles 16 de diciembre una posición de la misión de observación en el Golán, cerca del monte Hermón, recibió fuego de artillería del ejército israelí. Murieron cuatro soldados nepalíes y hay al menos diez heridos."
+   "p": "Cuatro soldados nepalíes de la ONU murieron el miércoles 16 de diciembre en el sur de Siria. Según Naciones Unidas, su posición, cerca del monte Hermón, recibió fuego de artillería del ejército israelí. Hubo además al menos diez heridos."
   },
   {
-   "p": "Israel dijo que el impacto fue involuntario y el primer ministro Gadi Eisenkot ordenó una investigación. Nepal lo calificó de inaceptable, Siria lo condenó y António Guterres expresó su profundo pesar."
+   "h": "Qué dijo cada parte"
   },
   {
-   "p": "La misión vigila desde 1974 la zona de separación entre Israel y Siria. Su mandato vence el 31 de diciembre y el Consejo de Seguridad debe decidir si lo renueva."
+   "li": "Israel afirmó que el impacto fue involuntario. El primer ministro, Gadi Eisenkot, ordenó una investigación."
+  },
+  {
+   "li": "Nepal lo calificó de inaceptable y pidió que la investigación sea independiente."
+  },
+  {
+   "li": "Siria lo condenó."
+  },
+  {
+   "li": "António Guterres, secretario general de la ONU, expresó su profundo pesar."
+  },
+  {
+   "h": "La misión"
+  },
+  {
+   "p": "La Fuerza de las Naciones Unidas de Observación de la Separación vigila desde 1974 el alto el fuego y la zona que separa a las tropas de Israel y de Siria en el Golán."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Lo que pasó después",
+   "items": [
+    {
+     "f": "16 de diciembre",
+     "t": "Cuatro cascos azules de Nepal mueren cerca del monte Hermón."
+    },
+    {
+     "f": "17 de diciembre",
+     "t": "El Consejo de Seguridad renueva la misión por seis meses, por unanimidad."
+    },
+    {
+     "f": "30 de junio de 2027",
+     "t": "Vence el nuevo mandato."
+    }
+   ],
+   "fuente": "Naciones Unidas, SANA y Al Jazeera"
+  },
+  {
+   "p": "En la sesión del Consejo, varios países pidieron que Israel se retire del territorio sirio."
   }
  ],
- "pregunta": "¿Qué creés que debería cambiar en las misiones de paz de la ONU?",
  "fuentes": [
   {
-   "medio": "Al Jazeera, Noticias ONU, BBC y Reuters"
+   "medio": "Al Jazeera",
+   "titulo": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+  },
+  {
+   "medio": "SANA",
+   "titulo": "La ONU prorroga seis meses el mandato de la FNUOS en Siria",
+   "url": "https://sana.sy/es/local/2349946/"
+  },
+  {
+   "medio": "ABC Australia",
+   "url": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhDOZa6v_Gp/",
@@ -41,5 +87,20 @@
     33.3
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "1974",
+   "texto": "año en que empezó la misión"
+  },
+  {
+   "valor": "15 de 15",
+   "texto": "miembros del Consejo votaron para renovarla"
+  },
+  {
+   "valor": "30/6/2027",
+   "texto": "es el nuevo vencimiento"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

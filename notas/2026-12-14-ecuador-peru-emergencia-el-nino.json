@@ -3,7 +3,7 @@
  "fecha": "2026-12-14",
  "hora": "19:30",
  "titulo": "Ecuador y Perú declaran la emergencia por El Niño",
- "bajada": "Los dos países tomaron la decisión el domingo 13 de diciembre, por 90 días.",
+ "bajada": "Las dos medidas rigen por 90 días. Ecuador quiere movilizar fondos ante las lluvias y Perú busca evitar que se saturen los hospitales.",
  "etiqueta": "Clima, Ecuador y Perú",
  "secciones": [
   "sociedad"
@@ -11,41 +11,65 @@
  "regiones": [
   "latam"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "Los dos países tomaron la decisión el domingo 13 de diciembre, por 90 días. En Ecuador, la emergencia nacional busca movilizar hasta US$980 millones; según la Secretaría de Gestión de Riesgos, las lluvias dejan 63 muertos y unos 123.000 damnificados desde fines de agosto."
+   "p": "Ecuador y Perú declararon la emergencia el domingo 13 de diciembre por los efectos de El Niño. Para la Organización Meteorológica Mundial, este es el episodio más intenso desde 1950."
   },
   {
-   "p": "En Perú, el Ministerio de Salud declaró la emergencia sanitaria en los 24 departamentos y el Callao. Hasta el 10 de diciembre hubo más de 154.000 casos de dengue y 193 muertes, frente a 39.000 casos y 56 muertes en el mismo período de 2025."
+   "h": "Ecuador: emergencia nacional"
   },
   {
-   "g": "columnas",
-   "titulo": "El dengue casi se cuadruplicó en Perú",
-   "sub": "Casos hasta el 10 de diciembre de cada año",
+   "p": "El decreto del presidente Daniel Noboa busca movilizar hasta 980 millones de dólares. Las lluvias empezaron a causar daños a fines de agosto. Según el balance oficial citado por EFE el 20 de diciembre, hay 74 muertos, 18 desaparecidos y más de 230.000 personas afectadas. Las cifras son preliminares."
+  },
+  {
+   "p": "El gobierno espera el momento más difícil para enero y febrero, y pidió ayuda internacional."
+  },
+  {
+   "h": "Perú: emergencia sanitaria"
+  },
+  {
+   "p": "El Ministerio de Salud la declaró en los 24 departamentos y el Callao. La preocupación es el dengue: hasta el 10 de diciembre se registraron más de 154.000 casos, frente a 39.000 en el mismo período de 2025."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo avanzó",
    "items": [
     {
-     "n": "2025",
-     "v": 39000,
-     "t": "39.000"
+     "f": "Fines de agosto",
+     "t": "Las lluvias empiezan a causar daños en Ecuador."
     },
     {
-     "n": "2026",
-     "v": 154000,
-     "t": "154.000",
-     "d": true
+     "f": "13 de diciembre",
+     "t": "Ecuador y Perú declaran la emergencia."
+    },
+    {
+     "f": "20 de diciembre",
+     "t": "Ecuador pide ayuda internacional."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "La Asamblea ecuatoriana debate una ley de alivio financiero."
+    },
+    {
+     "f": "Enero y febrero de 2027",
+     "t": "Es el período que más preocupa al gobierno de Ecuador."
     }
    ],
-   "fuente": "Ministerio de Salud de Perú (cifras preliminares)"
-  },
-  {
-   "p": "Para la Organización Meteorológica Mundial, es el Niño más intenso desde 1950. Las cifras son preliminares."
+   "fuente": "EFE, Bloomberg Línea y Extra"
   }
  ],
- "pregunta": "¿Cómo se está preparando tu país para El Niño?",
  "fuentes": [
   {
-   "medio": "Bloomberg Línea, AFP, El Tiempo y Primicias (14/12/2026)"
+   "medio": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/domingo-20-de-diciembre-de-2026-0200-gmt/"
+  },
+  {
+   "medio": "Teleamazonas",
+   "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/lluvias-ecuador-56-muertos-199077-impactados-gestion-riesgos-135550/"
+  },
+  {
+   "medio": "Extra",
+   "url": "https://www.extra.ec/noticia/ecuador/peor-sera-enero-febrero-noboa-sobre-fenomeno-nino-170757.html"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg8KASHB14G/",
@@ -55,5 +79,20 @@
    "ECU",
    "PER"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "90 días",
+   "texto": "duran las dos emergencias"
+  },
+  {
+   "valor": "US$ 980 M",
+   "texto": "busca movilizar Ecuador"
+  },
+  {
+   "valor": "24",
+   "texto": "departamentos de Perú, más el Callao, bajo emergencia sanitaria"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

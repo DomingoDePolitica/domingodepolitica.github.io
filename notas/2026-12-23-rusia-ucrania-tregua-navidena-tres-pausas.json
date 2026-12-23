@@ -1,0 +1,94 @@
+{
+ "slug": "rusia-ucrania-tregua-navidena-tres-pausas",
+ "fecha": "2026-12-23",
+ "hora": "14:00",
+ "tipo": "placa",
+ "publicada": false,
+ "titulo": "Rusia y Ucrania, a horas de su primera tregua navideña",
+ "bajada": "El jueves 24 empieza la primera de tres pausas de 48 horas. Kiev quiere extenderlas; el Kremlin dice que por ahora son tres.",
+ "etiqueta": "Diplomacia, Rusia y Ucrania",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "UKR"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "3",
+   "texto": "treguas acordadas"
+  },
+  {
+   "valor": "48 horas",
+   "texto": "dura cada una"
+  },
+  {
+   "valor": "5 años",
+   "texto": "de guerra, casi, sin una pausa así"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Rusia y Ucrania empiezan el jueves 24 de diciembre la primera de tres treguas por las fiestas. Las acordaron con mediación de Estados Unidos y es la primera vez que ocurre algo así en casi cinco años de guerra."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Las tres pausas",
+   "items": [
+    {
+     "f": "24 al 26 de diciembre",
+     "t": "Primera tregua de 48 horas, por la Navidad."
+    },
+    {
+     "f": "31 de diciembre al 2 de enero",
+     "t": "Segunda, por el Año Nuevo."
+    },
+    {
+     "f": "6 al 8 de enero",
+     "t": "Tercera, por la Navidad ortodoxa."
+    }
+   ],
+   "fuente": "EFE, Meduza e Infobae"
+  },
+  {
+   "h": "Qué dice cada parte"
+  },
+  {
+   "li": "Volodímir Zelenski habló con Donald Trump antes del comienzo y propone que las treguas sean permanentes."
+  },
+  {
+   "li": "El Kremlin dijo que no conoce una propuesta para ampliarlas y que, por ahora, serán tres."
+  },
+  {
+   "h": "Cómo se llegó hasta acá"
+  },
+  {
+   "p": "Trump anunció las primeras dos pausas el 11 de diciembre, después de hablar con Vladímir Putin. La de Navidad se sumó más tarde. En esos mismos días, los dos países hicieron en Bielorrusia el mayor canje de prisioneros de la guerra."
+  },
+  {
+   "h": "Lo que falta"
+  },
+  {
+   "p": "No hay acuerdo sobre el territorio, el punto central de la negociación. Zelenski espera, además, que durante las fiestas vuelvan otros 700 prisioneros ucranianos."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "El Mercurio (EFE)",
+   "url": "https://elmercurio.com.ec/mundo-noticias/2026/12/22/zelenski-dice-que-hablo-con-trump-antes-de-las-treguas-por-las-fiestas-de-fin-de-ano/"
+  },
+  {
+   "medio": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/21/kremlin-niega-estar-al-tanto-de-la-propuesta-ucraniana-de-ampliar-las-treguas-navidenas/"
+  },
+  {
+   "medio": "Meduza",
+   "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
+  }
+ ]
+}

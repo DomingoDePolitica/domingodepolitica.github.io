@@ -1,0 +1,116 @@
+{
+ "slug": "trump-eisenkot-iran-sin-plan-inmediato-ataque",
+ "fecha": "2026-12-23",
+ "hora": "09:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhSXXn5DQX5/",
+ "titulo": "Trump dice que no tiene un plan inmediato para volver a atacar a Irán",
+ "bajada": "Lo dijo después de su primera reunión en persona con Gadi Eisenkot, el nuevo primer ministro de Israel. No descartó decidirlo más adelante.",
+ "etiqueta": "Diplomacia, Estados Unidos e Irán",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "eeuu",
+  "medio"
+ ],
+ "mapa": {
+  "paises": [
+   "IRN"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "1,7 M",
+   "texto": "de barriles diarios exportaba Irán en 2025, aproximadamente"
+  },
+  {
+   "valor": "Casi 0",
+   "texto": "exporta hoy, por el bloqueo"
+  },
+  {
+   "valor": "1.ª",
+   "texto": "reunión de Trump con Eisenkot"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Donald Trump afirmó que no busca \"nada inmediato\" contra Irán. Fue el 22 de diciembre en Mar-a-Lago, Florida, después de recibir a Gadi Eisenkot, que reemplazó a Benjamín Netanyahu como primer ministro de Israel."
+  },
+  {
+   "h": "Por qué frena"
+  },
+  {
+   "p": "Trump sostuvo que Irán está muy debilitado por la presión económica y por el bloqueo a su petróleo. Dijo que le queda \"otra semana de petróleo\". Teherán asegura que sigue vendiendo."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Las exportaciones iraníes, casi en cero",
+   "sub": "Crudo exportado, en millones de barriles por día (cifras aproximadas)",
+   "items": [
+    {
+     "n": "2025",
+     "v": 1.7,
+     "t": "1,7"
+    },
+    {
+     "n": "Hoy",
+     "v": 0,
+     "t": "casi 0",
+     "d": true
+    }
+   ],
+   "fuente": "IranWire"
+  },
+  {
+   "h": "Lo que no descartó"
+  },
+  {
+   "p": "No cerró la puerta a decidir más adelante si Irán no cede. Eisenkot dijo que los dos países acordaron trabajar juntos para impedir que desarrolle armas de destrucción masiva."
+  },
+  {
+   "h": "De qué más hablaron"
+  },
+  {
+   "p": "La agenda incluyó Gaza, el Líbano y Siria."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El contexto",
+   "items": [
+    {
+     "f": "Febrero de 2026",
+     "t": "Empieza la guerra."
+    },
+    {
+     "f": "10 de diciembre",
+     "t": "Eisenkot asume como primer ministro de Israel."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "El Senado de EE. UU. traba su ley de defensa por el debate sobre Irán."
+    },
+    {
+     "f": "22 de diciembre",
+     "t": "Trump y Eisenkot se reúnen en Mar-a-Lago."
+    }
+   ],
+   "fuente": "Al Jazeera, Axios y Reuters"
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+  },
+  {
+   "medio": "Axios",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+  },
+  {
+   "medio": "IranWire",
+   "url": "https://iranwire.com/en/news/161884-irans-oil-exports-collapse-to-near-zero/"
+  }
+ ]
+}

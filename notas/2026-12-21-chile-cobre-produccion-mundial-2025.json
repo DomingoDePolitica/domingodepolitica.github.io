@@ -1,0 +1,120 @@
+{
+ "slug": "chile-cobre-produccion-mundial-2025",
+ "fecha": "2026-12-21",
+ "hora": "14:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhNNwDgkfmM/",
+ "titulo": "Chile saca casi 1 de cada 4 kilos de cobre del mundo",
+ "bajada": "Es el mayor productor, por delante de la República Democrática del Congo y de Perú. Pero casi la mitad del metal se refina en China.",
+ "etiqueta": "Minería, Mundo",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam",
+  "asia",
+  "africa"
+ ],
+ "mapa": {
+  "paises": [
+   "CHL",
+   "PER"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "5,3 M",
+   "texto": "de toneladas produjo Chile en 2025"
+  },
+  {
+   "valor": "23 M",
+   "texto": "se extrajeron en todo el mundo"
+  },
+  {
+   "valor": "48 %",
+   "texto": "del cobre refinado sale de China"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "En 2025 se extrajeron unos 23 millones de toneladas de cobre en el mundo y Chile aportó 5,3 millones, el 23 %. Son estimaciones del Servicio Geológico de Estados Unidos."
+  },
+  {
+   "g": "barras",
+   "titulo": "Dos países sudamericanos entre los tres primeros",
+   "sub": "Cobre extraído en 2025, en millones de toneladas",
+   "items": [
+    {
+     "n": "Chile",
+     "v": 5.3,
+     "t": "5,3",
+     "d": true
+    },
+    {
+     "n": "RD Congo",
+     "v": 3.2,
+     "t": "3,2"
+    },
+    {
+     "n": "Perú",
+     "v": 2.7,
+     "t": "2,7"
+    },
+    {
+     "n": "China",
+     "v": 1.8,
+     "t": "1,8"
+    },
+    {
+     "n": "Rusia",
+     "v": 1.3,
+     "t": "1,3"
+    }
+   ],
+   "fuente": "USGS, Mineral Commodity Summaries 2026"
+  },
+  {
+   "h": "Sacarlo no es lo mismo que refinarlo"
+  },
+  {
+   "p": "China extrae poco en comparación, pero procesa casi la mitad del cobre refinado del mundo: unos 14 millones de toneladas en 2025."
+  },
+  {
+   "g": "puntos",
+   "n": 48,
+   "titulo": "China domina el paso siguiente",
+   "grande": "48 de cada 100",
+   "texto": "toneladas de cobre refinado del mundo salen de China.",
+   "fuente": "USGS, 2025"
+  },
+  {
+   "h": "Quién crece más rápido"
+  },
+  {
+   "p": "La República Democrática del Congo duplicó su producción entre 2020 y 2025."
+  },
+  {
+   "h": "El costado ambiental"
+  },
+  {
+   "p": "El dato llega con una de las minas más conocidas de Chile bajo investigación. Los Bronces, de Anglo American, enfrenta cargos por vertidos que llegaron a un afluente del río Mapocho, que abastece de agua a Santiago. La empresa se expone a multas de hasta 13,8 millones de dólares o a la clausura."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Servicio Geológico de EE. UU. (USGS)",
+   "titulo": "Mineral Commodity Summaries 2026: Copper",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf"
+  },
+  {
+   "medio": "MeltValue (datos del USGS)",
+   "titulo": "Copper Production by Country (2025)",
+   "url": "https://meltvalue.com/copper-production-by-country"
+  },
+  {
+   "medio": "Emol",
+   "url": "https://www.emol.com/noticias/Economia/2026/12/17/1220282/sma-cargos-anglo-american-sanciones.html"
+  }
+ ]
+}

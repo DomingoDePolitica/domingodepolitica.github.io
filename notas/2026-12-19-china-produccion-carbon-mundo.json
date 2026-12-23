@@ -1,0 +1,117 @@
+{
+ "slug": "china-produccion-carbon-mundo",
+ "fecha": "2026-12-19",
+ "hora": "14:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhIEQjJjZox/",
+ "titulo": "China produce más carbón que todo el resto del mundo junto",
+ "bajada": "Entre China, India e Indonesia suman el 71 % de la producción mundial. La demanda, además, llegó a un récord en 2024.",
+ "etiqueta": "Energía, Asia",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "CHN",
+   "IND",
+   "IDN"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "51,8 %",
+   "texto": "del carbón del mundo sale de China"
+  },
+  {
+   "valor": "71 %",
+   "texto": "suman China, India e Indonesia"
+  },
+  {
+   "valor": "9.100 M",
+   "texto": "de toneladas se produjeron en 2024, un récord"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "China genera el 51,8 % del carbón del mundo, según el Energy Institute. Los datos son de 2024 y miden la energía que contiene ese carbón. India queda segunda, con el 9,9 %, e Indonesia, tercera, con el 9,3 %."
+  },
+  {
+   "g": "barras",
+   "titulo": "Uno solo pesa más que todos los demás",
+   "sub": "Parte de la producción mundial de carbón, en % (2024)",
+   "items": [
+    {
+     "n": "China",
+     "v": 51.8,
+     "t": "51,8 %",
+     "d": true
+    },
+    {
+     "n": "India",
+     "v": 9.9,
+     "t": "9,9 %"
+    },
+    {
+     "n": "Indonesia",
+     "v": 9.3,
+     "t": "9,3 %"
+    },
+    {
+     "n": "Australia",
+     "v": 6.5,
+     "t": "6,5 %"
+    },
+    {
+     "n": "Estados Unidos",
+     "v": 5.8,
+     "t": "5,8 %"
+    },
+    {
+     "n": "Rusia",
+     "v": 5,
+     "t": "5 %"
+    }
+   ],
+   "fuente": "Energy Institute, Statistical Review of World Energy 2025"
+  },
+  {
+   "h": "Quién crece y quién baja"
+  },
+  {
+   "p": "Indonesia aumentó su producción 7,6 % en un año, e India, 7 %. En Estados Unidos cayó 10,2 %, y en Polonia, 6,8 %."
+  },
+  {
+   "h": "Por qué lo siguen usando"
+  },
+  {
+   "p": "Para China e India, el carbón propio es una forma de asegurarse la energía sin depender de importaciones. En 2024 aportó el 57,8 % de la electricidad china y el 74,8 % de la india."
+  },
+  {
+   "h": "Qué viene"
+  },
+  {
+   "p": "La producción mundial llegó ese año a un récord de 9.100 millones de toneladas. La Agencia Internacional de la Energía espera que se mantenga en un nivel parecido en 2025 y que baje un poco hacia 2030."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Planète Énergies (datos del Energy Institute)",
+   "titulo": "Global coal production",
+   "url": "https://prd-back-office.planete-energies.com/sites/default/files/documents/Global%20coal%20production.pdf"
+  },
+  {
+   "medio": "Agencia Internacional de la Energía",
+   "titulo": "Coal 2025: supply",
+   "url": "https://www.iea.org/reports/coal-2025/supply"
+  },
+  {
+   "medio": "Institute for Energy Research",
+   "titulo": "Coal Is Still King — Globally",
+   "url": "https://www.instituteforenergyresearch.org/fossil-fuels/coal/coal-is-still-king-globally/?amp=1"
+  }
+ ]
+}

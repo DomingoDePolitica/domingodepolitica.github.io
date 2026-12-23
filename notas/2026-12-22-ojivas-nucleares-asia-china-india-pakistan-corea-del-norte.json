@@ -1,0 +1,110 @@
+{
+ "slug": "ojivas-nucleares-asia-china-india-pakistan-corea-del-norte",
+ "fecha": "2026-12-22",
+ "hora": "14:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhPyvEypXHF/",
+ "titulo": "China tiene diez veces más ojivas nucleares que Corea del Norte",
+ "bajada": "Es, además, el arsenal que más rápido crece en el mundo. India ya superó a Pakistán.",
+ "etiqueta": "Defensa, Asia",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "CHN",
+   "IND",
+   "PAK",
+   "PRK"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "620",
+   "texto": "ojivas tiene China, aproximadamente"
+  },
+  {
+   "valor": "12.187",
+   "texto": "hay en todo el mundo"
+  },
+  {
+   "valor": "9",
+   "texto": "países tienen armas nucleares"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "China tiene unas 620 ojivas nucleares, según las estimaciones del instituto SIPRI a enero de 2026. Son 20 más que un año antes: ningún otro arsenal crece tan rápido. Corea del Norte tendría unas 60."
+  },
+  {
+   "g": "barras",
+   "titulo": "China, muy por encima de sus vecinos",
+   "sub": "Ojivas nucleares estimadas, enero de 2026",
+   "items": [
+    {
+     "n": "China",
+     "v": 620,
+     "t": "620",
+     "d": true
+    },
+    {
+     "n": "India",
+     "v": 190,
+     "t": "190"
+    },
+    {
+     "n": "Pakistán",
+     "v": 170,
+     "t": "170"
+    },
+    {
+     "n": "Corea del Norte",
+     "v": 60,
+     "t": "60"
+    }
+   ],
+   "fuente": "SIPRI Yearbook 2026"
+  },
+  {
+   "p": "Son estimaciones: ninguno de estos países publica cifras oficiales."
+  },
+  {
+   "h": "India y Pakistán"
+  },
+  {
+   "p": "India sumó unas 10 ojivas en un año y pasó a Pakistán, que se mantiene en 170. SIPRI señala que China e India ya podrían tener, de manera ocasional, algunas ojivas montadas en misiles en tiempos de paz."
+  },
+  {
+   "h": "Corea del Norte"
+  },
+  {
+   "p": "Tiene material para fabricar al menos 30 más. El 22 de diciembre, al cerrar la reunión anual de su partido, Kim Jong Un prometió seguir ampliando sus fuerzas nucleares en 2027 y dijo que el arsenal no es negociable."
+  },
+  {
+   "h": "El panorama mundial"
+  },
+  {
+   "p": "Nueve países tienen armas nucleares: Estados Unidos, Rusia, Reino Unido, Francia, China, India, Pakistán, Corea del Norte e Israel. Entre todos suman unas 12.187. La mayor parte es de Rusia y de Estados Unidos."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "SIPRI",
+   "titulo": "Increasing focus on nuclear weapons amid heightened escalation risks",
+   "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study",
+   "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds"
+  },
+  {
+   "medio": "CP24 (AP)",
+   "url": "https://www.cp24.com/news/world/2026/12/22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/"
+  }
+ ]
+}

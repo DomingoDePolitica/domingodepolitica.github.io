@@ -1,0 +1,127 @@
+{
+ "slug": "fmi-crecimiento-2027-argentina-brasil-mexico-chile",
+ "fecha": "2026-12-23",
+ "hora": "11:30",
+ "tipo": "placa",
+ "publicada": false,
+ "titulo": "Argentina crecería en 2027 más que Brasil, México y Chile",
+ "bajada": "El FMI la ubica por encima del promedio regional. Pero también le bajó el pronóstico hace dos meses.",
+ "etiqueta": "Crecimiento, América Latina",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "region": "latam"
+ },
+ "datos": [
+  {
+   "valor": "3,5 %",
+   "texto": "crecería Argentina en 2027"
+  },
+  {
+   "valor": "2,5 %",
+   "texto": "es el promedio para América Latina y el Caribe"
+  },
+  {
+   "valor": "2,1 %",
+   "texto": "crecería Argentina este año"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El Fondo Monetario Internacional proyecta que la economía de Argentina crezca 3,5 % en 2027. Es más de lo que espera para las otras economías grandes de la región y para el promedio de América Latina y el Caribe, de 2,5 %."
+  },
+  {
+   "g": "barras",
+   "titulo": "Argentina, arriba en la proyección",
+   "sub": "Crecimiento del PIB proyectado para 2027, en %",
+   "items": [
+    {
+     "n": "Argentina",
+     "v": 3.5,
+     "t": "3,5 %",
+     "d": true
+    },
+    {
+     "n": "Perú",
+     "v": 2.9,
+     "t": "2,9 %"
+    },
+    {
+     "n": "Chile",
+     "v": 2.6,
+     "t": "2,6 %"
+    },
+    {
+     "n": "Colombia",
+     "v": 2.3,
+     "t": "2,3 %"
+    },
+    {
+     "n": "Brasil",
+     "v": 1.9,
+     "t": "1,9 %"
+    },
+    {
+     "n": "México",
+     "v": 1.8,
+     "t": "1,8 %"
+    }
+   ],
+   "fuente": "FMI, octubre de 2026"
+  },
+  {
+   "h": "La otra mitad del dato"
+  },
+  {
+   "p": "En el mismo informe, el FMI le recortó el pronóstico a Argentina. Para 2026 lo bajó de 3,5 % a 2,1 %, y para 2027, de 4 % a 3,5 %."
+  },
+  {
+   "g": "columnas",
+   "titulo": "El pronóstico para Argentina bajó",
+   "sub": "Crecimiento proyectado para 2027, en %",
+   "items": [
+    {
+     "n": "Informe de julio",
+     "v": 4,
+     "t": "4 %"
+    },
+    {
+     "n": "Informe de octubre",
+     "v": 3.5,
+     "t": "3,5 %",
+     "d": true
+    }
+   ],
+   "fuente": "FMI"
+  },
+  {
+   "h": "Qué dijo Milei"
+  },
+  {
+   "p": "En su mensaje de cierre de año por cadena nacional, el 22 de diciembre, el presidente argentino, Javier Milei, habló de \"18 meses difíciles\" y dijo que 2027 \"debería ser un año de crecimiento\"."
+  },
+  {
+   "p": "Las cifras del FMI son proyecciones y pueden cambiar. El organismo advirtió que los riesgos para la región son a la baja."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "FMI revisa crecimiento para América Latina en 2026: ¿qué pasó con Brasil, México y Argentina?",
+   "url": "https://www.bloomberglinea.com/latinoamerica/fmi-revisa-crecimiento-para-america-latina-en-2026-que-paso-con-brasil-mexico-y-argentina/"
+  },
+  {
+   "medio": "Forbes Argentina",
+   "titulo": "El FMI ajustó a la baja sus estimaciones de crecimiento para la Argentina",
+   "url": "https://www.forbesargentina.com/macroeconomia/el-fmi-ajusto-baja-sus-estimaciones-crecimiento-argentina-n100118"
+  },
+  {
+   "medio": "Misiones Online",
+   "url": "https://misionesonline.net/2026/12/22/javier-milei-hizo-un-balance-de-su-gestion-en-cadena-nacional/"
+  }
+ ]
+}

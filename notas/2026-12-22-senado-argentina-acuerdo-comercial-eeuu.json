@@ -2,8 +2,8 @@
  "slug": "senado-argentina-acuerdo-comercial-eeuu",
  "fecha": "2026-12-22",
  "hora": "12:30",
- "titulo": "Milei se juega hoy en el Senado el acuerdo comercial con Trump",
- "bajada": "El Senado argentino vota desde el mediodía el Acuerdo de Comercio e Inversión Recíprocos con Estados Unidos, firmado en febrero. Si se aprueba, pasa a Diputados.",
+ "titulo": "El Senado argentino no reúne quórum y el acuerdo comercial con Estados Unidos pasa a 2027",
+ "bajada": "La sesión del martes 22 se cayó pese a la presión de la Casa Rosada. El peronismo cuestiona el acuerdo; el Gobierno dice que abre mercados.",
  "etiqueta": "Comercio, Argentina",
  "secciones": [
   "economia",
@@ -13,22 +13,82 @@
   "latam",
   "eeuu"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El Senado argentino vota desde el mediodía el Acuerdo de Comercio e Inversión Recíprocos con Estados Unidos, firmado en febrero. Si se aprueba, pasa a Diputados."
+   "p": "El Senado de Argentina no pudo votar el Acuerdo de Comercio e Inversión Recíprocos con Estados Unidos. La sesión convocada para el martes 22 de diciembre no reunió el quórum y el tratamiento quedó para 2027."
   },
   {
-   "p": "Estados Unidos dejaría sin recargo extra a 1.675 productos argentinos, y Argentina eliminaría los aranceles a 221 productos estadounidenses y bajaría al 2 % los de 20 autopartes."
+   "p": "La Libertad Avanza, el partido de Javier Milei, no tiene mayoría propia en la cámara. El peronismo calificó el acuerdo de inconstitucional."
   },
   {
-   "p": "La Libertad Avanza no tiene mayoría propia y el quórum estuvo en duda. El peronismo cuestiona que la mayoría de las obligaciones recaen sobre Argentina; sus defensores dicen que da reglas estables. A las 20:30, Milei habla por cadena nacional."
+   "g": "barras",
+   "titulo": "Qué cambia para cada país",
+   "sub": "Productos con mejor acceso, según el acuerdo",
+   "items": [
+    {
+     "n": "Argentinos a EE. UU.",
+     "v": 1675,
+     "t": "1.675",
+     "d": true
+    },
+    {
+     "n": "De EE. UU. a Argentina",
+     "v": 241,
+     "t": "241"
+    }
+   ],
+   "fuente": "Chequeado"
+  },
+  {
+   "h": "Qué dice el acuerdo"
+  },
+  {
+   "li": "Estados Unidos aplicaría su arancel general, sin recargos extra, a 1.675 productos argentinos."
+  },
+  {
+   "li": "Argentina dejaría de cobrar arancel a 221 productos estadounidenses y bajaría al 2 % el de otros 20."
+  },
+  {
+   "li": "Habría cupos para vehículos, carne y otros productos agrícolas."
+  },
+  {
+   "h": "Los argumentos"
+  },
+  {
+   "p": "Quienes lo critican sostienen que la mayoría de las obligaciones recae sobre Argentina y que afecta al Mercosur. El Gobierno responde que mejora el acceso de la carne y el aluminio."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El recorrido del acuerdo",
+   "items": [
+    {
+     "f": "5 de febrero de 2026",
+     "t": "Se firma en Washington."
+    },
+    {
+     "f": "14 de octubre",
+     "t": "Los dos países acuerdan un protocolo de enmienda."
+    },
+    {
+     "f": "22 de diciembre",
+     "t": "La sesión del Senado se cae por falta de quórum."
+    },
+    {
+     "f": "2027",
+     "t": "Vuelve al Congreso. Si pasa el Senado, falta Diputados."
+    }
+   ],
+   "fuente": "Chequeado y C5N"
   }
  ],
- "pregunta": "¿El acuerdo le conviene a Argentina?",
  "fuentes": [
   {
-   "medio": "C5N, \"El Senado debate el acuerdo comercial con Estados Unidos en medio de las críticas de la oposición\", 22/12/2026"
+   "medio": "Chequeado",
+   "url": "https://chequeado.com/el-explicador/que-es-el-arti-el-acuerdo-comercial-entre-argentina-y-estados-unidos-que-tratara-el-senado/"
+  },
+  {
+   "medio": "C5N",
+   "url": "https://www.c5n.com/politica/la-presion-milei-y-estados-unidos-no-alcanzo-se-cayo-la-sesion-el-acuerdo-comercial-n257797"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhQGkz2Sgcz/",
@@ -36,5 +96,20 @@
   "paises": [
    "ARG"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "1.675",
+   "texto": "productos argentinos tendrían un trato mejor"
+  },
+  {
+   "valor": "221",
+   "texto": "productos de EE. UU. entrarían sin arancel"
+  },
+  {
+   "valor": "2 %",
+   "texto": "sería el arancel para otros 20, sobre todo autopartes"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

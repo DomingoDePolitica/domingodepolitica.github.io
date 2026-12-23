@@ -3,7 +3,7 @@
  "fecha": "2026-12-20",
  "hora": "12:30",
  "titulo": "Trump anticipa algo \"dramático\" en Cuba y La Habana ya le respondió",
- "bajada": "El viernes, Donald Trump dijo que antes de dos años va a pasar algo \"muy dramático y positivo\" en Cuba y que algunos dirigentes de la isla van a caer.",
+ "bajada": "Washington sancionó a personas y entidades de la isla el mismo día. Díaz-Canel dijo que Cuba no busca la confrontación, pero que se defenderá.",
  "etiqueta": "Diplomacia, Cuba y Estados Unidos",
  "secciones": [
   "geopolitica"
@@ -12,22 +12,61 @@
   "latam",
   "eeuu"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El viernes, Donald Trump dijo que antes de dos años va a pasar algo \"muy dramático y positivo\" en Cuba y que algunos dirigentes de la isla van a caer. Ese mismo día, Washington sancionó a 5 personas y 11 entidades, entre ellas un banco en el Reino Unido controlado por el Banco Central de Cuba."
+   "p": "Donald Trump dijo el viernes 18 de diciembre que antes de dos años va a pasar algo \"muy dramático y positivo\" en Cuba y que algunos dirigentes de la isla van a caer. Ese mismo día, Washington sancionó a 5 personas y 11 entidades, entre ellas un banco en el Reino Unido controlado por el Banco Central de Cuba."
   },
   {
-   "p": "Desde enero, una orden de Trump amenaza con aranceles a los países que le vendan combustible a la isla, golpeada por largos apagones."
+   "h": "La respuesta de La Habana"
   },
   {
-   "p": "El sábado, ante la Asamblea Nacional, Miguel Díaz-Canel habló de las amenazas \"más serias\" en casi 70 años, dijo que Cuba no busca la confrontación y que está abierta al diálogo, pero que defenderá la isla. Medios de EE. UU. informaron que el Pentágono preparó opciones militares; no se conoce ninguna orden."
+   "p": "El sábado, ante la Asamblea Nacional, Miguel Díaz-Canel habló de las amenazas \"más serias\" en casi 70 años. Dijo que Cuba no busca la confrontación y está abierta al diálogo, pero que respondería a una agresión. El embajador cubano ante la ONU repitió que el país está listo para dialogar."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Una semana de cruces",
+   "items": [
+    {
+     "f": "Enero de 2026",
+     "t": "Trump amenaza con aranceles a los países que le vendan combustible a la isla."
+    },
+    {
+     "f": "18 de diciembre",
+     "t": "Habla de un cambio \"dramático\" y sanciona a personas y entidades."
+    },
+    {
+     "f": "19 de diciembre",
+     "t": "Díaz-Canel responde ante la Asamblea Nacional."
+    },
+    {
+     "f": "20 de diciembre",
+     "t": "Mike Waltz y Marco Rubio dan versiones distintas sobre cómo sería ese cambio."
+    }
+   ],
+   "fuente": "Al Jazeera, CBS News y La Jornada"
+  },
+  {
+   "h": "Qué dicen en Washington"
+  },
+  {
+   "p": "Mike Waltz, embajador ante la ONU, dijo a CBS que una eventual acción podría seguir la lógica de la captura de Nicolás Maduro. Marco Rubio, en cambio, habló de \"un proceso\" gradual."
+  },
+  {
+   "p": "Medios de Estados Unidos informaron que el Pentágono preparó opciones militares. No se conoce ninguna orden. En la isla, la crisis se siente en los largos apagones."
   }
  ],
- "pregunta": "¿qué viene entre Washington y La Habana?",
  "fuentes": [
   {
-   "medio": "La Jornada (Sputnik), 19/12/2026 · Political.org, 18/12/2026"
+   "medio": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
+  },
+  {
+   "medio": "CBS News",
+   "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/"
+  },
+  {
+   "medio": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhK9BSdBqPP/",
@@ -35,5 +74,20 @@
   "paises": [
    "CUB"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "5",
+   "texto": "personas sancionadas por Estados Unidos"
+  },
+  {
+   "valor": "11",
+   "texto": "entidades sancionadas"
+  },
+  {
+   "valor": "2 años",
+   "texto": "es el plazo del que habló Trump"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

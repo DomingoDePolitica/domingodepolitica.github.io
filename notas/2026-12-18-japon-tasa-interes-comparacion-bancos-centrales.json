@@ -1,0 +1,113 @@
+{
+ "slug": "japon-tasa-interes-comparacion-bancos-centrales",
+ "fecha": "2026-12-18",
+ "hora": "11:30",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhFfbE4G0aG/",
+ "titulo": "Japón sube su tasa al 1,5 % y sigue siendo la más baja entre siete bancos centrales",
+ "bajada": "Es el nivel más alto del país en 31 años. En el otro extremo está Brasil, con una tasa nueve veces mayor.",
+ "etiqueta": "Tasas de interés, Mundo",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "asia",
+  "latam",
+  "europa",
+  "eeuu"
+ ],
+ "mapa": {
+  "paises": [
+   "JPN"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "1,5 %",
+   "texto": "es la nueva tasa del Banco de Japón"
+  },
+  {
+   "valor": "31 años",
+   "texto": "hacía que no estaba tan alta"
+  },
+  {
+   "valor": "13,75 %",
+   "texto": "es la tasa de Brasil, la mayor de la lista"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El Banco de Japón subió el 18 de diciembre su tasa de referencia del 1,25 % al 1,5 %. Fue la tercera suba en menos de un año y tuvo dos votos en contra dentro del directorio."
+  },
+  {
+   "g": "barras",
+   "titulo": "Japón, la más baja; Brasil, la más alta",
+   "sub": "Tasa de referencia, en % (diciembre de 2026)",
+   "items": [
+    {
+     "n": "Japón",
+     "v": 1.5,
+     "t": "1,5 %",
+     "d": true
+    },
+    {
+     "n": "Taiwán",
+     "v": 2.125,
+     "t": "2,125 %"
+    },
+    {
+     "n": "Zona euro",
+     "v": 2.75,
+     "t": "2,75 %"
+    },
+    {
+     "n": "Reino Unido",
+     "v": 4,
+     "t": "4 %"
+    },
+    {
+     "n": "Estados Unidos",
+     "v": 4.25,
+     "t": "4 a 4,25 %"
+    },
+    {
+     "n": "México",
+     "v": 6.25,
+     "t": "6,25 %"
+    },
+    {
+     "n": "Brasil",
+     "v": 13.75,
+     "t": "13,75 %"
+    }
+   ],
+   "fuente": "Bancos centrales de cada país"
+  },
+  {
+   "h": "Por qué subió"
+  },
+  {
+   "p": "La entidad vinculó la decisión a la inflación por la energía, la debilidad del yen y la demanda ligada a la inteligencia artificial. Japón importa casi toda la energía que consume, y la crisis por la guerra con Irán encareció esas compras."
+  },
+  {
+   "h": "Para qué sirve comparar"
+  },
+  {
+   "p": "La tasa de referencia es el piso de lo que cuesta pedir dinero prestado en cada economía. Una tasa alta encarece los créditos y busca frenar la inflación; una baja los abarata. Por eso, tomar un préstamo en Brasil es mucho más caro que en Japón."
+  },
+  {
+   "p": "La comparación tiene un límite: cada banco central usa un instrumento algo distinto. En la zona euro, por ejemplo, se toma la tasa de depósito."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/america/mundo/2026/12/18/el-banco-de-japon-subio-las-tasas-de-interes-al-15-por-el-avance-de-la-inflacion-y-la-caida-del-yen/"
+  },
+  {
+   "medio": "Euronews",
+   "url": "https://es.euronews.com/2026/12/18/el-banco-de-japon-sube-el-tipo-en-torno-al-15-para-estabilizar-la-inflacion-maximo-en-31-a"
+  }
+ ]
+}

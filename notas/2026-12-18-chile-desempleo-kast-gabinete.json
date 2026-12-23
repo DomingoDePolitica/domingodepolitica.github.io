@@ -3,7 +3,7 @@
  "fecha": "2026-12-18",
  "hora": "19:30",
  "titulo": "Más de un millón sin trabajo y Kast cambia su gabinete por cuarta vez en nueve meses",
- "bajada": "El desempleo en Chile llegó al 10 % en el trimestre agosto-octubre, según el INE: la primera vez en cinco años con dos dígitos.",
+ "bajada": "El desempleo llegó al 10 % por primera vez en cinco años. El presidente José Antonio Kast sumó a dos dirigentes de la derecha tradicional a su gabinete.",
  "etiqueta": "Política, Chile",
  "secciones": [
   "politica",
@@ -12,22 +12,56 @@
  "regiones": [
   "latam"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El desempleo en Chile llegó al 10 % en el trimestre agosto-octubre, según el INE: la primera vez en cinco años con dos dígitos."
+   "p": "El desempleo en Chile llegó al 10 % en el trimestre de agosto a octubre, según el Instituto Nacional de Estadísticas. Es la primera vez en cinco años que alcanza los dos dígitos: más de un millón de personas buscan trabajo."
   },
   {
-   "p": "Este viernes, Diego Schalper (RN) asumió en Trabajo en lugar de Tomás Rau, que renunció tras hablar de diferencias con el Gobierno sobre las prioridades económicas. Ximena Rincón pasó a Economía y Guillermo Ramírez (UDI), a Energía."
+   "g": "puntos",
+   "n": 10,
+   "titulo": "El dato que complica a Kast",
+   "grande": "10 de cada 100",
+   "texto": "personas de la fuerza laboral de Chile no tienen trabajo y lo buscan.",
+   "fuente": "INE de Chile, trimestre agosto-octubre de 2026"
   },
   {
-   "p": "Kast dijo que los cambios no son para cambiar el rumbo, sino para recorrerlo más rápido, y que la prioridad es crear trabajo."
+   "h": "Quiénes entran"
+  },
+  {
+   "li": "Diego Schalper (Renovación Nacional) asumió en Trabajo."
+  },
+  {
+   "li": "Guillermo Ramírez (Unión Demócrata Independiente) asumió en Energía."
+  },
+  {
+   "li": "Ximena Rincón quedó al frente de Economía."
+  },
+  {
+   "p": "Schalper reemplaza a Tomás Rau, que renunció después de hablar de diferencias con el Gobierno sobre las prioridades económicas."
+  },
+  {
+   "h": "La lectura política"
+  },
+  {
+   "p": "Los dos nuevos ministros vienen de Chile Vamos, la coalición de la derecha tradicional. Su llegada generó molestia en el Partido Republicano, el de Kast. El presidente dijo que los cambios no son para modificar el rumbo, sino para recorrerlo más rápido, y que la prioridad es crear trabajo."
+  },
+  {
+   "p": "El contexto económico no ayuda: la inflación subió al 4,8 % anual en noviembre y se estima que el PIB caiga 0,5 % este año."
   }
  ],
- "pregunta": "¿Los nuevos ministros van a bajar el desempleo?",
  "fuentes": [
   {
-   "medio": "El Dínamo · T13 · Diario Financiero · CNN Chile · Gobierno de Chile"
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/kast-realiza-su-cuarto-cambio-de-gabinete-reconoce-criticas-y-enfrenta-molestia-republicana-por-mayor-presencia-de-chile-vamos/"
+  },
+  {
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/18/kast-renovo-por-cuarta-vez-su-gabinete-cambio-a-los-ministros-de-trabajo-y-energia/"
+  },
+  {
+   "medio": "Emol",
+   "titulo": "IPC de noviembre sube más de lo esperado e inflación anual llega a 4,8%",
+   "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219261/ipc-noviembre-2026.html"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhGcTW7AZEH/",
@@ -35,5 +69,20 @@
   "paises": [
    "CHL"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "10 %",
+   "texto": "es la tasa de desempleo (agosto a octubre)"
+  },
+  {
+   "valor": "4",
+   "texto": "cambios de gabinete en nueve meses"
+  },
+  {
+   "valor": "−0,5 %",
+   "texto": "es la estimación para el PIB de 2026"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

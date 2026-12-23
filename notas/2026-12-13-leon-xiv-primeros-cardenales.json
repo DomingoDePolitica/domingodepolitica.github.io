@@ -3,7 +3,7 @@
  "fecha": "2026-12-13",
  "hora": "19:30",
  "titulo": "León XIV nombra a sus primeros siete cardenales",
- "bajada": "El papa anunció este domingo, al final del Ángelus, los primeros cardenales de su pontificado: cuatro europeos (Italia, Francia, Inglaterra y Croacia) y tres de fuera de Europa (Estados Unidos, Angola y Etiopía).",
+ "bajada": "Son cuatro europeos, dos africanos y un estadounidense. Ninguno es latinoamericano. Recibirán el birrete rojo el 22 de febrero de 2027.",
  "etiqueta": "Iglesia, Vaticano",
  "secciones": [
   "sociedad"
@@ -11,19 +11,69 @@
  "regiones": [
   "europa"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El papa anunció este domingo, al final del Ángelus, los primeros cardenales de su pontificado: cuatro europeos (Italia, Francia, Inglaterra y Croacia) y tres de fuera de Europa (Estados Unidos, Angola y Etiopía). Ninguno es latinoamericano."
+   "p": "El papa León XIV anunció el domingo 13 de diciembre, al final del Ángelus, los primeros cardenales de su pontificado. Los va a crear el 22 de febrero de 2027, en el primer día de un consistorio extraordinario que reunirá en Roma a cardenales de todo el mundo hasta el 25 de ese mes."
   },
   {
-   "p": "Recibirán el birrete rojo el 22 de febrero de 2027, en un consistorio extraordinario en Roma. Los siete tienen menos de 80 años, por lo que podrán votar en un futuro cónclave: según los datos difundidos, habría 122 cardenales electores, por encima del tope de 120 que fija la norma."
+   "h": "De dónde son"
+  },
+  {
+   "li": "Cuatro europeos: de Italia, Francia, Inglaterra y Croacia."
+  },
+  {
+   "li": "Dos africanos: de Angola y Etiopía."
+  },
+  {
+   "li": "Uno de Estados Unidos, el arzobispo de Nueva York."
+  },
+  {
+   "p": "Entre ellos están también los arzobispos de París y de Westminster, y el italiano Filippo Iannone, que ocupa el cargo que tenía Robert Prevost en la Curia antes de ser elegido papa."
+  },
+  {
+   "g": "columnas",
+   "titulo": "El grupo que elige al papa será más chico que en 2025",
+   "sub": "Cardenales con derecho a voto",
+   "items": [
+    {
+     "n": "Cónclave de 2025",
+     "v": 133,
+     "t": "133"
+    },
+    {
+     "n": "Febrero de 2027",
+     "v": 122,
+     "t": "122",
+     "d": true
+    }
+   ],
+   "fuente": "Vatican News y agencias"
+  },
+  {
+   "h": "Qué cambia para un futuro cónclave"
+  },
+  {
+   "p": "Los siete tienen menos de 80 años, así que podrían votar. Habrá 122 electores, dos más que el límite de 120 que fijó Pablo VI y que los papas pueden exceptuar. En 2027, además, doce cardenales cumplen 80 años y pierden ese derecho."
+  },
+  {
+   "p": "Según Vatican News, Europa tendrá 45 electores y América, 35."
   }
  ],
- "pregunta": "¿Qué te parece la elección del papa?",
  "fuentes": [
   {
-   "medio": "Infobae · AP"
+   "medio": "Vatican News",
+   "titulo": "Pope Leo XIV announces 7 new cardinals",
+   "url": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html"
+  },
+  {
+   "medio": "EWTN News",
+   "titulo": "¿Cómo cambia el Colegio de Cardenales con los nombramientos del Papa León XIV?",
+   "url": "https://www.ewtnnews.com/es/vaticano/colegio-de-cardenales-nombramientos-del-papa-leon-xiv"
+  },
+  {
+   "medio": "El Litoral",
+   "titulo": "León XIV designó a los primeros siete cardenales de su pontificado",
+   "url": "https://www.ellitoral.com/internacionales/leonxiv-vaticano-cardenales-conclave_0_igLGTy5KNp.html"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg5lhFkz6wW/",
@@ -38,5 +88,20 @@
     41.9
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "7",
+   "texto": "cardenales nuevos, los primeros de su pontificado"
+  },
+  {
+   "valor": "122",
+   "texto": "podrán votar en un cónclave desde febrero"
+  },
+  {
+   "valor": "120",
+   "texto": "es el tope que fija la norma, aunque el papa puede superarlo"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

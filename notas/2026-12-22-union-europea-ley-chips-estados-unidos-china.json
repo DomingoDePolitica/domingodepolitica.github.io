@@ -1,0 +1,97 @@
+{
+ "slug": "union-europea-ley-chips-estados-unidos-china",
+ "fecha": "2026-12-22",
+ "hora": "09:00",
+ "tipo": "placa",
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhPyr24ja-s/",
+ "titulo": "Europa le reprocha a Washington su ley de chips",
+ "bajada": "La norma obliga a los aliados a copiar las restricciones de Estados Unidos a China. La empresa europea más expuesta es la neerlandesa ASML.",
+ "etiqueta": "Tecnología, Unión Europea",
+ "secciones": [
+  "geopolitica",
+  "ciencia"
+ ],
+ "regiones": [
+  "europa",
+  "eeuu"
+ ],
+ "mapa": {
+  "paises": [
+   "NLD"
+  ],
+  "puntos": [
+   [
+    5.42,
+    51.41
+   ]
+  ],
+  "zoom": 0.7
+ },
+ "datos": [
+  {
+   "valor": "331 a 0",
+   "texto": "fue la votación en la Cámara de Representantes"
+  },
+  {
+   "valor": "1",
+   "texto": "firma falta: la de Trump"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "La Unión Europea \"lamenta\" la ley de Estados Unidos que endurece los controles a la exportación de tecnología para fabricar chips. Lo dijo Ursula von der Leyen, presidenta de la Comisión Europea, que pidió revisarla antes de que entre en vigor."
+  },
+  {
+   "h": "Qué le molesta a Europa"
+  },
+  {
+   "p": "La norma obliga a los aliados a aplicar las mismas restricciones que Estados Unidos a las ventas a China. Si no lo hacen, Washington podría aplicarlas por su cuenta a empresas de otros países. Para Bruselas, es imponer sus leyes fuera de su territorio, \"incluso a sus socios más cercanos\"."
+  },
+  {
+   "h": "El caso ASML"
+  },
+  {
+   "p": "La más expuesta es ASML, de Países Bajos, el mayor fabricante europeo de máquinas para hacer chips. Sus equipos son una pieza clave de la industria mundial."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo sigue la ley",
+   "items": [
+    {
+     "f": "21 de diciembre de 2026",
+     "t": "El Senado ya la aprobó por unanimidad y China advierte que se opondrá."
+    },
+    {
+     "f": "22 de diciembre",
+     "t": "Von der Leyen pide revisarla. Pekín consulta a sus fabricantes por el impacto."
+    },
+    {
+     "f": "Pendiente",
+     "t": "Trump todavía no dijo si la va a firmar."
+    }
+   ],
+   "fuente": "SiliconANGLE, Euronews y Reuters"
+  },
+  {
+   "h": "La reacción de China"
+  },
+  {
+   "p": "Pekín pidió a sus dos grandes fabricantes de memorias, CXMT y YMTC, que informen cuántos equipos y repuestos tienen, según el Financial Times. Su Cancillería anticipó que va a tomar \"contramedidas\"."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Euronews",
+   "url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
+  },
+  {
+   "medio": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/"
+  },
+  {
+   "medio": "US News (Reuters)",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-22/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports"
+  }
+ ]
+}

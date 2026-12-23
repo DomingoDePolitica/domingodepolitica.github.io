@@ -3,7 +3,7 @@
  "fecha": "2026-12-21",
  "hora": "12:30",
  "titulo": "La ONU se queda sin sucesor para Guterres y nadie logra destrabarlo",
- "bajada": "António Guterres deja el cargo el 31 de diciembre y, tras 11 votaciones informales, el Consejo de Seguridad no tiene sucesor: ningún candidato logró el apoyo de los cinco miembros permanentes con poder de veto.",
+ "bajada": "El Consejo de Seguridad votó 11 veces sin acuerdo. La guyanesa Catherine Pollard quedaría al frente de forma interina desde enero.",
  "etiqueta": "Diplomacia, ONU",
  "secciones": [
   "geopolitica"
@@ -11,22 +11,70 @@
  "regiones": [
   "eeuu"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "António Guterres deja el cargo el 31 de diciembre y, tras 11 votaciones informales, el Consejo de Seguridad no tiene sucesor: ningún candidato logró el apoyo de los cinco miembros permanentes con poder de veto."
+   "p": "António Guterres deja el cargo de secretario general de la ONU el 31 de diciembre y no tiene sucesor. Tras 11 votaciones informales, el Consejo de Seguridad no logró que un candidato tuviera el visto bueno de sus cinco miembros permanentes: Estados Unidos, Rusia, China, Francia y el Reino Unido, que tienen poder de veto."
   },
   {
-   "p": "La costarricense Rebeca Grynspan encabezó la última votación con 10 apoyos, pero dos miembros permanentes se opusieron; el argentino Rafael Grossi tuvo el rechazo de tres. Cuatro de los siete candidatos son de América Latina y el Caribe."
+   "h": "Quiénes quedaron más cerca"
   },
   {
-   "p": "Según diplomáticos, la interina sería la guyanesa Catherine Pollard, por unos dos meses. La decisión final es de la Asamblea General. Sería la primera vez desde 1961 que la ONU se queda sin un secretario general electo."
+   "li": "Rebeca Grynspan, de Costa Rica, encabezó la última votación con 10 apoyos, pero tuvo el rechazo de dos miembros permanentes."
+  },
+  {
+   "li": "Rafael Grossi, de Argentina, tuvo el rechazo de tres."
+  },
+  {
+   "p": "De los siete candidatos, cuatro son de América Latina y el Caribe."
+  },
+  {
+   "h": "Quién queda a cargo"
+  },
+  {
+   "p": "El Consejo recomendó a la guyanesa Catherine Pollard como jefa interina por unos dos meses. La decisión final es de la Asamblea General. Sería el primer interinato desde 1961."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El calendario",
+   "items": [
+    {
+     "f": "17 de diciembre",
+     "t": "Fracasa la votación número 11."
+    },
+    {
+     "f": "18 de diciembre",
+     "t": "El Consejo acuerda recomendar a Catherine Pollard."
+    },
+    {
+     "f": "22 de diciembre",
+     "t": "La Asamblea General discute los próximos pasos."
+    },
+    {
+     "f": "31 de diciembre",
+     "t": "Termina el mandato de Guterres."
+    }
+   ],
+   "fuente": "AP, Al Jazeera e Infobae"
+  },
+  {
+   "h": "Qué falta"
+  },
+  {
+   "p": "El Consejo tiene que seguir votando hasta que un candidato reúna al menos nueve apoyos y ningún veto."
   }
  ],
- "pregunta": "¿Quién debería dirigir la ONU?",
  "fuentes": [
   {
-   "medio": "AP, \"Consejo de Seguridad de la ONU acuerda que alta funcionaria funja como secretaria general interina\" (18/12/2026) · Al Jazeera, \"Security Council fails to break deadlock over next UN secretary-general\" (17/12/2026)"
+   "medio": "Infobae (EFE)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/22/temas-del-dia-de-efe-news-latino-del-martes-22-de-diciembre/"
+  },
+  {
+   "medio": "Outlook India",
+   "url": "https://www.outlookindia.com/international/un-catherine-pollard-interim-chief-guterres-successor-deadlock"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "Security Council fails to break deadlock over next UN secretary-general"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhNhiE-z9Tc/",
@@ -37,5 +85,20 @@
     40.75
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "11",
+   "texto": "votaciones informales sin resultado"
+  },
+  {
+   "valor": "31/12",
+   "texto": "deja el cargo António Guterres"
+  },
+  {
+   "valor": "1961",
+   "texto": "fue la última vez que hubo un interinato"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

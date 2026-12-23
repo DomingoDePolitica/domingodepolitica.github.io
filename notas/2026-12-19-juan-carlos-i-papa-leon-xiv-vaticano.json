@@ -3,7 +3,7 @@
  "fecha": "2026-12-19",
  "hora": "19:30",
  "titulo": "Juan Carlos I vuelve al Vaticano 12 años después, y sin una sola foto oficial",
- "bajada": "El papa León XIV recibió este sábado al rey emérito de España en una audiencia privada, fuera de la agenda pública. Fue su primer encuentro con un papa desde abril de 2014, dos meses antes de abdicar en Felipe VI.",
+ "bajada": "León XIV recibió en privado al rey emérito de España. La audiencia no figuró en la agenda pública y no se difundieron imágenes oficiales.",
  "etiqueta": "Religión, Vaticano",
  "secciones": [
   "sociedad",
@@ -12,19 +12,72 @@
  "regiones": [
   "europa"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "El papa León XIV recibió este sábado al rey emérito de España en una audiencia privada, fuera de la agenda pública. Fue su primer encuentro con un papa desde abril de 2014, dos meses antes de abdicar en Felipe VI."
+   "p": "El papa León XIV recibió el sábado 19 de diciembre a Juan Carlos I, rey emérito de España, en una audiencia privada en el Palacio Apostólico. El encuentro duró alrededor de una hora y veinte minutos, según medios españoles."
   },
   {
-   "p": "Juan Carlos, de 88 años y nacido en Roma, vive en Abu Dabi desde agosto de 2020. La Fiscalía archivó en 2022 las investigaciones sobre su patrimonio. En junio, el papa visitó España y se reunió con el resto de la familia real."
+   "p": "No figuró en la agenda pública del Vaticano ni hubo fotos oficiales. Tampoco se informó de qué hablaron."
+  },
+  {
+   "h": "Por qué llama la atención"
+  },
+  {
+   "p": "Fue su primera reunión con un papa desde abril de 2014, cuando lo recibió Francisco junto a la reina Sofía. Unos dos meses después abdicó en su hijo, Felipe VI."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Del trono al Vaticano",
+   "items": [
+    {
+     "f": "1938",
+     "t": "Nace en Roma, durante el exilio de su familia."
+    },
+    {
+     "f": "Abril de 2014",
+     "t": "Última audiencia con un papa, Francisco."
+    },
+    {
+     "f": "Junio de 2014",
+     "t": "Abdica en Felipe VI."
+    },
+    {
+     "f": "Agosto de 2020",
+     "t": "Se instala en Abu Dabi."
+    },
+    {
+     "f": "2022",
+     "t": "La Fiscalía archiva las investigaciones sobre su patrimonio."
+    },
+    {
+     "f": "19 de diciembre de 2026",
+     "t": "León XIV lo recibe en el Vaticano."
+    }
+   ],
+   "fuente": "Euronews, El Nuevo Día e Infobae"
+  },
+  {
+   "h": "El antecedente de junio"
+  },
+  {
+   "p": "León XIV viajó a España en junio y se reunió con otros miembros de la familia real. Fue la primera visita de un papa al país en 15 años."
   }
  ],
- "pregunta": "¿Juan Carlos I debería volver a vivir en España?",
  "fuentes": [
   {
-   "medio": "Europa Press / Infobae, El Debate, The Objective · 19/12/2026"
+   "medio": "Euronews",
+   "titulo": "León XIV recibe a Juan Carlos I en el Vaticano, su primer encuentro con un Papa desde 2014",
+   "url": "https://es.euronews.com/2026/12/19/leon-xiv-recibe-a-juan-carlos-i-en-el-vaticano-su-primer-encuentro-con-un-papa-desde-2014"
+  },
+  {
+   "medio": "El Nuevo Día",
+   "titulo": "El papa León XIV se reúne en privado con Juan Carlos I",
+   "url": "https://www.elnuevodia.com/noticias/mundo/notas/el-papa-leon-xiv-se-reune-en-privado-con-juan-carlos-i/"
+  },
+  {
+   "medio": "Vozpópuli",
+   "titulo": "Juan Carlos I se reúne en audiencia privada con León XIV en su primer encuentro con un papa en 12 años",
+   "url": "https://www.vozpopuli.com/internacional/juan-carlos-i-se-reune-en-audiencia-privada-con-leon-xiv.html"
   }
  ],
  "instagram": "https://www.instagram.com/reel/DhJBnauvZQy/",
@@ -35,5 +88,20 @@
     41.9
    ]
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "12 años",
+   "texto": "pasaron desde su última audiencia con un papa"
+  },
+  {
+   "valor": "88",
+   "texto": "años tiene Juan Carlos I"
+  },
+  {
+   "valor": "8.º",
+   "texto": "papa que conoce en su vida"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }

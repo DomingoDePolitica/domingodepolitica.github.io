@@ -3,7 +3,7 @@
  "fecha": "2026-12-15",
  "hora": "19:30",
  "titulo": "Seis países firman la \"Ruta Trump\" en el G20 de Miami",
- "bajada": "En el último día de la cumbre, en Doral (Florida), Estados Unidos, Azerbaiyán, Armenia, Turquía, Kazajistán y Uzbekistán firmaron una declaración para ampliar este corredor.",
+ "bajada": "El corredor cruza el sur de Armenia y conecta el Cáucaso con Asia Central sin pasar por Rusia ni por Irán. Todavía no hay fecha de apertura.",
  "etiqueta": "G20, Cáucaso",
  "secciones": [
   "geopolitica",
@@ -13,22 +13,60 @@
   "asia",
   "eeuu"
  ],
- "corta": true,
  "cuerpo": [
   {
-   "p": "En el último día de la cumbre, en Doral (Florida), Estados Unidos, Azerbaiyán, Armenia, Turquía, Kazajistán y Uzbekistán firmaron una declaración para ampliar este corredor."
+   "p": "Estados Unidos, Azerbaiyán, Armenia, Turquía, Kazajistán y Uzbekistán firmaron una declaración para ampliar la llamada \"Ruta Trump\", en el último día de la cumbre del G20 en Doral, Florida."
   },
   {
-   "p": "La ruta es un tramo de 42 km por el sur de Armenia (región de Siunik) que une a Azerbaiyán con Najicheván, con ferrocarril, energía y telecomunicaciones. Nació del acuerdo de paz entre Armenia y Azerbaiyán firmado el año pasado en la Casa Blanca."
+   "h": "Qué es"
   },
   {
-   "p": "La declaración no fija fechas de apertura ni montos de inversión, y el tratado de paz todavía no entró en vigor."
+   "p": "Es un corredor de 42 kilómetros por la región de Siunik, en el sur de Armenia. Une a Azerbaiyán con Najicheván, su territorio separado del resto del país. El plan incluye ferrocarril, energía y telecomunicaciones."
+  },
+  {
+   "h": "Por qué importa"
+  },
+  {
+   "p": "Conecta el Cáucaso y Asia Central con Turquía sin atravesar Rusia ni Irán. Por eso interesa a Kazajistán y Uzbekistán, que buscan otra salida para su comercio y comprometieron más de 350 millones de dólares en infraestructura."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "De la paz al corredor",
+   "items": [
+    {
+     "f": "2025",
+     "t": "Armenia y Azerbaiyán firman un acuerdo de paz en la Casa Blanca, que da origen a la ruta."
+    },
+    {
+     "f": "15 de diciembre de 2026",
+     "t": "Seis países firman la declaración para ampliarla."
+    },
+    {
+     "f": "Sin fecha",
+     "t": "Falta definir la apertura y el monto total de la inversión."
+    }
+   ],
+   "fuente": "AP, Armenpress y RFE/RL"
+  },
+  {
+   "h": "Lo que falta"
+  },
+  {
+   "p": "La declaración no fija plazos ni montos totales. Y el tratado de paz entre Armenia y Azerbaiyán todavía no entró en vigor."
   }
  ],
- "pregunta": "¿Qué cambia para el comercio entre Asia y Europa si este corredor se concreta?",
  "fuentes": [
   {
-   "medio": "AP, Armenpress e Infobae (15/12/2026)"
+   "medio": "RFE/RL",
+   "url": "https://www.rferl.org/a/trump-tripp-caucasus-central-asia-corridor-trade/33920475.html"
+  },
+  {
+   "medio": "Al-Monitor",
+   "url": "https://www.al-monitor.com/originals/2026/12/trumps-peace-corridor-gains-backing-kazakhstan-uzbekistan"
+  },
+  {
+   "medio": "Interfax",
+   "url": "https://interfax.com/newsroom/top-stories/120362/"
   }
  ],
  "instagram": "https://www.instagram.com/reel/Dg-uqT1uMsV/",
@@ -40,5 +78,20 @@
    "KAZ",
    "UZB"
   ]
- }
+ },
+ "datos": [
+  {
+   "valor": "42 km",
+   "texto": "tiene el tramo por Armenia"
+  },
+  {
+   "valor": "6",
+   "texto": "países firmaron la declaración"
+  },
+  {
+   "valor": "US$ 350 M",
+   "texto": "comprometieron Kazajistán y Uzbekistán, al menos"
+  }
+ ],
+ "modificado": "2026-12-23T11:20:00-03:00"
 }
