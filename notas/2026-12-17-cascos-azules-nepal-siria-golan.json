@@ -1,0 +1,45 @@
+{
+ "slug": "cascos-azules-nepal-siria-golan",
+ "fecha": "2026-12-17",
+ "hora": "12:30",
+ "titulo": "Mueren cuatro cascos azules de Nepal en el sur de Siria",
+ "bajada": "Según la ONU, el miércoles 16 de diciembre una posición de la misión de observación en el Golán, cerca del monte Hermón, recibió fuego de artillería del ejército israelí.",
+ "etiqueta": "ONU, Siria",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "medio",
+  "asia"
+ ],
+ "corta": true,
+ "cuerpo": [
+  {
+   "p": "Según la ONU, el miércoles 16 de diciembre una posición de la misión de observación en el Golán, cerca del monte Hermón, recibió fuego de artillería del ejército israelí. Murieron cuatro soldados nepalíes y hay al menos diez heridos."
+  },
+  {
+   "p": "Israel dijo que el impacto fue involuntario y el primer ministro Gadi Eisenkot ordenó una investigación. Nepal lo calificó de inaceptable, Siria lo condenó y António Guterres expresó su profundo pesar."
+  },
+  {
+   "p": "La misión vigila desde 1974 la zona de separación entre Israel y Siria. Su mandato vence el 31 de diciembre y el Consejo de Seguridad debe decidir si lo renueva."
+  }
+ ],
+ "pregunta": "¿Qué creés que debería cambiar en las misiones de paz de la ONU?",
+ "fuentes": [
+  {
+   "medio": "Al Jazeera, Noticias ONU, BBC y Reuters"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhDOZa6v_Gp/",
+ "mapa": {
+  "paises": [
+   "SYR"
+  ],
+  "puntos": [
+   [
+    35.86,
+    33.3
+   ]
+  ]
+ }
+}

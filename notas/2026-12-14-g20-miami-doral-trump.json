@@ -1,0 +1,46 @@
+{
+ "slug": "g20-miami-doral-trump",
+ "fecha": "2026-12-14",
+ "hora": "12:30",
+ "titulo": "El G20 se reúne en el club de golf de Trump: ausencias, agenda y Xi",
+ "bajada": "Las mayores economías del mundo se reúnen hoy y mañana en Doral, cerca de Miami.",
+ "etiqueta": "Cumbre, G20",
+ "secciones": [
+  "geopolitica",
+  "economia"
+ ],
+ "regiones": [
+  "eeuu"
+ ],
+ "corta": true,
+ "cuerpo": [
+  {
+   "p": "Las mayores economías del mundo se reúnen hoy y mañana en Doral, cerca de Miami. Es la primera cumbre del G20 en Estados Unidos desde 2009: 19 países, la Unión Europea y la Unión Africana, con cerca del 85 % de la economía mundial."
+  },
+  {
+   "p": "Sudáfrica, miembro fundador, no fue invitada. Putin no viajó: Rusia está representada por su canciller, Serguéi Lavrov, y Trump dijo que Putin se sumaría por video. Ucrania tampoco fue invitada."
+  },
+  {
+   "p": "La agenda de la Casa Blanca: menos regulaciones, más energía e innovación tecnológica. El martes, Trump cena con Xi Jinping. Todavía no está claro si habrá una declaración final firmada por todos."
+  }
+ ],
+ "pregunta": "¿Qué debería salir de esta cumbre?",
+ "fuentes": [
+  {
+   "medio": "Al Jazeera, \"Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion\" (13/12/2026)"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/Dg7f9R6zNAV/",
+ "youtube": "AnSV3oWo4Z0",
+ "mapa": {
+  "paises": [
+   "USA"
+  ],
+  "puntos": [
+   [
+    -80.34,
+    25.82
+   ]
+  ]
+ }
+}

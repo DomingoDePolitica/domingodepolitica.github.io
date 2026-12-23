@@ -1,0 +1,40 @@
+{
+ "slug": "ecuador-peru-emergencia-el-nino",
+ "fecha": "2026-12-14",
+ "hora": "19:30",
+ "titulo": "Ecuador y Perú declaran la emergencia por El Niño",
+ "bajada": "Los dos países tomaron la decisión el domingo 13 de diciembre, por 90 días.",
+ "etiqueta": "Clima, Ecuador y Perú",
+ "secciones": [
+  "sociedad"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "corta": true,
+ "cuerpo": [
+  {
+   "p": "Los dos países tomaron la decisión el domingo 13 de diciembre, por 90 días. En Ecuador, la emergencia nacional busca movilizar hasta US$980 millones; según la Secretaría de Gestión de Riesgos, las lluvias dejan 63 muertos y unos 123.000 damnificados desde fines de agosto."
+  },
+  {
+   "p": "En Perú, el Ministerio de Salud declaró la emergencia sanitaria en los 24 departamentos y el Callao. Hasta el 10 de diciembre hubo más de 154.000 casos de dengue y 193 muertes, frente a 39.000 casos y 56 muertes en el mismo período de 2025."
+  },
+  {
+   "p": "Para la Organización Meteorológica Mundial, es el Niño más intenso desde 1950. Las cifras son preliminares."
+  }
+ ],
+ "pregunta": "¿Cómo se está preparando tu país para El Niño?",
+ "fuentes": [
+  {
+   "medio": "Bloomberg Línea, AFP, El Tiempo y Primicias (14/12/2026)"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/Dg8KASHB14G/",
+ "youtube": "1PZhRioZTJg",
+ "mapa": {
+  "paises": [
+   "ECU",
+   "PER"
+  ]
+ }
+}

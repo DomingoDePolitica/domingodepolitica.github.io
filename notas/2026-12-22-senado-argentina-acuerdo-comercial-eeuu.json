@@ -1,0 +1,40 @@
+{
+ "slug": "senado-argentina-acuerdo-comercial-eeuu",
+ "fecha": "2026-12-22",
+ "hora": "12:30",
+ "titulo": "Milei se juega hoy en el Senado el acuerdo comercial con Trump",
+ "bajada": "El Senado argentino vota desde el mediodía el Acuerdo de Comercio e Inversión Recíprocos con Estados Unidos, firmado en febrero. Si se aprueba, pasa a Diputados.",
+ "etiqueta": "Comercio, Argentina",
+ "secciones": [
+  "economia",
+  "politica"
+ ],
+ "regiones": [
+  "latam",
+  "eeuu"
+ ],
+ "corta": true,
+ "cuerpo": [
+  {
+   "p": "El Senado argentino vota desde el mediodía el Acuerdo de Comercio e Inversión Recíprocos con Estados Unidos, firmado en febrero. Si se aprueba, pasa a Diputados."
+  },
+  {
+   "p": "Estados Unidos dejaría sin recargo extra a 1.675 productos argentinos, y Argentina eliminaría los aranceles a 221 productos estadounidenses y bajaría al 2 % los de 20 autopartes."
+  },
+  {
+   "p": "La Libertad Avanza no tiene mayoría propia y el quórum estuvo en duda. El peronismo cuestiona que la mayoría de las obligaciones recaen sobre Argentina; sus defensores dicen que da reglas estables. A las 20:30, Milei habla por cadena nacional."
+  }
+ ],
+ "pregunta": "¿El acuerdo le conviene a Argentina?",
+ "fuentes": [
+  {
+   "medio": "C5N, \"El Senado debate el acuerdo comercial con Estados Unidos en medio de las críticas de la oposición\", 22/12/2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhQGkz2Sgcz/",
+ "mapa": {
+  "paises": [
+   "ARG"
+  ]
+ }
+}

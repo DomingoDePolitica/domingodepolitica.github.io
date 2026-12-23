@@ -1,0 +1,100 @@
+{
+ "slug": "vox-investidura-feijoo-espana",
+ "fecha": "2026-12-22",
+ "hora": "19:30",
+ "titulo": "Vox le asegura a Feijóo el gobierno de España, pero no dice si va a entrar",
+ "bajada": "Santiago Abascal da por hecha la investidura del líder del Partido Popular. Lo que falta definir es si Vox tendrá ministros o apoyará desde afuera.",
+ "etiqueta": "Política, España",
+ "secciones": [
+  "politica"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "cuerpo": [
+  {
+   "p": "Alberto Núñez Feijóo tiene los votos para ser presidente del Gobierno de España. Lo confirmó este martes el líder de Vox, Santiago Abascal, al recoger su acta de diputado en el Congreso: dijo que la investidura «está hecha» y que los votos de su partido servirán para que Pedro Sánchez deje La Moncloa."
+  },
+  {
+   "p": "El apoyo no depende de que antes se firme un pacto de gobierno. Es la primera vez que Abascal habla en público de la negociación, que los dos partidos llevan con reserva desde las elecciones del 29 de noviembre."
+  },
+  {
+   "h": "Las cuentas en el Congreso"
+  },
+  {
+   "p": "El Partido Popular y sus aliados tienen 134 diputados y Vox, 52. Juntos llegan a 186, diez más que la mayoría absoluta de 176. Pedro Sánchez, del PSOE, sigue en funciones hasta que haya un nuevo presidente."
+  },
+  {
+   "h": "La gran duda: adentro o afuera"
+  },
+  {
+   "p": "Abascal no aclaró si Vox va a formar parte de una coalición con ministros propios o si solo va a facilitar la investidura. Según explicó, eso se decidirá cuando esté cerrado el acuerdo sobre el programa, que no iba a estar listo para la constitución de las Cortes."
+  },
+  {
+   "p": "El método es el mismo que los dos partidos usaron en gobiernos regionales como los de Extremadura, Aragón, Castilla y León y Andalucía: primero el programa y después los cargos. Abascal aseguró que no hay ningún escollo concreto. Según El Independiente, los puntos más tensos son la política migratoria y la política exterior europea."
+  },
+  {
+   "h": "El primer acuerdo: quién preside las cámaras"
+  },
+  {
+   "p": "Lo que ya está cerrado es la presidencia de las dos cámaras, que quedan para el PP con el respaldo de Vox. La candidata para el Congreso es Cayetana Álvarez de Toledo, nacida en Madrid y criada en Buenos Aires. Para el Senado, el elegido es Pedro Rollán."
+  },
+  {
+   "h": "Lo que viene"
+  },
+  {
+   "li": "Miércoles 23 de diciembre: se constituyen las Cortes Generales."
+  },
+  {
+   "li": "Última semana de diciembre: es la fecha que se maneja para las consultas del rey Felipe VI con los partidos. Todavía no está confirmada."
+  },
+  {
+   "li": "Enero: se espera el debate de investidura."
+  },
+  {
+   "p": "Abascal admitió que los dos partidos podrían llegar a la reunión con el rey sin el acuerdo firmado."
+  }
+ ],
+ "pregunta": "¿Vox tiene que entrar al gobierno: sí o no?",
+ "fuentes": [
+  {
+   "medio": "El Independiente",
+   "titulo": "Abascal da por hecha la investidura de Feijóo pero apunta a que podrían llegar sin acuerdo a las consultas con el Rey",
+   "url": "https://www.elindependiente.com/espana/2026/12/22/abascal-da-por-hecha-la-investidura-de-feijoo-y-apunta-a-que-podrian-llegar-sin-acuerdo-a-las-consultas-con-el-rey/",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "El Espectador (EFE)",
+   "titulo": "Vox garantiza la investidura de Feijóo, pero aún negocia si entrará en su Gobierno",
+   "url": "https://www.elespectador.com/mundo/europa/vox-garantiza-la-investidura-de-feijoo-pero-aun-negocia-si-entrara-en-su-gobierno/",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "RTVC",
+   "titulo": "Abascal garantiza la investidura de Feijóo aunque el acuerdo no esté aún cerrado",
+   "url": "https://rtvc.es/abascal-garantiza-la-investidura-de-feijoo-22-diciembre-2026/",
+   "fecha": "22/12/2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhQwFDhJSRK/",
+ "youtube": "jEQDyR-OX14",
+ "mapa": {
+  "paises": [
+   "ESP"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "186",
+   "texto": "diputados suman el PP, sus aliados y Vox"
+  },
+  {
+   "valor": "176",
+   "texto": "hacen falta para la mayoría absoluta"
+  },
+  {
+   "valor": "52",
+   "texto": "son de Vox"
+  }
+ ]
+}

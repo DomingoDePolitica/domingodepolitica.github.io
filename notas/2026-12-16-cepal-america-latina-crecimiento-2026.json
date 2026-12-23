@@ -1,0 +1,112 @@
+{
+ "slug": "cepal-america-latina-crecimiento-2026",
+ "fecha": "2026-12-16",
+ "hora": "19:30",
+ "titulo": "América Latina crecerá menos de lo esperado en 2026, según la CEPAL",
+ "bajada": "El organismo bajó su estimación a 1,9 % y espera un repunte leve en 2027. Guyana es el país que más crece y Cuba, el que más cae.",
+ "etiqueta": "Economía, América Latina",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "cuerpo": [
+  {
+   "p": "La economía de América Latina y el Caribe crecería 1,9 % en 2026, menos que el 2,4 % de 2025 y una décima por debajo de lo que se esperaba en octubre. Lo calcula la Comisión Económica para América Latina y el Caribe (CEPAL) en su balance anual, presentado este miércoles en Santiago de Chile."
+  },
+  {
+   "p": "Para 2027, el organismo proyecta una mejora hasta 2,4 %. Advierte que no alcanza para salir de una etapa larga de bajo crecimiento: entre 2023 y 2027, el promedio anual sería de 2,3 %."
+  },
+  {
+   "h": "Quiénes crecen más y quiénes caen"
+  },
+  {
+   "li": "Guyana: 21 %, por su producción de petróleo."
+  },
+  {
+   "li": "Venezuela: 6,5 %, con la recuperación del sector petrolero."
+  },
+  {
+   "li": "El Salvador, Panamá y Paraguay: 4,5 %."
+  },
+  {
+   "li": "República Dominicana: 4,4 %."
+  },
+  {
+   "li": "Brasil: 2 %. México: 1,9 %. Argentina: 1,2 %."
+  },
+  {
+   "li": "Chile: −0,5 %, por la caída de la minería y el alto desempleo."
+  },
+  {
+   "li": "Haití: −1,5 %."
+  },
+  {
+   "li": "Cuba: −11,5 %, después de caer 3,8 % en 2025."
+  },
+  {
+   "h": "Por qué se frena la región"
+  },
+  {
+   "p": "La CEPAL lo atribuye sobre todo a factores externos, en especial al aumento de la energía y de los alimentos. Eso empujó la inflación: la mediana regional pasó de 3,1 % en diciembre de 2025 a 4,4 % en septiembre de 2026. Con precios más altos, las familias consumen menos y los bancos centrales tienen poco margen para bajar las tasas de interés."
+  },
+  {
+   "p": "También pesan los intereses de la deuda, que les dejan menos recursos a los gobiernos, y los daños de El Niño y de otros desastres naturales."
+  },
+  {
+   "h": "El empleo, el punto débil"
+  },
+  {
+   "p": "La cantidad de personas ocupadas aumentaría 1,2 % en 2026 y 1,1 % en 2027: sería el quinto año seguido de desaceleración. Cerca de la mitad de los trabajadores de la región sigue en la informalidad."
+  },
+  {
+   "h": "Qué recomienda el organismo"
+  },
+  {
+   "p": "La CEPAL propone mantener la estabilidad económica y, a la vez, impulsar la inversión, la productividad y el empleo formal. Las cifras de 2026 son estimaciones y las de 2027, proyecciones: pueden cambiar si suben otra vez los costos de la energía o se endurece el crédito internacional."
+  }
+ ],
+ "pregunta": "¿Cómo ves la economía de tu país para el año que viene?",
+ "fuentes": [
+  {
+   "medio": "CEPAL",
+   "titulo": "Balance Preliminar de las Economías de América Latina y el Caribe 2026",
+   "url": "https://repositorio.cepal.org/server/api/core/bitstreams/d33b1112-5681-499a-ae61-1980496134f8/content",
+   "fecha": "16/12/2026"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "Los países de América Latina que cerrarán 2026 con mayor y menor crecimiento, según último balance de la Cepal",
+   "url": "https://www.bloomberglinea.com/economia/los-paises-de-america-latina-que-cerraran-2026-con-mayor-y-menor-crecimiento-segun-ultimo-balance-de-la-cepal/"
+  },
+  {
+   "medio": "FM Plus",
+   "titulo": "CEPAL: América Latina crecerá 2,4% en 2027 pese a retos de empleo",
+   "url": "https://www.fmplus.cl/categoria/nacional/cepal-america-latina-crecera-24-2027-pese-retos",
+   "fecha": "16/12/2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhBTA7-Q5Tl/",
+ "mapa": {
+  "region": "latam"
+ },
+ "datos": [
+  {
+   "valor": "1,9 %",
+   "texto": "crecería la región en 2026"
+  },
+  {
+   "valor": "2,4 %",
+   "texto": "crecería en 2027"
+  },
+  {
+   "valor": "21 %",
+   "texto": "es la estimación para Guyana, la más alta"
+  },
+  {
+   "valor": "−11,5 %",
+   "texto": "es la de Cuba, la más baja"
+  }
+ ]
+}

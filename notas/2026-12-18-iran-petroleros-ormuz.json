@@ -1,0 +1,45 @@
+{
+ "slug": "iran-petroleros-ormuz",
+ "fecha": "2026-12-18",
+ "hora": "12:30",
+ "titulo": "Irán dice que 4 petroleros explotaron en Ormuz y anuncia una \"nueva fase\" de control",
+ "bajada": "Según la Guardia Revolucionaria, los buques chocaron con minas al usar rutas no autorizadas al este del estrecho, y algunos iban con escolta aérea de EE. UU.",
+ "etiqueta": "Ormuz, Irán",
+ "secciones": [
+  "geopolitica",
+  "economia"
+ ],
+ "regiones": [
+  "medio"
+ ],
+ "corta": true,
+ "cuerpo": [
+  {
+   "p": "Según la Guardia Revolucionaria, los buques chocaron con minas al usar rutas no autorizadas al este del estrecho, y algunos iban con escolta aérea de EE. UU. También advirtió que vigilará más de cerca los trasbordos de crudo entre barcos."
+  },
+  {
+   "p": "Fuentes de seguridad marítima contaron al menos seis petroleros atacados en dos días, en Ormuz, frente a Fuyaira (Emiratos) y junto a Basora (Irak): la mayor ola desde que empezó la guerra, en febrero. EE. UU., que bloquea el petróleo iraní, rechaza la versión de las minas y dice que los canales principales están despejados."
+  },
+  {
+   "p": "Por Ormuz pasa cerca de una quinta parte del petróleo del mundo."
+  }
+ ],
+ "pregunta": "¿quién controla hoy el estrecho de Ormuz?",
+ "fuentes": [
+  {
+   "medio": "Euronews, Reuters y Gulf News (17 y 18/12/2026)"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhFzTL7NDKm/",
+ "mapa": {
+  "paises": [
+   "IRN"
+  ],
+  "puntos": [
+   [
+    56.35,
+    26.55
+   ]
+  ]
+ }
+}

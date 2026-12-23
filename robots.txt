@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://domingodepolitica.github.io/sitemap.xml

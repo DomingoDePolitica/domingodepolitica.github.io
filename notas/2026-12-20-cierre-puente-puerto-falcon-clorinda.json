@@ -1,0 +1,42 @@
+{
+ "slug": "cierre-puente-puerto-falcon-clorinda",
+ "fecha": "2026-12-20",
+ "hora": "19:30",
+ "titulo": "Se cierra el puente entre Paraguay y Argentina por la crecida",
+ "bajada": "Desde las 00:00 de este lunes 21 de diciembre no se puede cruzar por el puente San Ignacio de Loyola, que une Puerto Falcón con Clorinda.",
+ "etiqueta": "Frontera, Paraguay y Argentina",
+ "secciones": [
+  "sociedad"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "corta": true,
+ "cuerpo": [
+  {
+   "p": "Desde las 00:00 de este lunes 21 de diciembre no se puede cruzar por el puente San Ignacio de Loyola, que une Puerto Falcón con Clorinda. El agua inundó la zona de control del lado paraguayo y no se puede trabajar con seguridad."
+  },
+  {
+   "p": "El cierre alcanza a autos, colectivos y camiones. Las aduanas de los dos países recomiendan cruzar por Encarnación–Posadas y piden no mandar más camiones al puente. No hay fecha de reapertura: el paso vuelve a abrir cuando baje el agua."
+  },
+  {
+   "p": "Del lado argentino, en Clorinda, más de 2.000 familias tuvieron que dejar sus casas por la crecida del río Paraguay."
+  }
+ ],
+ "pregunta": "¿Cómo te afecta el cierre de este paso?",
+ "fuentes": [
+  {
+   "medio": "ABC Color, «Cierran temporalmente el paso fronterizo Puerto Falcón-Clorinda por inundaciones», 20 de diciembre de 2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhLch91yngE/",
+ "mapa": {
+  "puntos": [
+   [
+    -57.72,
+    -25.26
+   ]
+  ],
+  "zoom": 1.6
+ }
+}
