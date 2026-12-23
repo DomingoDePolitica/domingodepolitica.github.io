@@ -1,0 +1,187 @@
+{
+ "slug": "paraguay-catastrofe-climatica-decreto-rio-paraguay",
+ "fecha": "2026-12-23",
+ "hora": "19:30",
+ "etiqueta": "Clima, Paraguay",
+ "titulo": "Paraguay declara la catástrofe climática: qué cambia y qué no con el decreto",
+ "bajada": "La medida rige 120 días en todo el territorio y pone a las Fuerzas Armadas a ayudar en evacuaciones y rescates. El río Paraguay está a 19 centímetros de su récord en Asunción.",
+ "secciones": [
+  "sociedad",
+  "politica"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "120",
+   "texto": "días dura la declaración, que se puede prorrogar"
+  },
+  {
+   "valor": "8,82 m",
+   "texto": "midió el río Paraguay en Asunción el 23 de diciembre"
+  },
+  {
+   "valor": "41.919",
+   "texto": "familias afectadas, según el gobierno (22 de diciembre)"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "PRY"
+  ],
+  "puntos": [
+   [
+    -57.64,
+    -25.28
+   ],
+   [
+    -57.43,
+    -23.41
+   ]
+  ]
+ },
+ "cuerpo": [
+  {
+   "p": "El presidente de Paraguay, Pedro Alliana, firmó este miércoles el Decreto N.º 7387, que declara la catástrofe climática en todo el territorio nacional por 120 días prorrogables. Según el historiador Herib Caballero Campos, es la primera vez que el Poder Ejecutivo recurre a esa figura: en crecidas anteriores se usó la declaración de emergencia."
+  },
+  {
+   "p": "La decisión llega con los ríos en niveles muy altos por las lluvias que acompañan al fenómeno de El Niño. En el puerto de Asunción, el río Paraguay amaneció en 8,82 metros, a 19 centímetros de la marca de 1983."
+  },
+  {
+   "g": "linea",
+   "titulo": "El río subió más de cuatro metros en 19 días",
+   "sub": "Nivel del río Paraguay en el puerto de Asunción, en metros, diciembre de 2026",
+   "fuente": "ANNP, Dirección de Meteorología e Hidrología y Municipalidad de Asunción",
+   "items": [
+    {
+     "x": 4,
+     "n": "4 dic.",
+     "v": 4.75,
+     "t": "4,75"
+    },
+    {
+     "x": 13,
+     "n": "13 dic.",
+     "v": 6.63,
+     "t": "6,63"
+    },
+    {
+     "x": 15,
+     "n": "",
+     "v": 7.1,
+     "t": ""
+    },
+    {
+     "x": 18,
+     "n": "18 dic.",
+     "v": 7.7,
+     "t": "7,70"
+    },
+    {
+     "x": 20,
+     "n": "",
+     "v": 8.26,
+     "t": ""
+    },
+    {
+     "x": 23,
+     "n": "23 dic.",
+     "v": 8.82,
+     "t": "8,82",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Qué permite el decreto"
+  },
+  {
+   "p": "La norma habilita a emplear a las Fuerzas Armadas con todos sus medios en cooperación con la defensa civil:"
+  },
+  {
+   "li": "Evacuaciones, búsqueda y rescate por tierra, río y aire."
+  },
+  {
+   "li": "Traslado de personas, animales y ayuda."
+  },
+  {
+   "li": "Instalación de refugios y atención sanitaria."
+  },
+  {
+   "li": "Obras de emergencia y defensas en las riberas."
+  },
+  {
+   "p": "También crea un centro de comando para reunir la información. El comandante de las Fuerzas Militares, el general Manuel Rodríguez, fue designado coordinador del apoyo militar."
+  },
+  {
+   "h": "Qué no cambia"
+  },
+  {
+   "p": "No es un estado de excepción y no suspende garantías ni derechos. Tampoco da a los militares tareas de seguridad interna, no autoriza por sí solo compras directas y no reemplaza las competencias de la Secretaría de Emergencia Nacional ni de los gobiernos locales. Las emergencias que ya estaban vigentes siguen en pie."
+  },
+  {
+   "h": "Cómo se llegó a esta decisión"
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Dos semanas de crecida",
+   "sub": "Principales medidas, diciembre de 2026",
+   "fuente": "Presidencia de Paraguay y medios locales",
+   "items": [
+    {
+     "f": "8 de diciembre",
+     "t": "Un temporal con ráfagas de más de 100 km/h golpea al país."
+    },
+    {
+     "f": "9 de diciembre",
+     "t": "Emergencia por 30 días en Asunción y cinco departamentos (Decreto 7320)."
+    },
+    {
+     "f": "15 de diciembre",
+     "t": "Se promulga la Ley 7757, que amplía el alcance de la emergencia."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Declaración de catástrofe climática (Decreto 7387)."
+    }
+   ]
+  },
+  {
+   "p": "El gobierno informó 41.919 familias afectadas hasta el 22 de diciembre. Los balances de personas fallecidas difieren según la fuente: EFE habla de al menos 26 y otros medios, de 24."
+  },
+  {
+   "h": "Qué puede pasar ahora"
+  },
+  {
+   "p": "Las proyecciones ubican al río en torno a los 9,50 metros en Asunción entre el 26 de diciembre y el 5 de enero, por encima del récord de 9,01 metros. En Concepción ya se superó la marca histórica, con unos 9,65 metros, y en Pilar se espera que llegue a 9,70. Son estimaciones y dependen de las lluvias. Alliana dijo que el pronóstico para el fin de año no es alentador."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Diario HOY",
+   "titulo": "Inédita declaración de catástrofe climática: qué habilita en derecho y qué límites impone",
+   "url": "https://www.hoy.com.py/nacionales/2026/12/23/inedita-declaracion-de-catastrofe-climatica-que-habilita-en-derecho-y-que-limites-impone",
+   "fecha": "2026-12-23"
+  },
+  {
+   "medio": "Última Hora",
+   "titulo": "Paraguay declara por primera vez catástrofe, remarca historiador",
+   "url": "https://www.ultimahora.com/paraguay-declara-por-primera-vez-catastrofe-remarca-historiador",
+   "fecha": "2026-12-23"
+  },
+  {
+   "medio": "EFE, en El Deber",
+   "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
+   "url": "https://eldeber.com.bo/mundo/paraguay-declara-catastrofe-climatica-efectos-nino_1798038995",
+   "fecha": "2026-12-23"
+  },
+  {
+   "medio": "Misiones Online",
+   "titulo": "El Niño | Continúa creciendo el río Paraguay y amenaza con superar el récord histórico",
+   "url": "https://misionesonline.net/2026/12/23/el-nino-rio-paraguay-inundaciones/",
+   "fecha": "2026-12-23"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhThlniP1ED/"
+}
