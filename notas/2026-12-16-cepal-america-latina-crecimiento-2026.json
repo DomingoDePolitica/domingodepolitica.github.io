@@ -19,37 +19,146 @@
    "p": "Para 2027, el organismo proyecta una mejora hasta 2,4 %. Advierte que no alcanza para salir de una etapa larga de bajo crecimiento: entre 2023 y 2027, el promedio anual sería de 2,3 %."
   },
   {
+   "g": "columnas",
+   "titulo": "Un año de freno entre dos de 2,4 %",
+   "sub": "Crecimiento de América Latina y el Caribe, en % del PIB",
+   "items": [
+    {
+     "n": "2025",
+     "v": 2.4,
+     "t": "2,4 %"
+    },
+    {
+     "n": "2026 (estimado)",
+     "v": 1.9,
+     "t": "1,9 %",
+     "d": true
+    },
+    {
+     "n": "2027 (proyectado)",
+     "v": 2.4,
+     "t": "2,4 %"
+    }
+   ],
+   "fuente": "CEPAL, diciembre de 2026"
+  },
+  {
    "h": "Quiénes crecen más y quiénes caen"
   },
   {
-   "li": "Guyana: 21 %, por su producción de petróleo."
+   "g": "barras",
+   "titulo": "Guyana lidera y Cuba tiene la mayor caída",
+   "sub": "Crecimiento estimado para 2026, en % del PIB",
+   "items": [
+    {
+     "n": "Guyana",
+     "v": 21,
+     "t": "21 %",
+     "d": true
+    },
+    {
+     "n": "Venezuela",
+     "v": 6.5,
+     "t": "6,5 %"
+    },
+    {
+     "n": "El Salvador",
+     "v": 4.5,
+     "t": "4,5 %"
+    },
+    {
+     "n": "Panamá",
+     "v": 4.5,
+     "t": "4,5 %"
+    },
+    {
+     "n": "Paraguay",
+     "v": 4.5,
+     "t": "4,5 %"
+    },
+    {
+     "n": "R. Dominicana",
+     "v": 4.4,
+     "t": "4,4 %"
+    },
+    {
+     "n": "Perú",
+     "v": 3,
+     "t": "3 %"
+    },
+    {
+     "n": "Colombia",
+     "v": 2.1,
+     "t": "2,1 %"
+    },
+    {
+     "n": "Brasil",
+     "v": 2,
+     "t": "2 %"
+    },
+    {
+     "n": "México",
+     "v": 1.9,
+     "t": "1,9 %"
+    },
+    {
+     "n": "Argentina",
+     "v": 1.2,
+     "t": "1,2 %"
+    },
+    {
+     "n": "Chile",
+     "v": -0.5,
+     "t": "−0,5 %"
+    },
+    {
+     "n": "Haití",
+     "v": -1.5,
+     "t": "−1,5 %"
+    },
+    {
+     "n": "Cuba",
+     "v": -11.5,
+     "t": "−11,5 %",
+     "d": true
+    }
+   ],
+   "fuente": "CEPAL, Balance Preliminar 2026"
   },
   {
-   "li": "Venezuela: 6,5 %, con la recuperación del sector petrolero."
-  },
-  {
-   "li": "El Salvador, Panamá y Paraguay: 4,5 %."
-  },
-  {
-   "li": "República Dominicana: 4,4 %."
-  },
-  {
-   "li": "Brasil: 2 %. México: 1,9 %. Argentina: 1,2 %."
-  },
-  {
-   "li": "Chile: −0,5 %, por la caída de la minería y el alto desempleo."
-  },
-  {
-   "li": "Haití: −1,5 %."
-  },
-  {
-   "li": "Cuba: −11,5 %, después de caer 3,8 % en 2025."
+   "p": "Guyana crece por su producción de petróleo y Venezuela, por la recuperación del sector petrolero. En Chile pesan la caída de la minería y el alto desempleo. Cuba ya había retrocedido 3,8 % en 2025."
   },
   {
    "h": "Por qué se frena la región"
   },
   {
    "p": "La CEPAL lo atribuye sobre todo a factores externos, en especial al aumento de la energía y de los alimentos. Eso empujó la inflación: la mediana regional pasó de 3,1 % en diciembre de 2025 a 4,4 % en septiembre de 2026. Con precios más altos, las familias consumen menos y los bancos centrales tienen poco margen para bajar las tasas de interés."
+  },
+  {
+   "g": "linea",
+   "titulo": "La inflación volvió a subir desde marzo",
+   "sub": "Mediana de la inflación anual en la región, en %",
+   "items": [
+    {
+     "x": 0,
+     "n": "dic. 2025",
+     "v": 3.1,
+     "t": "3,1 %"
+    },
+    {
+     "x": 2,
+     "n": "feb. 2026",
+     "v": 2.7,
+     "t": "2,7 %"
+    },
+    {
+     "x": 9,
+     "n": "sept. 2026",
+     "v": 4.4,
+     "t": "4,4 %"
+    }
+   ],
+   "fuente": "CEPAL, vía Bloomberg Línea"
   },
   {
    "p": "También pesan los intereses de la deuda, que les dejan menos recursos a los gobiernos, y los daños de El Niño y de otros desastres naturales."

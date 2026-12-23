@@ -17,6 +17,31 @@
    "p": "La Cámara de Diputados rechazó este viernes la moción contra el canciller: 50 votos a favor, 55 en contra y 1 abstención. Hacían falta 66 para censurarlo, así que la moción pasó al archivo y Espá sigue en el cargo."
   },
   {
+   "g": "barras",
+   "titulo": "La censura quedó 16 votos corta",
+   "sub": "Votación en la Cámara de Diputados de Perú",
+   "items": [
+    {
+     "n": "Hacían falta",
+     "v": 66
+    },
+    {
+     "n": "A favor",
+     "v": 50,
+     "d": true
+    },
+    {
+     "n": "En contra",
+     "v": 55
+    },
+    {
+     "n": "Abstención",
+     "v": 1
+    }
+   ],
+   "fuente": "Andina"
+  },
+  {
    "p": "La impulsaron cuatro bancadas de oposición (Partido del Buen Gobierno, Juntos por el Perú, Ahora Nación y Obras). Le cuestionaban las fallas técnicas en la misa del papa León XIV en Lima y la adhesión de Perú al Escudo de las Américas, la alianza contra el crimen transnacional impulsada por Estados Unidos."
   },
   {

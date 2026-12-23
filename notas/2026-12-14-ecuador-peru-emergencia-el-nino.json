@@ -20,6 +20,25 @@
    "p": "En Perú, el Ministerio de Salud declaró la emergencia sanitaria en los 24 departamentos y el Callao. Hasta el 10 de diciembre hubo más de 154.000 casos de dengue y 193 muertes, frente a 39.000 casos y 56 muertes en el mismo período de 2025."
   },
   {
+   "g": "columnas",
+   "titulo": "El dengue casi se cuadruplicó en Perú",
+   "sub": "Casos hasta el 10 de diciembre de cada año",
+   "items": [
+    {
+     "n": "2025",
+     "v": 39000,
+     "t": "39.000"
+    },
+    {
+     "n": "2026",
+     "v": 154000,
+     "t": "154.000",
+     "d": true
+    }
+   ],
+   "fuente": "Ministerio de Salud de Perú (cifras preliminares)"
+  },
+  {
    "p": "Para la Organización Meteorológica Mundial, es el Niño más intenso desde 1950. Las cifras son preliminares."
   }
  ],

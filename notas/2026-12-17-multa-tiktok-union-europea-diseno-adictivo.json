@@ -17,13 +17,37 @@
    "p": "La Comisión Europea multó este jueves a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales, la norma que obliga a las grandes plataformas a controlar los riesgos que generan. Es la mayor sanción desde que rige esa ley y más del triple de la anterior, los 550 millones que recibió AliExpress."
   },
   {
+   "g": "burbujas",
+   "titulo": "La multa a TikTok es más del triple que la anterior",
+   "sub": "Las dos multas más altas de la Ley de Servicios Digitales, en millones de euros",
+   "items": [
+    {
+     "n": "TikTok, 2026",
+     "v": 1910,
+     "t": "€ 1.910 M",
+     "d": true
+    },
+    {
+     "n": "AliExpress",
+     "v": 550,
+     "t": "€ 550 M"
+    }
+   ],
+   "fuente": "Comisión Europea y Euronews"
+  },
+  {
    "h": "Qué le reprocha Bruselas"
   },
   {
    "p": "La Comisión cuestiona funciones que están en el corazón de la aplicación: el desplazamiento infinito, la reproducción automática y la selección de videos muy personalizada. Sostiene que fomentan un uso excesivo y compulsivo, y que TikTok no evaluó bien ese riesgo ni tomó medidas suficientes para reducirlo, sobre todo en menores y adultos vulnerables."
   },
   {
-   "p": "Según la institución, cerca del 15 % de los menores que usan TikTok pasa más de cuatro horas por día en la aplicación."
+   "g": "puntos",
+   "n": 15,
+   "titulo": "El dato que más preocupa a Bruselas",
+   "grande": "15 de cada 100",
+   "texto": "menores que usan TikTok pasan más de cuatro horas por día en la aplicación, según la Comisión Europea.",
+   "fuente": "Comisión Europea, vía Euronews (cifra aproximada)"
   },
   {
    "p": "La multa se divide en dos partes: 317 millones por no evaluar los riesgos y 1.590 millones por no mitigarlos."

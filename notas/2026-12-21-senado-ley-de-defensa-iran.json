@@ -19,6 +19,29 @@
    "p": "El Senado votó 56 a 42 para avanzar con la ley de defensa, de más de 1 billón de dólares, pero necesitaba 60 votos. El Congreso la aprobaba todos los años desde 1961."
   },
   {
+   "g": "hemiciclo",
+   "titulo": "Faltaron cuatro votos para avanzar",
+   "sub": "Votación en el Senado de Estados Unidos, 100 bancas",
+   "partes": [
+    {
+     "n": "A favor",
+     "v": 56
+    },
+    {
+     "n": "En contra",
+     "v": 42
+    },
+    {
+     "n": "No votaron",
+     "v": 2
+    }
+   ],
+   "total": 100,
+   "centro": "56",
+   "pie": "hacían falta 60",
+   "fuente": "CBS News"
+  },
+  {
    "p": "Los demócratas pedían sumar un límite a las operaciones militares ofensivas contra Irán, con una enmienda de Tammy Duckworth y Tim Kaine. Trump había advertido que vetaría una ley con esas restricciones."
   },
   {

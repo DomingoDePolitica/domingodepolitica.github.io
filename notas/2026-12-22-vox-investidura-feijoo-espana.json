@@ -25,6 +25,33 @@
    "p": "El Partido Popular y sus aliados tienen 134 diputados y Vox, 52. Juntos llegan a 186, diez más que la mayoría absoluta de 176. Pedro Sánchez, del PSOE, sigue en funciones hasta que haya un nuevo presidente."
   },
   {
+   "g": "hemiciclo",
+   "titulo": "El PP y Vox pasan la mayoría absoluta por diez diputados",
+   "sub": "Bancas en el Congreso de España, 350 en total",
+   "partes": [
+    {
+     "n": "PP y aliados",
+     "v": 134
+    },
+    {
+     "n": "Vox",
+     "v": 52
+    },
+    {
+     "n": "PSOE",
+     "v": 117
+    },
+    {
+     "n": "Otros partidos",
+     "v": 47
+    }
+   ],
+   "total": 350,
+   "centro": "186",
+   "pie": "mayoría: 176",
+   "fuente": "El Español, Reuters y EFE, diciembre de 2026"
+  },
+  {
    "h": "La gran duda: adentro o afuera"
   },
   {
@@ -43,13 +70,27 @@
    "h": "Lo que viene"
   },
   {
-   "li": "Miércoles 23 de diciembre: se constituyen las Cortes Generales."
-  },
-  {
-   "li": "Última semana de diciembre: es la fecha que se maneja para las consultas del rey Felipe VI con los partidos. Todavía no está confirmada."
-  },
-  {
-   "li": "Enero: se espera el debate de investidura."
+   "g": "tiempo",
+   "titulo": "El calendario hasta la investidura",
+   "items": [
+    {
+     "f": "29 de noviembre",
+     "t": "Elecciones generales: gana el Partido Popular."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Se constituyen las Cortes Generales."
+    },
+    {
+     "f": "Última semana de diciembre",
+     "t": "Fecha que se maneja para las consultas del rey Felipe VI. No está confirmada."
+    },
+    {
+     "f": "Enero de 2027",
+     "t": "Se espera el debate de investidura."
+    }
+   ],
+   "fuente": "El Independiente"
   },
   {
    "p": "Abascal admitió que los dos partidos podrían llegar a la reunión con el rey sin el acuerdo firmado."

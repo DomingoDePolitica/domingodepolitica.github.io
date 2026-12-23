@@ -22,6 +22,25 @@
    "p": "En Corea del Sur hay unos 28.500 soldados estadounidenses (Trump habló de 45.000). Seúl aporta unos 1.100 millones de dólares por año, con un acuerdo vigente hasta 2030."
   },
   {
+   "g": "barras",
+   "titulo": "Trump habló de 45.000 soldados; hay unos 28.500",
+   "sub": "Soldados estadounidenses en Corea del Sur",
+   "items": [
+    {
+     "n": "Presencia actual",
+     "v": 28500,
+     "t": "28.500",
+     "d": true
+    },
+    {
+     "n": "Según Trump",
+     "v": 45000,
+     "t": "45.000"
+    }
+   ],
+   "fuente": "The Korea Herald"
+  },
+  {
    "p": "Lee respondió que cada país debe hacerse cargo de su propia defensa, y su gobierno dijo que la frase apunta al comercio. No hubo anuncio de retiro ni acuerdo nuevo: la negociación sigue."
   }
  ],
