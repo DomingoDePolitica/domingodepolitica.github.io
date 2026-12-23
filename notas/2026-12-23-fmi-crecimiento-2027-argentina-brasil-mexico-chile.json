@@ -3,7 +3,7 @@
  "fecha": "2026-12-23",
  "hora": "11:30",
  "tipo": "placa",
- "publicada": false,
+ "publicada": true,
  "titulo": "Argentina crecería en 2027 más que Brasil, México y Chile",
  "bajada": "El FMI la ubica por encima del promedio regional. Pero también le bajó el pronóstico hace dos meses.",
  "etiqueta": "Crecimiento, América Latina",
@@ -123,5 +123,6 @@
    "medio": "Misiones Online",
    "url": "https://misionesonline.net/2026/12/22/javier-milei-hizo-un-balance-de-su-gestion-en-cadena-nacional/"
   }
- ]
+ ],
+ "instagram": "https://www.instagram.com/p/DhSXZbgDcFn/"
 }
