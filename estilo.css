@@ -55,7 +55,7 @@ dialog{border:0;padding:0;background:#000;border-radius:12px;height:min(92dvh,86
 .lup{display:none}
 /* CELULAR: todo lo de abajo vale solo hasta 760 px de ancho; la computadora no lo usa */
 @media(max-width:760px){.cab{position:sticky;top:-55px;z-index:20}.cab .an{padding-block:8px 0;gap:0}.logo{font-size:18px;gap:10px}.logo img{width:36px;border-radius:8px}.lup{display:grid;place-items:center;width:46px;height:46px;margin-right:-12px}.lup svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
-.cab nav{flex:0 0 calc(100% + 40px);margin-inline:-20px;padding-inline:20px;gap:0 20px}.cab nav a{padding:10px 0 9px}#q,h2{scroll-margin-top:62px}
+.cab nav{flex:0 0 100%;flex-wrap:wrap;gap:0 clamp(12px,4.6vw,22px);padding-bottom:5px}.cab nav a{font-size:clamp(13.5px,3.85vw,15px);line-height:22px;padding:7px 0 5px;border-bottom-width:2px}#q,h2{scroll-margin-top:96px}
 .mar{--w:660px}.pau{right:12px;bottom:10px;min-height:40px;padding:0 13px;font-size:14px;border-width:1.5px}
 .dos{padding-block:20px 26px;gap:26px}.act{touch-action:pan-y}.act .lu{font-size:15px}.act h2{font-size:27px;line-height:1.14;margin-top:6px}.act .ba{font-size:16px;line-height:1.5;margin-top:12px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.act article{align-content:start}.act .bot{margin-top:16px}
 .bot{font-size:16px;padding:13px 22px}.ult h2{font-size:20px;margin-bottom:8px}.ult a{grid-template-columns:92px minmax(0,1fr);gap:8px;font-size:16px;padding:12px 0}.ult time{font-size:14px;line-height:1.6;white-space:nowrap}
