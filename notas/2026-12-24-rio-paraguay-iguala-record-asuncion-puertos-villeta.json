@@ -1,0 +1,156 @@
+{
+ "slug": "rio-paraguay-iguala-record-asuncion-puertos-villeta",
+ "fecha": "2026-12-24",
+ "hora": "18:30",
+ "etiqueta": "Sociedad, Paraguay",
+ "titulo": "El río Paraguay iguala su récord histórico en Asunción y obliga a desviar cargas a Villeta",
+ "bajada": "Llegó a 9,01 metros este jueves a las 17:00, la misma marca de 1983. Siete terminales portuarias están fuera de servicio y el pronóstico oficial prevé que siga subiendo.",
+ "instagram": "https://www.instagram.com/reel/DhWJvsSPq3T/",
+ "youtube": "xkRvUzl6nH8",
+ "datos": [
+  {
+   "valor": "9,01 m",
+   "texto": "altura en Asunción el 24 de diciembre a las 17:00"
+  },
+  {
+   "valor": "7",
+   "texto": "terminales fuera de servicio, según los armadores"
+  },
+  {
+   "valor": "45.475",
+   "texto": "familias afectadas en todo el país"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El río Paraguay alcanzó 9,01 metros en el puerto de Asunción este jueves 24 de diciembre a las 17:00, según la Administración Nacional de Navegación y Puertos (ANNP). Es la misma altura que en mayo de 1983, la mayor registrada hasta ahora en la capital."
+  },
+  {
+   "g": "linea",
+   "titulo": "El río subió más de cinco metros en diciembre",
+   "sub": "Altura en el puerto de Asunción, en metros, diciembre de 2026",
+   "fuente": "ANNP y Dirección de Meteorología e Hidrología",
+   "items": [
+    {
+     "x": 1,
+     "n": "1 dic.",
+     "v": 3.96,
+     "t": "3,96"
+    },
+    {
+     "x": 17,
+     "n": "17 dic.",
+     "v": 7.5,
+     "t": "7,50"
+    },
+    {
+     "x": 21,
+     "n": "21 dic.",
+     "v": 8.55,
+     "t": "8,55"
+    },
+    {
+     "x": 24,
+     "n": "24 dic.",
+     "v": 9.01,
+     "t": "9,01",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "¿Qué pasa con los puertos?"
+  },
+  {
+   "p": "Los muelles del norte de Asunción quedaron bajo el agua y ya no reciben contenedores por el río. Bernd Gunter, presidente del Centro de Armadores Fluviales, informó que siete terminales están fuera de servicio y otras tres trabajan de forma parcial."
+  },
+  {
+   "p": "Los barcos pueden seguir navegando. El problema, según el gremio, es dónde descargar. Algunos depósitos ubicados en zonas más altas todavía reciben y entregan mercadería por tierra."
+  },
+  {
+   "h": "¿Adónde va la carga?"
+  },
+  {
+   "p": "Los contenedores se desvían a los puertos de Villeta, al sur de la capital. Pero ahí el margen también es corto: de acuerdo con los armadores, quedan entre 50 y 60 centímetros antes de que el agua llegue a las instalaciones."
+  },
+  {
+   "p": "Si Villeta se complica, la opción siguiente es Pilar, cuyo muelle tiene casi dos metros de margen."
+  },
+  {
+   "h": "¿Cuánto más puede subir?"
+  },
+  {
+   "p": "Las proyecciones oficiales estiman entre 9,50 y 9,70 metros en Asunción. El período más delicado va del 26 de diciembre al 5 de enero. Son pronósticos: el resultado depende de las lluvias, que volverían durante el fin de semana."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Las fechas clave de la crecida",
+   "sub": "Lo que pasó y lo que se espera",
+   "fuente": "ANNP, Presidencia y Dirección de Meteorología e Hidrología",
+   "items": [
+    {
+     "f": "23 de diciembre",
+     "t": "El Gobierno declara la catástrofe climática en todo el país."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "El río iguala en Asunción el récord de 1983."
+    },
+    {
+     "f": "26 de diciembre al 5 de enero",
+     "t": "Período de mayor atención, según la mesa técnica oficial."
+    }
+   ]
+  },
+  {
+   "h": "¿A cuánta gente afecta?"
+  },
+  {
+   "p": "El presidente Pedro Alliana informó que las familias afectadas por las inundaciones en el país ya son 45.475, 2.126 más que en el recuento anterior."
+  }
+ ],
+ "secciones": [
+  "sociedad",
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "PRY"
+  ],
+  "puntos": [
+   [
+    -57.64,
+    -25.28
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "medio": "Última Hora",
+   "titulo": "Crecida del río Paraguay obliga a trasladar cargas de puertos de Asunción a Villeta",
+   "url": "https://www.ultimahora.com/crecida-del-rio-paraguay-obliga-a-trasladar-cargas-de-puertos-de-asuncion-a-villeta",
+   "fecha": "2026-12-24"
+  },
+  {
+   "medio": "ABC Color",
+   "titulo": "Río Paraguay iguala su récord histórico de 1983 en Asunción",
+   "url": "https://www.abc.com.py/nacionales/2026/12/24/rio-paraguay-iguala-su-record-historico-de-1983-en-asuncion/",
+   "fecha": "2026-12-24"
+  },
+  {
+   "medio": "Radio Monumental",
+   "titulo": "Siete puertos quedan fuera de servicio y derivan contenedores a Villeta",
+   "url": "https://www.monumental.com.py/noticias/nacionales/siete-puertos-quedan-fuera-de-servicio-y-derivan-contenedores-a-villeta",
+   "fecha": "2026-12-24"
+  },
+  {
+   "medio": "ADN Digital",
+   "titulo": "Río Paraguay: periodo más crítico será del 26 de diciembre al 5 de enero",
+   "url": "https://www.adndigital.com.py/rio-paraguay-periodo-mas-critico-sera-del-26-de-diciembre-al-5-de-enero/",
+   "fecha": "2026-12-23"
+  }
+ ]
+}
