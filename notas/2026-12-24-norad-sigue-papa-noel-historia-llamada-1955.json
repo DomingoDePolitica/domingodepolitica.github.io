@@ -1,0 +1,157 @@
+{
+ "slug": "norad-sigue-papa-noel-historia-llamada-1955",
+ "fecha": "2026-12-24",
+ "hora": "19:30",
+ "etiqueta": "Sociedad, Estados Unidos",
+ "titulo": "Por qué un comando militar de Estados Unidos y Canadá sigue a Papá Noel cada Nochebuena",
+ "bajada": "El NORAD cumple 71 años con una tradición que empezó por un llamado equivocado. El recorrido se puede ver en vivo y en español.",
+ "datos": [
+  {
+   "valor": "71",
+   "texto": "años seguidos de la tradición"
+  },
+  {
+   "valor": "+1.000",
+   "texto": "voluntarios atienden los teléfonos en Colorado"
+  },
+  {
+   "valor": "9",
+   "texto": "idiomas tiene el sitio, entre ellos español"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El Comando de Defensa Aeroespacial de América del Norte, conocido como NORAD, vigila el cielo de Estados Unidos y Canadá las 24 horas, todos los días del año. Cada 24 de diciembre suma una tarea muy distinta: informar por dónde va el trineo de Papá Noel."
+  },
+  {
+   "p": "Este año es la edición número 71. El mapa funciona en noradsanta.org y en una aplicación gratuita, y hay una línea telefónica con voluntarios en la base Peterson de la Fuerza Espacial, en Colorado Springs."
+  },
+  {
+   "h": "¿Cómo empezó todo?"
+  },
+  {
+   "p": "En 1955, en plena Guerra Fría, una tienda de Colorado publicó un aviso para que los chicos hablaran por teléfono con Papá Noel. Uno de esos llamados terminó en el comando que vigilaba el espacio aéreo, el antecesor del NORAD, y lo atendió el coronel Harry Shoup."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "De un llamado equivocado a una tradición mundial",
+   "sub": "Los momentos clave",
+   "fuente": "Military Times, ABC y Stars and Stripes",
+   "items": [
+    {
+     "f": "30 de noviembre de 1955",
+     "t": "Un chico llama preguntando por Papá Noel y atiende el coronel Shoup."
+    },
+    {
+     "f": "1958",
+     "t": "El recién creado NORAD toma la posta de la tradición."
+    },
+    {
+     "f": "1 de diciembre de 2026",
+     "t": "Abre el sitio de la edición número 71."
+    },
+    {
+     "f": "24 de diciembre de 2026",
+     "t": "Empieza el seguimiento en vivo."
+    }
+   ]
+  },
+  {
+   "h": "¿Qué parte es leyenda?"
+  },
+  {
+   "p": "Muchas versiones ubican ese llamado en la misma Nochebuena, pero ocurrió el 30 de noviembre. Tampoco está claro si el número salió mal impreso en el diario o si el chico lo marcó mal. La idea de una línea militar secreta también fue puesta en duda: es más probable que el llamado haya entrado por un teléfono común."
+  },
+  {
+   "h": "¿Cómo dicen que lo siguen?"
+  },
+  {
+   "p": "El NORAD cuenta que usa las mismas herramientas que en su trabajo diario:"
+  },
+  {
+   "li": "Radares en el norte del continente, que avisan cuando el trineo despega."
+  },
+  {
+   "li": "Satélites con sensores de calor, que detectan la nariz de Rodolfo."
+  },
+  {
+   "li": "Aviones de combate, que lo acompañan cuando cruza Norteamérica."
+  },
+  {
+   "h": "¿Cuánta gente llama?"
+  },
+  {
+   "g": "columnas",
+   "titulo": "Cientos de miles de llamados en una noche",
+   "sub": "Llamados recibidos en Nochebuena, cifras aproximadas",
+   "fuente": "AP (2024) y El Comercio de Perú (2025)",
+   "items": [
+    {
+     "n": "2024",
+     "v": 380000,
+     "t": "380.000"
+    },
+    {
+     "n": "2025",
+     "v": 440000,
+     "t": "casi 440.000",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "Los voluntarios son militares, familiares y vecinos. La pregunta más repetida no tiene respuesta: el NORAD aclara que la ruta solo la conoce Papá Noel, y que por eso no puede anticipar a qué hora llega a cada casa. Sí da una pista: aparece cuando los chicos ya están dormidos."
+  }
+ ],
+ "secciones": [
+  "sociedad"
+ ],
+ "regiones": [
+  "eeuu"
+ ],
+ "mapa": {
+  "paises": [
+   "USA"
+  ],
+  "puntos": [
+   [
+    -104.7,
+    38.82
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "medio": "Stars and Stripes",
+   "titulo": "NORAD is ready to track Santa’s Christmas Eve journey for 71st year",
+   "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html",
+   "fecha": "2026-12-01"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "¿Sabías que puedes seguir el recorrido de Papá Noel por el mundo?",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/sabias-que-puedes-seguir-el-recorrido-de-papa-noel-por-el-mundo-asi-funciona-el-rastreador-navideno-de-norad/",
+   "fecha": "2026-12-22"
+  },
+  {
+   "medio": "Military Times",
+   "titulo": "The real story of how NORAD began tracking Santa Claus",
+   "url": "https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/",
+   "fecha": "2025-12-24"
+  },
+  {
+   "medio": "AP, en ABC13",
+   "titulo": "NORAD continues decades-long tradition of tracking Santa's trip around the world",
+   "url": "https://abc13.com/post/how-newspaper-misprint-turned-norads-santa-tracker/18306559/",
+   "fecha": "2025-12-25"
+  },
+  {
+   "medio": "El Comercio (Perú)",
+   "titulo": "Nochebuena 2026 EN VIVO: recorrido de Santa Claus, horarios y eventos en Estados Unidos",
+   "url": "https://elcomercio.pe/mag/respuestas/nochebuena-2026-en-vivo-recorrido-de-santa-claus-horarios-y-eventos-en-estados-unidos-nnda-nnrt-noticia/",
+   "fecha": "2026-12-24"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhV3MVcRf_p/",
+ "youtube": "11HS1YDmaXY"
+}
