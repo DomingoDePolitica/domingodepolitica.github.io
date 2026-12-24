@@ -1,0 +1,140 @@
+{
+ "slug": "estados-unidos-opciones-militares-cuba-trump-guantanamo",
+ "fecha": "2026-12-24",
+ "hora": "14:00",
+ "tipo": "placa",
+ "titulo": "Estados Unidos prepara opciones militares sobre Cuba, pero Trump todavía no tomó una decisión",
+ "bajada": "Funcionarios citados por The New York Times hablan de planes que incluyen la flota de drones de la isla. Washington manda tropas a Guantánamo para un ejercicio y La Habana dice que se prepara para defenderse.",
+ "etiqueta": "Geopolítica, Cuba y Estados Unidos",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "latam",
+  "eeuu"
+ ],
+ "mapa": {
+  "paises": [
+   "CUB"
+  ],
+  "puntos": [
+   [
+    -75.15,
+    19.95
+   ]
+  ]
+ },
+ "datos": [
+  {
+   "valor": "Cientos",
+   "texto": "de marines y fuerzas especiales van a Guantánamo, según funcionarios"
+  },
+  {
+   "valor": "1 mes",
+   "texto": "duraría el ejercicio en la base, según personas informadas del plan"
+  },
+  {
+   "valor": "2 años",
+   "texto": "es el plazo en el que Trump espera un cambio en Cuba"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Estados Unidos intensificó la planificación de posibles acciones militares o encubiertas en Cuba, según funcionarios citados por The New York Times el 22 de diciembre. Donald Trump no tomó una decisión final y no hay ninguna operación anunciada."
+  },
+  {
+   "p": "Casi todo lo que se sabe de esos planes viene de fuentes que hablaron sin dar su nombre. Tampoco se conocen fechas."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo creció la tensión entre Washington y La Habana",
+   "sub": "Principales hechos de 2026",
+   "items": [
+    {
+     "f": "Enero",
+     "t": "Fuerzas de Estados Unidos capturan a Nicolás Maduro en Venezuela. Washington empieza a aumentar la presión sobre Cuba, con sanciones y trabas a la llegada de petróleo."
+    },
+    {
+     "f": "13 de diciembre",
+     "t": "Trump dice que no se tomaría a la ligera que Cuba acumule armas o drones."
+    },
+    {
+     "f": "18 de diciembre",
+     "t": "Habla de un cambio \"dramático\" en la isla y su gobierno sanciona a personas y entidades."
+    },
+    {
+     "f": "19 de diciembre",
+     "t": "Miguel Díaz-Canel responde que Cuba no busca la confrontación, pero que se defenderá."
+    },
+    {
+     "f": "22 de diciembre",
+     "t": "Se conocen los planes militares y el Comando Sur confirma ejercicios en la zona de Guantánamo."
+    }
+   ],
+   "fuente": "The New York Times (vía GV Wire), Infobae y Al Jazeera"
+  },
+  {
+   "h": "Qué opciones se estudian"
+  },
+  {
+   "li": "Ataques contra armamento, defensas aéreas y equipos militares, incluida la flota de drones que Cuba habría comprado a Rusia e Irán."
+  },
+  {
+   "li": "Acciones encubiertas, de las que no se dieron detalles."
+  },
+  {
+   "li": "Una operación para capturar a Raúl Castro, de 95 años, o a familiares suyos. Los funcionarios la consideran menos probable, al menos por ahora."
+  },
+  {
+   "p": "Los drones son el punto más discutido. Trump no mostró pruebas públicas sobre ellos y analistas independientes dicen que no está claro cuánta amenaza representan para Estados Unidos."
+  },
+  {
+   "h": "Qué pasa en Guantánamo"
+  },
+  {
+   "p": "El Pentágono envía cientos de marines y fuerzas especiales a la base que Estados Unidos tiene en el este de Cuba. El Comando Sur informó que van a practicar interceptación marítima, rescate de personal y evacuación de heridos, sin precisar cuántos son."
+  },
+  {
+   "p": "Según los funcionarios citados, el entrenamiento podría incluir el ensayo de una incursión, pensado para inquietar al gobierno cubano. El despliegue, de todos modos, es menor que la flota que se reunió antes de la operación en Venezuela."
+  },
+  {
+   "h": "Qué responde Cuba"
+  },
+  {
+   "p": "Díaz-Canel advirtió que la isla sería un infierno para cualquier invasor y contó que la defensa se preparó durante todo el año. El general Roberto Legrá Sotolongo dijo ante la Asamblea Nacional que se reforzaron las zonas de defensa, se alistó a reservistas y milicias y se aumentaron las prácticas de tiro."
+  },
+  {
+   "h": "Lo que sigue abierto"
+  },
+  {
+   "p": "El secretario de Estado, Marco Rubio, dijo a Fox News que el cambio en Cuba será \"un proceso\" y no un hecho único. En privado, según el mismo informe, él y otros funcionarios admiten que reemplazar al gobierno cubano podría llevar más tiempo del que esperaban. Falta saber si Trump va a autorizar alguna de las opciones o si las usa para presionar."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "GV Wire (The New York Times)",
+   "titulo": "US Ramps Up Planning for Possible Strikes on Cuba",
+   "url": "https://gvwire.com/2026/12/22/us-ramps-up-planning-for-possible-strikes-on-cuba/",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Estados Unidos intensifica su actividad militar cerca de Cuba y crece la tensión con La Habana en torno a Guantánamo",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-intensifica-su-actividad-militar-cerca-de-cuba-y-crece-la-tension-con-la-habana-en-torno-a-guantanamo/",
+   "fecha": "23/12/2026"
+  },
+  {
+   "medio": "bdnews24",
+   "titulo": "US ramps up planning for possible military, covert action against Cuba: NYT",
+   "url": "https://bdnews24.com/world/americas/6eyoxdo93i",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+   "fecha": "20/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhU8RVfjAf2/"
+}
