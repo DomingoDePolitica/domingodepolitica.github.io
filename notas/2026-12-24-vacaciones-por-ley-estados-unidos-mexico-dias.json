@@ -1,0 +1,170 @@
+{
+ "slug": "vacaciones-por-ley-estados-unidos-mexico-dias",
+ "fecha": "2026-12-24",
+ "hora": "16:30",
+ "tipo": "placa",
+ "etiqueta": "Trabajo, Estados Unidos y México",
+ "titulo": "Vacaciones por ley: Estados Unidos no obliga a pagarlas y México garantiza 12 días desde el primer año",
+ "bajada": "En Estados Unidos dependen de lo que acuerden la empresa y el trabajador. En México, el mínimo se duplicó en 2023 y crece con la antigüedad.",
+ "secciones": [
+  "economia",
+  "sociedad"
+ ],
+ "regiones": [
+  "eeuu",
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "USA",
+   "MEX"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "0",
+   "texto": "días de vacaciones pagas exige la ley laboral federal de Estados Unidos en el sector privado"
+  },
+  {
+   "valor": "12",
+   "texto": "días garantiza México después del primer año de trabajo"
+  },
+  {
+   "valor": "80 %",
+   "texto": "de los trabajadores privados de Estados Unidos tiene vacaciones pagas"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "La ley federal de Estados Unidos no obliga a las empresas a dar vacaciones pagas. México, en cambio, garantiza al menos 12 días después del primer año de trabajo, el doble que antes de la reforma que rige desde 2023."
+  },
+  {
+   "p": "La diferencia vuelve a notarse en estas fiestas. El presidente Donald Trump dio libre este 24 de diciembre a los empleados federales, con excepciones por seguridad nacional, defensa u otra necesidad pública. La orden, firmada el 11 de diciembre, se refiere a las oficinas del Gobierno federal, no a las empresas privadas."
+  },
+  {
+   "h": "¿Qué dice la ley en Estados Unidos?"
+  },
+  {
+   "p": "La Ley de Normas Justas de Trabajo no exige pagar el tiempo que no se trabaja, como las vacaciones, los feriados o la licencia por enfermedad. Según el Departamento de Trabajo, es algo que acuerdan el empleador y el empleado. Hay reglas aparte para algunos contratos con el Gobierno."
+  },
+  {
+   "p": "Que no sea obligatorio no significa que nadie las tenga: muchas empresas las ofrecen como beneficio."
+  },
+  {
+   "g": "puntos",
+   "n": 80,
+   "titulo": "Sin obligación legal, 8 de cada 10 tienen vacaciones pagas en Estados Unidos",
+   "sub": "Trabajadores del sector privado con acceso a vacaciones pagas, marzo de 2026",
+   "grande": "80 de cada 100",
+   "texto": "trabajadores privados tienen vacaciones pagas. Los otros 20, no.",
+   "fuente": "Oficina de Estadísticas Laborales de Estados Unidos (BLS)"
+  },
+  {
+   "p": "La cantidad de días también varía: el 32 % de los trabajadores privados recibe entre 10 y 14 días después de un año en su puesto."
+  },
+  {
+   "h": "¿Cuántos días corresponden en México?"
+  },
+  {
+   "p": "Hasta 2022, el mínimo era de 6 días. Con la reforma conocida como «vacaciones dignas» pasó a 12, y suma 2 días por año hasta llegar a 20. Desde el sexto año de antigüedad, aumenta 2 días cada cinco años."
+  },
+  {
+   "g": "columnas",
+   "titulo": "En México, las vacaciones pasan de 12 a 20 días en cinco años",
+   "sub": "Días mínimos de vacaciones según los años trabajados",
+   "fuente": "Ley Federal del Trabajo, vía Expansión y Cegid",
+   "items": [
+    {
+     "n": "1 año",
+     "v": 12,
+     "t": "12",
+     "d": true
+    },
+    {
+     "n": "2 años",
+     "v": 14,
+     "t": "14"
+    },
+    {
+     "n": "3 años",
+     "v": 16,
+     "t": "16"
+    },
+    {
+     "n": "4 años",
+     "v": 18,
+     "t": "18"
+    },
+    {
+     "n": "5 años",
+     "v": 20,
+     "t": "20",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "Además del sueldo de esos días, el trabajador cobra una prima de al menos el 25 %. Las vacaciones no se pueden reemplazar por dinero."
+  },
+  {
+   "h": "¿Y en otros países de la región?"
+  },
+  {
+   "p": "Brasil y Perú están entre los que más días fijan, con 30 corridos. Colombia y Chile establecen 15 hábiles. Son datos de revisiones publicadas en 2022, así que pueden haber cambiado."
+  },
+  {
+   "p": "Las cifras tampoco se comparan de forma directa: algunos países cuentan días corridos, con fines de semana incluidos, y otros solo días hábiles. La antigüedad, el tamaño de la empresa y los convenios también pueden modificar el total."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Departamento de Trabajo de Estados Unidos",
+   "titulo": "Vacation Leave",
+   "url": "https://www.dol.gov/general/topic/workhours/vacation_leave"
+  },
+  {
+   "medio": "Oficina de Estadísticas Laborales de Estados Unidos",
+   "titulo": "Employee Benefits in the United States, March 2026",
+   "url": "https://www.bls.gov/news.release/ebs2.htm",
+   "fecha": "25/9/2026"
+  },
+  {
+   "medio": "Oficina de Estadísticas Laborales de Estados Unidos",
+   "titulo": "Who receives paid vacations?",
+   "url": "https://www.bls.gov/ebs/factsheets/paid-vacations.htm",
+   "fecha": "25/9/2026"
+  },
+  {
+   "medio": "Casa Blanca",
+   "titulo": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+   "fecha": "11/12/2026"
+  },
+  {
+   "medio": "Expansión",
+   "titulo": "Tabla de vacaciones 2026: Estos son los días de descanso que te corresponden según la Ley",
+   "url": "https://politica.expansion.mx/sociedad/2026/07/10/tabla-de-vacaciones-2026",
+   "fecha": "10/7/2026"
+  },
+  {
+   "medio": "Cegid",
+   "titulo": "Vacaciones Dignas en México: tabla de días y cálculo de prima vacacional",
+   "url": "https://www.cegid.com/lat/mx/nueva-reforma-laboral-mexico/vacaciones-dignas/",
+   "fecha": "23/9/2026"
+  },
+  {
+   "medio": "Telemundo",
+   "titulo": "México duplica hasta 12 días las vacaciones para los trabajadores. ¿Es mucho o poco?",
+   "url": "https://www.telemundo.com/noticias/noticias-telemundo/economia/mexico-duplica-hasta-12-dias-las-vacaciones-para-los-trabajadores-es-m-rcna61965",
+   "fecha": "15/12/2022"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "¿Cuántos días de vacaciones tienen por ley los trabajadores de América Latina?",
+   "url": "https://www.bloomberglinea.com/2022/03/15/cuantos-dias-de-vacaciones-tienen-por-ley-los-trabajadores-de-america-latina/",
+   "fecha": "15/3/2022"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhU8U5gDwv4/"
+}
