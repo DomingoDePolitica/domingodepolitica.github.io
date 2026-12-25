@@ -1,0 +1,112 @@
+{
+ "tipo": "placa",
+ "slug": "singapur-hackeo-datos-salud-1-millon",
+ "fecha": "2026-12-25",
+ "hora": "09:00",
+ "etiqueta": "Ciencia y tecnología, Singapur",
+ "titulo": "Singapur: un hackeo expuso datos de salud de 1,1 millones de personas, quizá con ayuda de IA",
+ "bajada": "NHG Health y la agencia Synapxe detectaron accesos no autorizados a su sistema de atención al cliente. El ministro de Salud pidió disculpas y no descarta que el atacante haya usado inteligencia artificial.",
+ "secciones": [
+  "ciencia",
+  "sociedad"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "datos": [
+  {
+   "valor": "1,1 millones",
+   "texto": "personas con datos personales expuestos"
+  },
+  {
+   "valor": "3",
+   "texto": "accesos no autorizados, entre agosto y septiembre"
+  },
+  {
+   "valor": "22 de diciembre",
+   "texto": "día en que se detectó el ataque"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "NHG Health, uno de los tres grandes grupos de salud pública de Singapur, y Synapxe, la agencia estatal de tecnología sanitaria, informaron el 24 de diciembre que alguien accedió sin permiso a datos personales de unas 1,1 millones de personas. Entre la información expuesta hay nombres, datos de contacto, números de documento de identidad, edades y códigos administrativos de enfermedades crónicas."
+  },
+  {
+   "h": "Cómo entraron"
+  },
+  {
+   "p": "Según el ministro de Salud, Ong Ye Kung, la puerta de entrada fue una aplicación de encuestas de satisfacción conectada a internet. A partir de ahí, el atacante llegó al sistema de gestión de clientes. Los accesos ocurrieron en tres ocasiones entre agosto y septiembre, y la intrusión se detectó el 22 de diciembre durante una evaluación de amenazas."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Del acceso al anuncio, casi cuatro meses",
+   "items": [
+    {
+     "f": "Agosto y septiembre de 2026",
+     "t": "Tres accesos no autorizados al sistema de gestión de clientes de NHG Health."
+    },
+    {
+     "f": "Octubre",
+     "t": "Una actualización de seguridad de rutina; desde entonces no se detectaron nuevos accesos, según el ministro."
+    },
+    {
+     "f": "22 de diciembre",
+     "t": "Una evaluación de ciberseguridad detecta patrones de acceso extraños."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "NHG Health y Synapxe lo hacen público y avisan a la agencia de ciberseguridad, al regulador de datos y a la policía."
+    }
+   ],
+   "fuente": "NHG Health, Synapxe y Ministerio de Salud de Singapur"
+  },
+  {
+   "h": "Qué dice el Gobierno"
+  },
+  {
+   "p": "Ong pidió disculpas en sus redes sociales y admitió que el Ministerio puede hacer más para proteger los sistemas. Dijo que no hay pruebas de que los datos hayan sido alterados, descargados o sacados del sistema, y que no hubo pedidos de rescate. Para el ministro, eso sugiere un ataque oportunista hecho con herramientas de inteligencia artificial para encontrar y aprovechar fallas; la causa exacta todavía se investiga."
+  },
+  {
+   "h": "Qué falta saber"
+  },
+  {
+   "p": "No se informó quién estuvo detrás del ataque ni si hubo fallas de alguno de los proveedores de la aplicación. NHG Health atiende a cerca de 1,5 millones de residentes del centro y el norte de la isla."
+  },
+  {
+   "p": "El caso recuerda al de 2018, cuando un ataque contra SingHealth expuso datos de 1,5 millones de personas y terminó en las multas más altas por protección de datos aplicadas hasta entonces en el país."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "The Star (Reuters)",
+   "titulo": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
+   "fecha": "24 de diciembre de 2026"
+  },
+  {
+   "medio": "AsiaOne",
+   "titulo": "Ong Ye Kung apologises for NHG Health data leak involving feedback survey app",
+   "url": "https://www.asiaone.com/singapore/nhg-health-data-leak-ong-ye-kung-apologises",
+   "fecha": "24 de diciembre de 2026"
+  },
+  {
+   "medio": "Sulat News",
+   "titulo": "NHG Health breach in Singapore affects 1.1 million people",
+   "url": "https://news.sulat.com/2026/12/25/nhg-health-data-breach/",
+   "fecha": "25 de diciembre de 2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "SGP"
+  ],
+  "puntos": [
+   [
+    103.82,
+    1.35
+   ]
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhXhJ3KJWmH/"
+}
