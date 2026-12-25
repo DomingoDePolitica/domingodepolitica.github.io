@@ -1,0 +1,168 @@
+{
+ "tipo": "placa",
+ "slug": "aguinaldo-america-latina-sueldos-extra-ley",
+ "fecha": "2026-12-25",
+ "hora": "16:30",
+ "etiqueta": "Economía, América Latina",
+ "titulo": "Aguinaldo en América Latina: Perú, Guatemala y Honduras pagan dos sueldos extra; en Chile no es obligatorio",
+ "bajada": "Cuánto obliga a pagar la ley a los empleadores privados, país por país: de dos sueldos al año a ninguno.",
+ "secciones": [
+  "economia",
+  "sociedad"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "2",
+   "texto": "sueldos extra por año en Perú, Guatemala y Honduras"
+  },
+  {
+   "valor": "15 días",
+   "texto": "de salario, el mínimo legal en México"
+  },
+  {
+   "valor": "0",
+   "texto": "obligación general en Chile para el sector privado"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "En la mayor parte de América Latina la ley obliga a pagar al menos un sueldo extra por año, pero las diferencias son grandes. Perú, Guatemala y Honduras exigen dos; Argentina y Brasil, uno; México, medio sueldo, y Chile no tiene una obligación general para el sector privado."
+  },
+  {
+   "g": "barras",
+   "titulo": "En Perú la ley da dos sueldos extra; en Chile, ninguno obligatorio",
+   "sub": "Sueldos extra por año que exige la ley al sector privado",
+   "items": [
+    {
+     "n": "Perú",
+     "v": 2,
+     "t": "2",
+     "d": true
+    },
+    {
+     "n": "Guatemala",
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "n": "Honduras",
+     "v": 2,
+     "t": "2"
+    },
+    {
+     "n": "Argentina",
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "n": "Brasil",
+     "v": 1,
+     "t": "1"
+    },
+    {
+     "n": "México",
+     "v": 0.5,
+     "t": "½ (15 días)"
+    },
+    {
+     "n": "Chile",
+     "v": 0,
+     "t": "0",
+     "d": true
+    }
+   ],
+   "fuente": "leyes laborales de cada país, vía La Silla Rota, Bloomberg Línea y El Heraldo"
+  },
+  {
+   "h": "País por país"
+  },
+  {
+   "li": "Perú: dos gratificaciones de un sueldo completo cada una, en julio y en diciembre (Ley 27735)."
+  },
+  {
+   "li": "Guatemala: el aguinaldo de fin de año más el Bono 14, otro sueldo que se paga hasta mediados de julio."
+  },
+  {
+   "li": "Honduras: el décimo tercer mes en diciembre y el décimo cuarto en junio (Decreto 135-94)."
+  },
+  {
+   "li": "Ecuador también exige dos pagos, pero no equivalen a dos sueldos propios: el décimo tercero es un sueldo del trabajador y el décimo cuarto, un salario básico, que en 2026 es de US$ 482. Por eso no está en el gráfico."
+  },
+  {
+   "li": "Argentina: el sueldo anual complementario, dividido en dos cuotas de medio sueldo, en junio y en diciembre."
+  },
+  {
+   "li": "Brasil: el 13.º salario, creado por la Ley 4.090 de 1962."
+  },
+  {
+   "li": "México: al menos 15 días de salario antes del 20 de diciembre (artículo 87 de la Ley Federal del Trabajo)."
+  },
+  {
+   "li": "Chile: no hay una ley que lo haga obligatorio en el sector privado. Pasa a ser exigible si está en el contrato o en un convenio colectivo, o si la empresa lo pagó de forma reiterada, según la Dirección del Trabajo."
+  },
+  {
+   "g": "puntos",
+   "n": 50,
+   "grande": "La mitad",
+   "texto": "de un sueldo mensual es el aguinaldo mínimo en México: 15 días de salario.",
+   "titulo": "En México el mínimo es medio sueldo",
+   "fuente": "Ley Federal del Trabajo, art. 87"
+  },
+  {
+   "h": "Los límites del dato"
+  },
+  {
+   "p": "Son mínimos legales para quienes trabajan en el sector privado con contrato formal. Muchos empleadores pagan más, en el sector público las reglas cambian y quienes trabajan en la informalidad, una parte grande de la región, no suelen cobrarlo."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "La Silla Rota",
+   "titulo": "México, entre los países de América Latina con menos aguinaldo por ley",
+   "url": "https://lasillarota.com/dinero/2026/11/12/mexico-entre-los-paises-de-america-latina-con-menos-aguinaldo-por-ley-537152.html",
+   "fecha": "12 de noviembre de 2026"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "Sueldo número 13 o aguinaldo: ¿cómo se paga en cada país de América Latina?",
+   "url": "https://www.bloomberglinea.com/2022/10/27/sueldo-numero-13-o-aguinaldo-como-se-paga-en-cada-pais-de-america-latina/",
+   "fecha": "27 de octubre de 2022"
+  },
+  {
+   "medio": "Revista Mercado",
+   "titulo": "Los países de América Latina que más pagan de aguinaldo en 2026 y cómo se compara el de RD",
+   "url": "https://revistamercado.do/market-brief/finanzas/los-paises-de-america-latina-que-mas-pagan-de-aguinaldo-en-2026-y-como-se-compara-el-de-rd/",
+   "fecha": "1 de diciembre de 2026"
+  },
+  {
+   "medio": "El Peruano",
+   "titulo": "Claves para pago de gratificación",
+   "url": "https://elperuano.pe/noticia/309815-claves-para-pago-de-gratificacion",
+   "fecha": "27 de noviembre de 2026"
+  },
+  {
+   "medio": "El Heraldo (Honduras)",
+   "titulo": "¿Cómo calcular el catorceavo y qué ley lo faculta en Honduras?",
+   "url": "https://www.elheraldo.hn/tegucigalpa/calcular-catorceavo-ley-decimocuarto-honduras-GJ19986981",
+   "fecha": "21 de junio de 2024"
+  },
+  {
+   "medio": "Dirección del Trabajo de Chile",
+   "titulo": "Fiestas Patrias: Conoce más sobre el aguinaldo",
+   "url": "https://dt.gob.cl/portal/1627/w3-article-128291.html",
+   "fecha": "8 de septiembre de 2025"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "PER",
+   "GTM",
+   "HND"
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhXhSDHjUEo/"
+}
