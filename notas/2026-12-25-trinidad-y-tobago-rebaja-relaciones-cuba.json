@@ -1,0 +1,136 @@
+{
+ "slug": "trinidad-y-tobago-rebaja-relaciones-cuba",
+ "fecha": "2026-12-25",
+ "hora": "12:30",
+ "etiqueta": "Diplomacia, Cuba",
+ "titulo": "Trinidad y Tobago rebaja sus relaciones diplomáticas con Cuba y retira a su personal de La Habana",
+ "bajada": "El anuncio llegó en Nochebuena, nueve días después de que Colombia rompiera con la isla. La Habana lo atribuye a la presión de Estados Unidos; Puerto España no explicó sus motivos.",
+ "secciones": [
+  "geopolitica",
+  "politica"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "24/12",
+   "texto": "Trinidad y Tobago anuncia la rebaja de relaciones con efecto inmediato"
+  },
+  {
+   "valor": "9 días",
+   "texto": "después de que Colombia rompiera relaciones con Cuba"
+  },
+  {
+   "valor": "Octubre",
+   "texto": "Trinidad y Tobago votó por primera vez en más de 30 años contra la resolución de la ONU sobre el embargo"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El Gobierno de Trinidad y Tobago anunció el 24 de diciembre que rebaja sus relaciones diplomáticas con Cuba con efecto inmediato y que retira a su personal acreditado en La Habana. El Ministerio de Asuntos Exteriores y de la CARICOM aclaró que la medida es solo diplomática: los vínculos consulares se mantienen y prometió dar más información sobre cómo seguirán esos servicios."
+  },
+  {
+   "h": "Qué dijo Trinidad y Tobago"
+  },
+  {
+   "p": "El comunicado no explicó las razones de la decisión. El Gobierno de la primera ministra Kamla Persad-Bissessar dijo que tomará medidas para proteger a sus ciudadanos en Cuba, incluidos los estudiantes universitarios, y que los cubanos que viven legalmente en el país conservan sus derechos constitucionales."
+  },
+  {
+   "h": "Cómo respondió Cuba"
+  },
+  {
+   "p": "La Cancillería cubana rechazó lo que llamó una decisión \"infame e injustificada\" y habló de \"total sumisión\" del Gobierno trinitense a la política de Estados Unidos. También acusó a Puerto España de ceder a las presiones de Washington, y el presidente Miguel Díaz-Canel vinculó la medida con la política estadounidense de aislamiento hacia la isla. Según La Habana, la colaboración médica cubana sigue presente en el sistema de salud de Trinidad y Tobago."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cuba suma reveses diplomáticos en la región en 2026",
+   "sub": "Decisiones de gobiernos de América Latina y el Caribe",
+   "fuente": "Infobae, OnCuba News, Emol, CBS News",
+   "items": [
+    {
+     "f": "Marzo",
+     "t": "Costa Rica rompe relaciones y cierra su embajada en La Habana."
+    },
+    {
+     "f": "Octubre",
+     "t": "Trinidad y Tobago vota por primera vez en más de tres décadas contra la resolución de la ONU que pide levantar el embargo estadounidense."
+    },
+    {
+     "f": "15 de diciembre",
+     "t": "Colombia rompe relaciones con Cuba y con Nicaragua y da 24 horas a sus diplomáticos para salir."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "Trinidad y Tobago rebaja sus relaciones y retira a su personal de La Habana."
+    }
+   ]
+  },
+  {
+   "h": "Un giro que venía de antes"
+  },
+  {
+   "p": "El cambio de Trinidad y Tobago no empezó ahora. En octubre, el país dejó de respaldar la resolución anual de la Asamblea General de la ONU contra el embargo de Estados Unidos, que había apoyado durante más de treinta años. Cuba dijo que la decisión de Nochebuena no la sorprendió por ese voto."
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "li": "No se informó cuántos diplomáticos salen ni si la embajada trinitense cierra."
+  },
+  {
+   "li": "Puerto España todavía no detalló cómo funcionarán los servicios consulares."
+  },
+  {
+   "li": "La brigada médica cubana sigue en el país, según La Habana, sin anuncios de cambios por parte de Trinidad y Tobago."
+  },
+  {
+   "p": "La medida se suma a un año de tensión entre Cuba y varios gobiernos de la región, en medio de la presión de Estados Unidos sobre la isla."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Infobae",
+   "titulo": "El Gobierno de Trinidad y Tobago reduce sus relaciones diplomáticas con Cuba y retira personal de La Habana",
+   "url": "https://www.infobae.com/cuba/2026/12/25/el-gobierno-de-trinidad-y-tobago-reduce-sus-relaciones-diplomaticas-con-cuba-y-retira-personal-de-la-habana/",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "OnCuba News",
+   "titulo": "Trinidad y Tobago retira a sus diplomáticos de Cuba y La Habana la acusa de “total sumisión” a EEUU",
+   "url": "https://oncubanews.com/cuba/trinidad-y-tobago-retira-a-sus-diplomaticos-de-cuba-y-la-habana-la-acusa-de-sumision-a-eeuu/",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "La Prensa (Panamá)",
+   "titulo": "Trinidad y Tobago rebaja relaciones diplomáticas con Cuba",
+   "url": "https://www.prensa.com/mundo/trinidad-y-tobago-rebaja-relaciones-diplomaticas-con-cuba/",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "CiberCuba",
+   "titulo": "Otro revés diplomático para el régimen cubano: Trinidad y Tobago anuncia la retirada de sus diplomáticos",
+   "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e135253-s27061-nid349132-otro-reves-diplomatico-regimen-cubano-trinidad",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Emol",
+   "url": "https://emol.com/noticias/Internacional/2026/12/15/1219981/colombia-rompe-relaciones-cuba-nicaragua.html",
+   "fecha": "15/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "TTO",
+   "CUB"
+  ],
+  "puntos": [
+   [
+    -61.51,
+    10.66
+   ]
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhX2N_cssE7/",
+ "youtube": "ZDkmOEfYBAA"
+}
