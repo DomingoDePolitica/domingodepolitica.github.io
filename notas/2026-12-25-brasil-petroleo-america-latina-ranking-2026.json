@@ -1,0 +1,145 @@
+{
+ "tipo": "placa",
+ "slug": "brasil-petroleo-america-latina-ranking-2026",
+ "fecha": "2026-12-25",
+ "hora": "11:30",
+ "etiqueta": "Economía, América Latina",
+ "titulo": "Brasil produce más petróleo que México, Venezuela y Guyana juntos: el ranking de América Latina en 2026",
+ "bajada": "Brasil concentra el 42 % del crudo de la región. Guyana ya supera a Argentina y Colombia, mientras Vaca Muerta lleva a la Argentina a un récord histórico.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "42 %",
+   "texto": "del petróleo de América Latina y el Caribe sale de Brasil"
+  },
+  {
+   "valor": "4,47 millones",
+   "texto": "de barriles diarios produjo Brasil en junio de 2026"
+  },
+  {
+   "valor": "981.000",
+   "texto": "barriles diarios: récord de la Argentina en octubre"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Brasil es, por lejos, el mayor productor de petróleo de América Latina. En abril de 2026 aportó el 42 % de todo el crudo extraído en la región, según la Organización Latinoamericana y Caribeña de Energía (OLACDE): más que México, Venezuela y Guyana juntos, que sumaron el 37 %."
+  },
+  {
+   "g": "barras",
+   "titulo": "Brasil saca más petróleo que los tres que lo siguen juntos",
+   "sub": "Parte de la producción de petróleo de América Latina y el Caribe, abril de 2026 (%)",
+   "items": [
+    {
+     "n": "Brasil",
+     "v": 42,
+     "t": "42 %",
+     "d": true
+    },
+    {
+     "n": "México",
+     "v": 17,
+     "t": "17 %"
+    },
+    {
+     "n": "Venezuela",
+     "v": 11,
+     "t": "11 %"
+    },
+    {
+     "n": "Guyana",
+     "v": 9,
+     "t": "9 %"
+    },
+    {
+     "n": "Argentina",
+     "v": 8,
+     "t": "8 %"
+    },
+    {
+     "n": "Colombia",
+     "v": 7,
+     "t": "7 %"
+    },
+    {
+     "n": "Ecuador",
+     "v": 4,
+     "t": "4 %"
+    }
+   ],
+   "fuente": "OLACDE"
+  },
+  {
+   "h": "Cuánto es en barriles"
+  },
+  {
+   "p": "Con datos de la Administración de Información Energética de Estados Unidos, Brasil extrajo 4,47 millones de barriles diarios en junio, lo que lo ubica entre los mayores productores del mundo. México, segundo en la región, produjo 1,76 millones, con una tendencia en baja desde hace una década."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Brasil produce más del doble que México",
+   "sub": "Millones de barriles diarios, junio de 2026",
+   "items": [
+    {
+     "n": "Brasil",
+     "v": 4.475,
+     "t": "4,47",
+     "d": true
+    },
+    {
+     "n": "México",
+     "v": 1.756,
+     "t": "1,76"
+    }
+   ],
+   "fuente": "EIA, vía Bloomberg Línea"
+  },
+  {
+   "h": "Guyana y Vaca Muerta, los que más crecen"
+  },
+  {
+   "p": "Guyana, que hasta hace pocos años no producía petróleo, ya extrae más que Argentina y Colombia gracias a los yacimientos en el mar. Argentina, en tanto, cierra un año de récords: en octubre llegó a 981.000 barriles diarios, a menos de 20.000 del millón, y Vaca Muerta ya explica más del 70 % de su producción."
+  },
+  {
+   "h": "Los límites del dato"
+  },
+  {
+   "p": "Las participaciones corresponden a un solo mes y cambian a medida que crecen Guyana y la Argentina. Además, cada país informa con su propia metodología, por lo que las cifras en barriles de distintas fuentes no siempre coinciden con los porcentajes de la OLACDE."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Revista Petroquímica (OLACDE)",
+   "titulo": "Producción petrolera regional subió un 10% interanual en abril de 2026",
+   "url": "https://revistapetroquimica.com/produccion-petrolera-regional-subio-un-10-interanual-en-abril-de-2026/",
+   "fecha": "2026"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "¿Cuáles son los países que más petróleo producen en América Latina?",
+   "url": "https://www.bloomberglinea.com/latinoamerica/cuales-son-los-paises-que-mas-petroleo-producen-en-america-latina/",
+   "fecha": "19 de octubre de 2026"
+  },
+  {
+   "medio": "LM Neuquén",
+   "titulo": "Las góndolas de Vaca Muerta: el petróleo suma clientes en Asia en vista al millón de barriles",
+   "url": "https://mase.lmneuquen.com/vaca-muerta/las-gondolas-vaca-muerta-el-petroleo-suma-clientes-asia-vista-al-millon-barriles-n1264620",
+   "fecha": "2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "BRA",
+   "MEX",
+   "VEN",
+   "GUY"
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhXhMCRpbVS/"
+}
