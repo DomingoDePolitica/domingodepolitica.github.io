@@ -1,0 +1,146 @@
+{
+ "slug": "buque-militar-eeuu-frente-a-cuba",
+ "fecha": "2026-12-26",
+ "hora": "12:30",
+ "etiqueta": "Geopolítica, Cuba y Estados Unidos",
+ "titulo": "Un buque militar de Estados Unidos fue filmado a 12 km de Cuba: qué se sabe y qué no",
+ "bajada": "La base flotante USS Hershel \"Woody\" Williams apareció frente a la costa de Las Tunas mientras Trump dice que decidirá en dos semanas si hay acción militar. No hay ninguna orden conocida.",
+ "secciones": [
+  "geopolitica",
+  "politica"
+ ],
+ "regiones": [
+  "latam",
+  "eeuu"
+ ],
+ "datos": [
+  {
+   "valor": "12 km",
+   "texto": "distancia aproximada entre el buque y Playa Covarrubias, en el oriente de Cuba"
+  },
+  {
+   "valor": "24/12",
+   "texto": "día en que un pasajero de un crucero filmó el buque"
+  },
+  {
+   "valor": "2 semanas",
+   "texto": "plazo que mencionó Trump para decidir, sin fijar una fecha"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Un buque de la Armada de Estados Unidos fue filmado el 24 de diciembre a unos 12 kilómetros de Playa Covarrubias, en la provincia de Las Tunas, en el oriente de Cuba. Es el USS Hershel \"Woody\" Williams, diseñado como base flotante para helicópteros y misiones especiales. Las imágenes las grabó un pasajero de un crucero y la agencia Reuters verificó el video."
+  },
+  {
+   "g": "barras",
+   "titulo": "El buque quedó mucho más cerca de Cuba que la costa de Florida",
+   "sub": "Distancia a Cuba, en kilómetros (aproximada)",
+   "fuente": "Reuters (vía The Spokesman-Review) y La Nación (AFP y Xinhua)",
+   "items": [
+    {
+     "n": "Costa de Florida",
+     "v": 145,
+     "t": "145 km"
+    },
+    {
+     "n": "Buque de EE. UU.",
+     "v": 12,
+     "t": "12 km",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Qué se sabe"
+  },
+  {
+   "p": "Los pasajeros vieron helicópteros en la cubierta. En los últimos días, Estados Unidos hizo ejercicios marítimos y anfibios en el Caribe, incluso cerca de Guantánamo, pero el Comando Sur no respondió de inmediato cuando Reuters le preguntó qué hacía este buque en la zona. Un funcionario del Pentágono dijo a NBC News, sin dar su nombre, que mover fuerzas para ejercicios es parte de la actividad habitual."
+  },
+  {
+   "p": "El presidente Donald Trump dijo el 24 de diciembre, en una entrevista telefónica con NBC News, que en las próximas dos semanas se va a decidir si hay una operación militar contra Cuba. Hasta ahora no hay ninguna orden conocida."
+  },
+  {
+   "h": "Qué dice La Habana"
+  },
+  {
+   "p": "El presidente cubano, Miguel Díaz-Canel, apareció con uniforme militar junto a integrantes del Consejo de Defensa Nacional. Dijo que el país alcanzó un alto nivel de preparación para el combate, pero que debe seguir elevándolo, y denunció una campaña diaria de \"guerra psicológica\"."
+  },
+  {
+   "h": "Las reacciones"
+  },
+  {
+   "p": "El vocero de la Cancillería china, Guo Jiakun, pidió el 25 de diciembre a Estados Unidos que termine de inmediato con las amenazas militares contra Cuba y con el bloqueo y las sanciones."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cuatro días de tensión entre Washington y La Habana",
+   "fuente": "Reuters (vía The Spokesman-Review), Telemundo, La Nación y EFE",
+   "items": [
+    {
+     "f": "22 de diciembre",
+     "t": "Washington anuncia maniobras cerca de la base de Guantánamo."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "Filman el buque frente a Playa Covarrubias. Trump habla de decidir en dos semanas y Díaz-Canel pide elevar la preparación militar."
+    },
+    {
+     "f": "25 de diciembre",
+     "t": "Reuters publica el video verificado y China pide el fin de las amenazas."
+    }
+   ]
+  },
+  {
+   "h": "Qué falta saber"
+  },
+  {
+   "p": "No está claro qué misión tiene el buque ni si su presencia está ligada a los ejercicios en el Caribe. Tampoco hay una fecha concreta para la decisión: Trump habló de dos semanas, pero no fijó un día."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "The Spokesman-Review (Reuters)",
+   "titulo": "U.S. warship spotted off Cuba as fears of military strike mount",
+   "url": "https://www.spokesman.com/stories/2026/dec/25/us-warship-spotted-off-cuba-as-fears-of-military-s/",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "Telemundo",
+   "titulo": "Un buque de guerra de EE.UU. frente a las costas de Cuba aviva los temores de una intervención militar",
+   "url": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/un-buque-de-guerra-de-eeuu-frente-a-las-costas-de-cuba-aviva-los-temor-rcna616475",
+   "fecha": "26/12/2026"
+  },
+  {
+   "medio": "La Nación (AFP y Xinhua)",
+   "titulo": "Trump fija un plazo para decidir si lanza un ataque militar contra Cuba",
+   "url": "https://www.lanacion.com.ar/estados-unidos/trump-fija-un-plazo-para-decidir-si-lanza-un-ataque-militar-contra-cuba-nid25122026/",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "El Heraldo (EFE)",
+   "titulo": "China pide a Washington que ponga fin a las amenazas militares contra Cuba",
+   "url": "https://www.elheraldo.co/mundo/2026/12/25/china-pide-a-washington-que-ponga-fin-a-las-amenazas-militares-contra-cuba/",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "Latin Times",
+   "titulo": "USS Hershel \"Woody\" Williams Filmed Near Cuba as Trump Sets Loose Timeline on Strike Decision",
+   "url": "https://www.latintimes.com/uss-woody-williams-spotted-near-cuba-trump-weighs-action-603449",
+   "fecha": "26/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "CUB"
+  ],
+  "puntos": [
+   [
+    -76.85,
+    21.38
+   ]
+  ],
+  "zoom": 1
+ },
+ "instagram": "https://www.instagram.com/reel/DhabXpMSb8I/",
+ "youtube": "iF2pA8mdRCs"
+}
