@@ -1,0 +1,155 @@
+{
+ "tipo": "placa",
+ "slug": "otan-gasto-defensa-2026-lituania-estonia-letonia",
+ "fecha": "2026-12-26",
+ "hora": "11:30",
+ "etiqueta": "Geopolítica, OTAN",
+ "titulo": "Gasto en defensa de la OTAN en 2026: Lituania, Estonia y Letonia ya superan el 4,9 % del PIB",
+ "bajada": "Con Polonia, los tres bálticos encabezan el gasto militar de la alianza en relación con su economía y superan la meta del 3,5 % fijada para 2035, según estimaciones de la OTAN.",
+ "datos": [
+  {
+   "valor": "5,33 %",
+   "texto": "del PIB destina Lituania a defensa, el máximo de la alianza"
+  },
+  {
+   "valor": "5",
+   "texto": "miembros superarían este año la meta de 3,5 % acordada para 2035"
+  },
+  {
+   "valor": "0,88 %",
+   "texto": "gastaba Lituania en 2014"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Lituania es el país de la OTAN que más gasta en defensa en relación con el tamaño de su economía: el 5,33 % de su PIB en 2026, según las estimaciones que la alianza publicó en julio. Le siguen Estonia, con 5,10 %; Letonia, con 4,92 %, y Polonia, con 4,68 %. Los cuatro limitan con Rusia, y todos menos Estonia, también con Bielorrusia."
+  },
+  {
+   "g": "barras",
+   "titulo": "Los bálticos y Polonia lideran el gasto militar de la OTAN",
+   "sub": "Gasto en defensa básica de siete miembros, en % del PIB, estimación para 2026",
+   "fuente": "OTAN (julio de 2026), vía Reuters y The Defense Post",
+   "items": [
+    {
+     "n": "Lituania",
+     "v": 5.33,
+     "t": "5,33 %",
+     "d": true
+    },
+    {
+     "n": "Estonia",
+     "v": 5.1,
+     "t": "5,10 %"
+    },
+    {
+     "n": "Letonia",
+     "v": 4.92,
+     "t": "4,92 %"
+    },
+    {
+     "n": "Polonia",
+     "v": 4.68,
+     "t": "4,68 %"
+    },
+    {
+     "n": "Grecia",
+     "v": 3.65,
+     "t": "3,65 %"
+    },
+    {
+     "n": "Dinamarca",
+     "v": 3.49,
+     "t": "3,49 %"
+    },
+    {
+     "n": "Suecia",
+     "v": 3.22,
+     "t": "3,22 %"
+    }
+   ]
+  },
+  {
+   "h": "Por qué vuelve el tema"
+  },
+  {
+   "p": "El dato gana peso tras el episodio en Finlandia, que el 23 de diciembre derribó un objeto que, según su presidente, Alexander Stubb, era muy probablemente un misil de crucero ruso. Stubb aclaró que no hay indicios de un acto deliberado contra su país, y Moscú dijo que esperará la investigación antes de opinar. El viernes 25, Finlandia informó que investiga otra posible violación de su espacio aéreo, por un avión militar ruso. El secretario general de la OTAN, Mark Rutte, dijo que la alianza seguirá fortaleciendo sus defensas en el flanco oriental."
+  },
+  {
+   "h": "Qué es la meta del 3,5 %"
+  },
+  {
+   "p": "En la cumbre de La Haya de 2025, los aliados se comprometieron a llegar al 3,5 % del PIB en defensa básica (armas y tropas) para 2035, más un 1,5 % adicional para gastos relacionados, como ciberseguridad. Los porcentajes de esta nota miden solo la defensa básica. Cinco países superarían ese umbral en 2026: Lituania, Estonia, Letonia, Polonia y Grecia. Dinamarca queda cerca, con 3,49 %."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Lituania multiplicó por seis su gasto en defensa",
+   "sub": "Gasto en defensa de Lituania, en % del PIB",
+   "fuente": "OTAN, vía The Defense Post y Visual Capitalist",
+   "items": [
+    {
+     "n": "2014",
+     "v": 0.88,
+     "t": "0,88 %"
+    },
+    {
+     "n": "2026 (estimado)",
+     "v": 5.33,
+     "t": "5,33 %",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Los límites del dato"
+  },
+  {
+   "p": "Son estimaciones de la propia alianza, calculadas a precios constantes de 2021, y pueden corregirse con las cifras finales. El porcentaje del PIB muestra el esfuerzo de cada país, no cuánto gasta en dinero: Estados Unidos destina el 3,17 % de su PIB, menos que los bálticos, pero en montos totales sigue muy por encima del resto."
+  }
+ ],
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "fuentes": [
+  {
+   "medio": "Al-Monitor (Reuters)",
+   "titulo": "Five NATO members seen to spend over 3.5% of GDP on core defence this year, alliance estimates show",
+   "url": "https://www.al-monitor.com/originals/2026/07/five-nato-members-seen-spend-over-35-gdp-core-defence-year-alliance-estimates",
+   "fecha": "2026-07-07"
+  },
+  {
+   "medio": "ICDS",
+   "url": "https://icds.ee/en/defence-spending-who-is-doing-what-july-2026/",
+   "fecha": "2026-07-09"
+  },
+  {
+   "medio": "The Defense Post",
+   "titulo": "NATO's 5 Percent Target by the Numbers: Who Spends What",
+   "url": "https://thedefensepost.com/2026/12/25/natos-5-percent-target-by-the-numbers-who-spends-what/",
+   "fecha": "2026-12-25"
+  },
+  {
+   "medio": "Investing.com (Reuters)",
+   "titulo": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "url": "https://www.investing.com/news/world-news/finland-says-object-it-shot-down-was-a-russian-cruise-missile-5104085",
+   "fecha": "2026-12-25"
+  },
+  {
+   "medio": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+   "fecha": "2026-12-25"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "LTU",
+   "EST",
+   "LVA",
+   "POL"
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhaF80tJQ9t/"
+}
