@@ -1,0 +1,147 @@
+{
+ "slug": "cuba-senadores-ambos-partidos-congreso-trump",
+ "fecha": "2026-12-26",
+ "hora": "19:30",
+ "tipo": "reel",
+ "etiqueta": "Geopolítica, Cuba y Estados Unidos",
+ "titulo": "Cuba: un senador republicano y dos demócratas piden que el Congreso vote antes de cualquier ataque",
+ "bajada": "Trump dice que lo definirá en un par de semanas y no hay ninguna orden conocida. La Habana responde que está lista para dialogar y para defenderse, y México, China y la ONU piden bajar la tensión.",
+ "secciones": [
+  "geopolitica",
+  "politica"
+ ],
+ "regiones": [
+  "latam",
+  "eeuu"
+ ],
+ "datos": [
+  {
+   "valor": "3",
+   "texto": "senadores, al menos, reclaman que el Congreso apruebe antes cualquier ataque: Cassidy, Gallego y Kim"
+  },
+  {
+   "valor": "150 km",
+   "texto": "separan, aproximadamente, a Cuba de la costa de Florida"
+  },
+  {
+   "valor": "24/12",
+   "texto": "día en que Trump dijo que lo definirá en un par de semanas"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Legisladores de los dos grandes partidos de Estados Unidos le advirtieron al presidente Donald Trump que una acción militar contra Cuba tiene que pasar antes por el Congreso. El reclamo creció después de que Trump dijera, el 24 de diciembre en una entrevista con NBC News, que el tema se definirá en un par de semanas. Hasta ahora no se conoce ninguna orden."
+  },
+  {
+   "h": "Quién pide qué en el Congreso"
+  },
+  {
+   "p": "En el Senado, el republicano Bill Cassidy, de Luisiana, escribió que un ataque preventivo contra Cuba debe aprobarlo el Congreso, salvo que exista una amenaza inminente para Estados Unidos. El demócrata Andy Kim, de Nueva Jersey, sostuvo que actuar sin esa aprobación sería ilegal e inconstitucional, y Ruben Gallego, demócrata de Arizona, cuestionó que se invada un país que, según él, no representa una amenaza. En la Cámara de Representantes, el demócrata Jim Himes, de Connecticut, escribió que Cuba tiene un régimen pésimo, pero que no es un peligro para la seguridad estadounidense, y que el Congreso no autorizó ninguna acción militar."
+  },
+  {
+   "p": "No todos piensan igual. El representante republicano Carlos Giménez, de Florida, apoya una posible acción y pide el fin del gobierno cubano, al que llama dictadura terrorista. Los planteos se hicieron en declaraciones públicas y en redes sociales: no son una votación."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Una semana de tensión entre Washington y La Habana",
+   "sub": "Declaraciones y hechos principales, diciembre de 2026",
+   "fuente": "Al Jazeera, Expansión, Latin Times, CBS News, TIME y USA Today",
+   "items": [
+    {
+     "f": "19 de diciembre",
+     "t": "Díaz-Canel advierte ante el Parlamento que una invasión sería un infierno para quien la intente."
+    },
+    {
+     "f": "20 de diciembre",
+     "t": "El embajador cubano ante la ONU dice que la isla está lista para dialogar."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "Claudia Sheinbaum pide que no haya una intervención militar en Cuba."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "António Guterres expresa preocupación por la escalada verbal y pide una salida pacífica."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "Trump habla de definirlo en un par de semanas. Filman un buque militar de EE. UU. frente a Cuba."
+    },
+    {
+     "f": "25 de diciembre",
+     "t": "Cassidy y Himes reclaman en redes el papel del Congreso. China pide el fin de las amenazas."
+    }
+   ]
+  },
+  {
+   "h": "Qué responde Cuba"
+  },
+  {
+   "p": "El embajador cubano ante las Naciones Unidas, Ernesto Soberón Guzmán, dijo en entrevistas con medios estadounidenses que Cuba prefiere dialogar con Washington en pie de igualdad, y que también está lista para defender su soberanía. El presidente Miguel Díaz-Canel pidió el 24 de diciembre seguir mejorando la preparación defensiva del país."
+  },
+  {
+   "h": "Qué dicen otros países"
+  },
+  {
+   "p": "La presidenta de México, Claudia Sheinbaum, llamó a evitar una intervención militar y a terminar con el bloqueo, y dijo que el futuro de Cuba lo definen los cubanos. China pidió a Estados Unidos que deje de amenazar con el uso de la fuerza, y el secretario general de la ONU, António Guterres, reclamó una solución pacífica."
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "p": "Un buque militar estadounidense, el Hershel \"Woody\" Williams, fue filmado el 24 de diciembre frente a la costa oriental de Cuba. Un funcionario del Pentágono dijo a TIME que mover fuerzas para ejercicios es parte de la rutina. Quedan dos preguntas sin respuesta: si la Casa Blanca pedirá autorización al Congreso y si habrá una negociación con La Habana."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "USA Today (vía Yahoo News)",
+   "titulo": "Lawmakers warn against military action in Cuba",
+   "url": "https://www.yahoo.com/news/politics/articles/lawmakers-warn-against-military-action-184016362.html",
+   "fecha": "26/12/2026"
+  },
+  {
+   "medio": "Globe TV",
+   "titulo": "Republican Cassidy joins Democrats in saying Cuba strike needs Congress approval",
+   "url": "https://globetv.app/news/republican-cassidy-joins-democrats-in-saying-cuba-strike-needs-congress-approval-6b2fc0426b40f",
+   "fecha": "26/12/2026"
+  },
+  {
+   "medio": "TIME (vía Yahoo News)",
+   "titulo": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+   "url": "https://www.yahoo.com/news/politics/articles/cuba-warns-against-u-invasion-164132361.html",
+   "fecha": "26/12/2026"
+  },
+  {
+   "medio": "Latin Times",
+   "titulo": "Trump Weighs Military Action Against Cuba as Havana Rejects U.S. Pressure and Signals Readiness for Dialogue",
+   "url": "https://www.latintimes.com/cuba-ready-defend-itself-prefers-talks-trump-action-603437",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "CBS News",
+   "titulo": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
+   "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Expansión",
+   "titulo": "Sheinbaum responde a las amenazas en contra de Cuba y pide que no haya intervención militar",
+   "url": "https://politica.expansion.mx/presidencia/2026/12/21/sheinbaum-rechaza-intervencion-militar-cuba",
+   "fecha": "21/12/2026"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "Cuba 'ready for dialogue', ambassador to UN says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+   "fecha": "20/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "CUB",
+   "USA"
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhbGckjOhLR/",
+ "youtube": "73XPJ2azewk"
+}
