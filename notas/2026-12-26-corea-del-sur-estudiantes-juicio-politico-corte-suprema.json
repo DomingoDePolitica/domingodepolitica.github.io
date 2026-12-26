@@ -1,0 +1,137 @@
+{
+ "tipo": "placa",
+ "slug": "corea-del-sur-estudiantes-juicio-politico-corte-suprema",
+ "fecha": "2026-12-26",
+ "hora": "09:00",
+ "etiqueta": "Política, Corea del Sur",
+ "titulo": "Corea del Sur: miles de estudiantes marchan contra el juicio político al presidente de la Corte Suprema",
+ "bajada": "Es la primera vez que un jefe del máximo tribunal surcoreano enfrenta un juicio político. Las asambleas universitarias se multiplican y el domingo marchan estudiantes secundarios.",
+ "datos": [
+  {
+   "valor": "169-4",
+   "texto": "votos con los que el Parlamento aprobó el juicio político; la oposición no votó"
+  },
+  {
+   "valor": "31 %",
+   "texto": "aprobación del presidente Lee Jae Myung, según Gallup Korea"
+  },
+  {
+   "valor": "98,4 %",
+   "texto": "de los votos en la asamblea de la Universidad de Corea respaldó condenar la medida"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Miles de estudiantes universitarios marcharon el 23 de diciembre en Seúl hasta la Asamblea Nacional para rechazar el juicio político contra el presidente de la Corte Suprema, Jo Hee-de (también escrito Cho Hee-dae), el primero contra un jefe de ese tribunal en Corea del Sur. Los organizadores contaron unas 8.500 personas, entre estudiantes y otros ciudadanos. Este sábado hay una nueva asamblea en la Universidad Dongguk y para el domingo está prevista una marcha de estudiantes secundarios."
+  },
+  {
+   "h": "Qué pasó en el Parlamento"
+  },
+  {
+   "p": "La Asamblea Nacional, donde el Partido Democrático del presidente Lee Jae Myung tiene mayoría, aprobó el juicio político por 169 votos contra 4. Los medios surcoreanos fechan la votación el 10 de diciembre; la agencia AP, el 11. La oposición conservadora la boicoteó. Jo quedó suspendido, pero no destituido: eso lo decide el Tribunal Constitucional."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo escaló la pelea por la Corte Suprema",
+   "sub": "Diciembre de 2026",
+   "fuente": "AP, The Korea Herald, SBS, Seoul Economic Daily",
+   "items": [
+    {
+     "f": "10 de diciembre",
+     "t": "El Parlamento aprueba el juicio político contra Jo Hee-de (el 11, según AP)."
+    },
+    {
+     "f": "18 de diciembre",
+     "t": "La Universidad de Corea condena la medida en una asamblea con más de 2.000 estudiantes."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Miles de personas marchan desde Sinchon hasta la Asamblea Nacional."
+    },
+    {
+     "f": "26 y 27 de diciembre",
+     "t": "Asamblea en Dongguk y marcha de secundarios."
+    }
+   ]
+  },
+  {
+   "h": "Qué dice cada parte"
+  },
+  {
+   "p": "La acusación sostiene que el juez, de 69 años, no defendió la independencia judicial durante la crisis de la ley marcial de 2024, que manejó de forma irregular una causa contra Lee, que se negó a declarar ante el Parlamento y que usó mal fondos públicos. Jo lo rechaza y califica el proceso de injusto. Los estudiantes que protestan sostienen que el Parlamento no está por encima de la Corte Suprema. El vocero principal del Partido Democrático, Park Sung-joon, dijo que esperarán el momento de dialogar con ellos, pero el partido mantiene su apoyo al juicio."
+  },
+  {
+   "g": "puntos",
+   "titulo": "La aprobación de Lee, en 31 %",
+   "sub": "Aprobación del presidente, encuesta Gallup Korea difundida el 18 de diciembre de 2026. Margen de error: 3,1 puntos",
+   "fuente": "Gallup Korea, vía AP y Storm Media",
+   "n": 31,
+   "grande": "31 de cada 100",
+   "texto": "surcoreanos aprueban la gestión de Lee Jae Myung"
+  },
+  {
+   "h": "Qué sigue"
+  },
+  {
+   "p": "El Tribunal Constitucional tiene 180 días para resolver, lo que lleva el caso hasta junio de 2027, aunque ese plazo no es obligatorio. Mientras tanto, unas 20 universidades ya aprobaron condenas y más de 30 anunciaron asambleas para después de Navidad."
+  }
+ ],
+ "secciones": [
+  "politica",
+  "justicia"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "fuentes": [
+  {
+   "medio": "AP (ABC News)",
+   "titulo": "South Korean students protest ruling party push to oust Supreme Court chief justice",
+   "url": "https://abcnews.com/International/wireStory/thousands-south-korean-students-protest-ruling-party-push-139143442",
+   "fecha": "2026-12-23"
+  },
+  {
+   "medio": "The Korea Herald",
+   "titulo": "Inside Wednesday night’s student rally: What we saw and heard",
+   "url": "https://m.koreaherald.com/article/10979686",
+   "fecha": "2026-12-24"
+  },
+  {
+   "medio": "Storm Media",
+   "titulo": "South Korea's Students Turn on Ruling Party Over Top Judge Impeachment",
+   "url": "https://world.storm.mg/articles/1193997",
+   "fecha": "2026-12-24"
+  },
+  {
+   "medio": "Latin Times",
+   "titulo": "South Korea's Students Take Their Fight for the Courts to Parliament",
+   "url": "https://www.latintimes.com/south-korea-students-protest-chief-justice-impeachment-603390",
+   "fecha": "2026-12-24"
+  },
+  {
+   "medio": "Seoul Economic Daily",
+   "titulo": "2,201 Korea University Students Gather; 98.4% Back Impeachment Rebuke",
+   "url": "https://en.sedaily.com/society/2026/12/18/2201-korea-university-students-gather-984-percent-back",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "SBS",
+   "titulo": "Dongguk University Student General Assembly Held in Freezing Cold... Middle and High School Students Also Plan Rallies",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910647",
+   "fecha": "2026-12-26"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "KOR"
+  ],
+  "puntos": [
+   [
+    126.98,
+    37.57
+   ]
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhaF6p2HlMi/"
+}
