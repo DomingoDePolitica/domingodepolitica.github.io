@@ -1,0 +1,163 @@
+{
+ "tipo": "placa",
+ "slug": "malvinas-burnham-mensaje-navidad-milei",
+ "fecha": "2026-12-26",
+ "hora": "14:00",
+ "etiqueta": "Geopolítica, Argentina",
+ "titulo": "Malvinas: Andy Burnham reafirma la autodeterminación de los isleños y Milei dice que no corresponde",
+ "bajada": "En su primer mensaje navideño, el primer ministro dijo que las islas seguirán siendo británicas mientras sus habitantes lo deseen. Un día antes, Milei había admitido que se equivocó al hablar de autodeterminación.",
+ "datos": [
+  {
+   "valor": "2026-2030",
+   "texto": "plan para las islas que respalda Londres, con un nuevo puerto"
+  },
+  {
+   "valor": "18 a 3",
+   "texto": "votó el Tribunal del Mar el 28/11 contra el pedido argentino de frenar Sea Lion"
+  },
+  {
+   "valor": "1833",
+   "texto": "año de la ocupación británica en la que Argentina basa su reclamo"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El primer ministro del Reino Unido, Andy Burnham, envió el 24 de diciembre su primer mensaje navideño a los habitantes de las Islas Malvinas y a las tropas británicas destinadas allí. Ratificó un compromiso “completo e inquebrantable” con el derecho de los isleños a la autodeterminación y aseguró que las islas seguirán siendo británicas mientras ellos lo deseen."
+  },
+  {
+   "p": "El saludo llegó un día después de que el presidente argentino, Javier Milei, hablara de Malvinas en una entrevista y se corrigiera sobre ese mismo principio."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Un mes de cruces por Malvinas",
+   "sub": "Noviembre y diciembre de 2026",
+   "fuente": "MercoPress, La Nación, Newsdigitales y Perfil",
+   "items": [
+    {
+     "f": "28 de noviembre",
+     "t": "El Tribunal del Mar rechaza el pedido argentino de frenar el proyecto petrolero Sea Lion."
+    },
+    {
+     "f": "16 de diciembre",
+     "t": "Diputados aprueba en Argentina la Ley Malvinas, que endurece las sanciones a petroleras. Falta el Senado."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Milei dice que se equivocó cuando habló de autodeterminación de los isleños."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "Burnham reafirma ese derecho en su mensaje navideño."
+    }
+   ]
+  },
+  {
+   "h": "Qué respaldó Londres"
+  },
+  {
+   "p": "Burnham apoyó el plan de las islas para 2026-2030, que incluye un nuevo puerto en la capital, y el derecho de los isleños a desarrollar sus recursos naturales. No nombró ningún proyecto, pero el mensaje coincide con el avance de Sea Lion, el yacimiento al norte del archipiélago que impulsan la israelí Navitas Petroleum (65 %) y la británica Rockhopper Exploration (35 %)."
+  },
+  {
+   "h": "Qué responde Argentina"
+  },
+  {
+   "p": "“Me equivoqué y lo corregí”, dijo Milei el 23 de diciembre, en una entrevista con Pedro Rosemblat para el canal Gelatina. Sostuvo que los isleños no son un pueblo originario y que las islas son argentinas. En septiembre, por cadena nacional, ya los había definido como población implantada, sin un derecho legítimo a la autodeterminación."
+  },
+  {
+   "p": "El presidente descartó la vía militar y dijo que su gobierno usa el peso de Vaca Muerta, la gran formación de petróleo y gas argentina, para desalentar a las empresas que quieran invertir en las islas."
+  },
+  {
+   "h": "Qué decidió el Tribunal del Mar"
+  },
+  {
+   "p": "Argentina había pedido medidas provisionales contra Sea Lion. El tribunal las rechazó porque resolverlas exigía definir antes quién tiene la soberanía, algo que excede su competencia. La decisión no resuelve el fondo: el caso sigue en un tribunal arbitral que todavía debe constituirse."
+  },
+  {
+   "titulo": "El Tribunal del Mar rechazó el pedido argentino por 18 votos a 3",
+   "sub": "Votos de los jueces sobre las medidas provisionales, 28 de noviembre de 2026",
+   "fuente": "La Nación y MercoPress",
+   "g": "barras",
+   "items": [
+    {
+     "n": "Por rechazar",
+     "v": 18,
+     "t": "18 votos",
+     "d": true
+    },
+    {
+     "n": "En contra",
+     "v": 3,
+     "t": "3 votos"
+    }
+   ]
+  },
+  {
+   "p": "Según MercoPress, el tribunal tomó nota de compromisos británicos: no perforar antes del 21 de marzo de 2027 ni extraer petróleo antes de marzo de 2028."
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "p": "El Senado argentino tiene pendiente la Ley Malvinas. Además, según medios británicos, Londres analiza vetar el ingreso de Argentina al acuerdo comercial transpacífico CPTPP; no hay una decisión oficial. Sobre la soberanía no se conoce ninguna negociación en marcha."
+  }
+ ],
+ "secciones": [
+  "geopolitica",
+  "politica"
+ ],
+ "regiones": [
+  "latam",
+  "europa"
+ ],
+ "fuentes": [
+  {
+   "medio": "MercoPress",
+   "titulo": "Burnham's Christmas message: Falklands 'will remain British for as long as you wish'",
+   "url": "https://en.mercopress.com/2026/12/26/burnham-s-christmas-message-falklands-will-remain-british-for-as-long-as-you-wish",
+   "fecha": "2026-12-26"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "“Seguirán siendo británicas mientras ustedes quieran”: el mensaje navideño del Reino Unido por Malvinas",
+   "url": "https://perfil.com/internacional/seguiran-siendo-britanicas-mientras-ustedes-quieran-el-mensaje-navideno-del-reino-unido-por-malvinas-a8gry4d8GZOU",
+   "fecha": "2026-12-24"
+  },
+  {
+   "medio": "Newsdigitales",
+   "titulo": "Milei - Rosemblat: Malvinas, el choque por Thatcher y la confesión sobre los kelpers",
+   "url": "https://www.newsdigitales.com/politica/353331-milei-rosemblat-malvinas-el-choque-por-thatcher-y-la-confesion-sobre-los-kelpers/",
+   "fecha": "2026-12-23"
+  },
+  {
+   "medio": "Perfil",
+   "titulo": "Malvinas: Milei elogió a Thatcher y se aferró a un apoyo de EE.UU. que Trump nunca explicitó",
+   "url": "https://www.perfil.com/politica/malvinas-milei-elogio-a-thatcher-y-se-aferro-a-un-apoyo-de-ee.uu.-que-trump-nunca-explicito-agyU74R9F0Hp",
+   "fecha": "2026-12-23"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "El Tribunal del Mar rechazó el reclamo argentino para frenar provisoriamente la explotación petrolera en Malvinas",
+   "url": "https://www.lanacion.com.ar/politica/el-tribunal-del-mar-rechazo-el-reclamo-argentino-para-frenar-la-explotacion-petrolera-en-malvinas-nid28112026/",
+   "fecha": "2026-11-28"
+  },
+  {
+   "medio": "MercoPress",
+   "titulo": "El Tribunal del Mar rechaza el pedido de Argentina para frenar Sea Lion por falta de jurisdicción sobre la soberanía",
+   "url": "https://es.mercopress.com/2026/11/28/el-tribunal-del-mar-rechaza-el-pedido-de-argentina-para-frenar-sea-lion-por-falta-de-jurisdiccion-sobre-la-soberania",
+   "fecha": "2026-11-28"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "ARG"
+  ],
+  "puntos": [
+   [
+    -59.5,
+    -51.7
+   ]
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhaF-RcDTvT/"
+}
