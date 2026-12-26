@@ -1,0 +1,197 @@
+{
+ "tipo": "placa",
+ "slug": "cepal-crecimiento-2026-america-latina-paises",
+ "fecha": "2026-12-26",
+ "hora": "16:30",
+ "etiqueta": "Economía, América Latina",
+ "titulo": "CEPAL: Venezuela crece 6,5 % en 2026, Chile cae 0,5 % y la región avanza apenas 1,9 %",
+ "bajada": "El balance de la CEPAL muestra una Sudamérica a distintas velocidades: Bolivia y Uruguay crecen 1 % o menos, y Argentina pasa de 4,5 % a 1,2 % en un año.",
+ "datos": [
+  {
+   "valor": "1,9 %",
+   "texto": "crecimiento estimado de América Latina y el Caribe en 2026"
+  },
+  {
+   "valor": "6,5 %",
+   "texto": "estimación para Venezuela"
+  },
+  {
+   "valor": "−0,5 %",
+   "texto": "variación estimada del PIB de Chile, la única caída de Sudamérica"
+  },
+  {
+   "valor": "2,4 %",
+   "texto": "proyección regional para 2027"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "¿Qué países crecen más que sus vecinos? Entre las economías sudamericanas, Venezuela cerraría 2026 con una suba de 6,5 %, detrás de Guyana, un caso aparte por su petróleo. En el otro extremo, Bolivia crecería 0,2 % y Chile caería 0,5 %. Son las estimaciones del Balance Preliminar que la CEPAL presentó el 16 de diciembre."
+  },
+  {
+   "g": "barras",
+   "titulo": "Chile, el único país de Sudamérica que cae en 2026",
+   "sub": "Variación estimada del PIB en 2026, en %",
+   "fuente": "CEPAL, Balance Preliminar 2026",
+   "items": [
+    {
+     "n": "Guyana",
+     "v": 21,
+     "t": "21 %"
+    },
+    {
+     "n": "Venezuela",
+     "v": 6.5,
+     "t": "6,5 %",
+     "d": true
+    },
+    {
+     "n": "Paraguay",
+     "v": 4.5,
+     "t": "4,5 %"
+    },
+    {
+     "n": "Surinam",
+     "v": 3.6,
+     "t": "3,6 %"
+    },
+    {
+     "n": "Perú",
+     "v": 3,
+     "t": "3 %"
+    },
+    {
+     "n": "Ecuador",
+     "v": 2.6,
+     "t": "2,6 %"
+    },
+    {
+     "n": "Colombia",
+     "v": 2.1,
+     "t": "2,1 %"
+    },
+    {
+     "n": "Brasil",
+     "v": 2,
+     "t": "2 %"
+    },
+    {
+     "n": "Argentina",
+     "v": 1.2,
+     "t": "1,2 %"
+    },
+    {
+     "n": "Uruguay",
+     "v": 1,
+     "t": "1 %"
+    },
+    {
+     "n": "Bolivia",
+     "v": 0.2,
+     "t": "0,2 %"
+    },
+    {
+     "n": "Chile",
+     "v": -0.5,
+     "t": "−0,5 %",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "Fuera de Sudamérica, El Salvador y Panamá crecerían 4,5 %, República Dominicana 4,4 % y México 1,9 %. Las mayores caídas serían las de Cuba (−11,5 %) y Haití (−1,5 %)."
+  },
+  {
+   "h": "Cuánto crece la región"
+  },
+  {
+   "p": "Para el conjunto de América Latina y el Caribe, la CEPAL estima 1,9 % en 2026, después de 2,4 % en 2025. Es una décima menos que en su informe de octubre. Para 2027 proyecta un regreso a 2,4 %."
+  },
+  {
+   "h": "Por qué unos crecen y otros no"
+  },
+  {
+   "p": "Según el organismo, a Venezuela la sostienen la recuperación del sector petrolero y una mayor apertura económica. En Chile pesan la caída de la minería y el alto desempleo, que reduce el consumo."
+  },
+  {
+   "p": "La inflación también complica: la mediana regional pasó de 3,1 % en diciembre de 2025 a 4,4 % en septiembre de 2026. Ese aumento frenó la baja de las tasas de interés en la región."
+  },
+  {
+   "h": "El caso argentino"
+  },
+  {
+   "g": "columnas",
+   "titulo": "Argentina frena en 2026 y repuntaría en 2027",
+   "sub": "Variación anual del PIB, en %",
+   "fuente": "CEPAL, Balance Preliminar 2026",
+   "items": [
+    {
+     "n": "2025",
+     "v": 4.5,
+     "t": "4,5 %"
+    },
+    {
+     "n": "2026 (estimado)",
+     "v": 1.2,
+     "t": "1,2 %",
+     "d": true
+    },
+    {
+     "n": "2027 (proyección)",
+     "v": 2.6,
+     "t": "2,6 %"
+    }
+   ]
+  },
+  {
+   "p": "La CEPAL atribuye el freno argentino a la caída de los ingresos reales, el menor crédito y una política fiscal contractiva, mientras que los hidrocarburos sostienen la actividad. El país entró en recesión técnica, es decir, dos trimestres seguidos de caída, tras retroceder 1 % en el segundo y 1,6 % en el tercero, según el INDEC."
+  },
+  {
+   "h": "Qué tener en cuenta"
+  },
+  {
+   "p": "Las cifras de 2026 son estimaciones y las de 2027, proyecciones: suelen corregirse cuando cada país publica sus datos finales. Además, crecer más no equivale a tener una economía más grande ni mejores ingresos: Bolivia, por ejemplo, avanza apenas después de haber caído 1,6 % en 2025."
+  }
+ ],
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "fuentes": [
+  {
+   "medio": "CEPAL",
+   "titulo": "Balance Preliminar de las Economías de América Latina y el Caribe 2026",
+   "url": "https://repositorio.cepal.org/server/api/core/bitstreams/d33b1112-5681-499a-ae61-1980496134f8/content",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "Los países de América Latina que cerrarán 2026 con mayor y menor crecimiento, según último balance de la Cepal",
+   "url": "https://www.bloomberglinea.com/economia/los-paises-de-america-latina-que-cerraran-2026-con-mayor-y-menor-crecimiento-segun-ultimo-balance-de-la-cepal/",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "CNN Chile",
+   "titulo": "Cepal proyecta que Chile será el único país de Sudamérica con una contracción económica en 2026",
+   "url": "https://cnnchile.com/pais/cepal-proyecta-que-chile-sera-el-unico-pais-de-sudamerica-con-una-contraccion-economica-en-2026",
+   "fecha": "2026-12-16"
+  },
+  {
+   "medio": "Valora Analitik",
+   "titulo": "Argentina entra en recesión técnica tras caída de 1,6 % del PIB en tercer trimestre de 2026",
+   "url": "https://www.valoraanalitik.com/argentina-recesion-tecnica-caida-pib-3t2026/",
+   "fecha": "2026-12-16"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "VEN",
+   "BOL",
+   "CHL"
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhaGDgODAo0/"
+}
