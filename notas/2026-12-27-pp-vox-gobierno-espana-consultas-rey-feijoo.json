@@ -1,0 +1,155 @@
+{
+ "tipo": "placa",
+ "slug": "pp-vox-gobierno-espana-consultas-rey-feijoo",
+ "fecha": "2026-12-27",
+ "hora": "09:00",
+ "etiqueta": "Política, España",
+ "titulo": "España: el rey abre las consultas para investir a Feijóo con los votos del PP y Vox",
+ "bajada": "Felipe VI recibe a los partidos el 28 y el 29 de diciembre. PP, su aliado UPN y Vox suman 186 de 350 diputados, pero no está definido si Vox entrará al gobierno.",
+ "secciones": [
+  "politica"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "datos": [
+  {
+   "valor": "186",
+   "texto": "diputados suman PP, UPN y Vox, diez más que la mayoría absoluta"
+  },
+  {
+   "valor": "176",
+   "texto": "votos hacen falta para una investidura en primera votación"
+  },
+  {
+   "valor": "28 y 29",
+   "texto": "de diciembre: ronda de consultas del rey"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El rey Felipe VI recibirá este lunes 28 y martes 29 de diciembre, en el Palacio de la Zarzuela, a los representantes de nueve partidos para sondear quién tiene apoyos para formar gobierno. Es el paso previo a la investidura de Alberto Núñez Feijóo, líder del Partido Popular (PP), que ganó las elecciones generales del 29 de noviembre."
+  },
+  {
+   "p": "El PP tiene 132 diputados; Unión del Pueblo Navarro (UPN), con el que fue en lista conjunta en Navarra, 2; y Vox, tercera fuerza, 52. Juntos suman 186 de los 350 escaños, diez más que los 176 de la mayoría absoluta. Aun sin UPN, PP y Vox llegan a 184. Pedro Sánchez, del PSOE, sigue como presidente en funciones hasta que haya un nuevo jefe del Ejecutivo."
+  },
+  {
+   "g": "hemiciclo",
+   "titulo": "PP y Vox superan la mayoría absoluta en España",
+   "sub": "Diputados del Congreso tras las elecciones del 29 de noviembre de 2026, con el voto exterior",
+   "partes": [
+    {
+     "n": "PP y UPN",
+     "v": 134
+    },
+    {
+     "n": "Vox",
+     "v": 52
+    },
+    {
+     "n": "PSOE",
+     "v": 117
+    },
+    {
+     "n": "Otros partidos",
+     "v": 47
+    }
+   ],
+   "total": 350,
+   "centro": "186",
+   "pie": "mayoría: 176",
+   "fuente": "Demócrata y Política Electoral"
+  },
+  {
+   "h": "¿A quién recibe el rey?"
+  },
+  {
+   "p": "La ronda va de menor a mayor representación. El lunes pasan UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio. El martes es el turno de Santiago Abascal (Vox), Francina Armengol (PSOE) y Feijóo, que cierra las consultas. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no figuran en el calendario."
+  },
+  {
+   "h": "¿Qué falta para que haya gobierno?"
+  },
+  {
+   "p": "Abascal confirmó que Vox votará a favor de Feijóo aunque no haya un acuerdo firmado antes de la cita con el rey. Lo que sigue abierto es la forma: si Vox tendrá ministros en una coalición o si dará su apoyo desde afuera."
+  },
+  {
+   "p": "El partido tampoco quiere poner fecha al pacto. Un dirigente de Vox citado este domingo por El Diario de Madrid habla de un 50 % de posibilidades de entrar al gobierno y otro 50 % de no hacerlo. Uno de los puntos en discusión es la llamada «prioridad nacional», que el PP dice que puede encajar en las leyes españolas y europeas."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El camino hacia la investidura en España",
+   "items": [
+    {
+     "f": "29 de noviembre",
+     "t": "Elecciones generales: gana el PP y Vox queda tercero."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Se constituyen las nuevas Cortes. Cayetana Álvarez de Toledo preside el Congreso y Pedro Rollán, el Senado."
+    },
+    {
+     "f": "28 y 29 de diciembre",
+     "t": "El rey recibe a los partidos."
+    },
+    {
+     "f": "11 y 12 de enero de 2027",
+     "t": "Fechas que busca el PP para el debate y la votación. No están confirmadas."
+    }
+   ],
+   "fuente": "Infobae, Vozpópuli y El Diario de Madrid"
+  },
+  {
+   "h": "¿Qué sigue abierto?"
+  },
+  {
+   "p": "Después de las consultas, el rey propone un candidato y la presidenta del Congreso fija la fecha del debate. Desde Vox no descartan que se corra a la semana del 18 de enero."
+  },
+  {
+   "p": "Para ser investido en la primera votación, Feijóo necesita 176 votos. Si no los consigue, en la segunda le alcanza con la mayoría simple: más votos a favor que en contra. En 2023 también se presentó y se quedó a cuatro escaños."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Infobae España",
+   "titulo": "El rey inicia este lunes 28 de diciembre su ronda de consultas para preparar la investidura de Feijóo a presidente del Gobierno",
+   "url": "https://www.infobae.com/espana/2026/12/23/el-rey-inicia-este-lunes-28-su-ronda-de-consultas-para-preparar-la-investidura-de-feijoo-a-presidente-del-gobierno/",
+   "fecha": "23/12/2026"
+  },
+  {
+   "medio": "El Diario de Madrid",
+   "titulo": "Vox frena las prisas del PP para cerrar un acuerdo de Gobierno: «Dar una fecha es imposible»",
+   "url": "https://www.eldiariodemadrid.es/politica/vox-frena-prisas-pp-acuerdo-gobierno-investidura-feijoo/20261227100946150288.html",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "Vozpópuli",
+   "titulo": "Las Navidades de Feijóo: consultas con el Rey, negociaciones con Vox e investidura en enero",
+   "url": "https://www.vozpopuli.com/espana/politica/las-navidades-de-feijoo-consultas-con-el-rey-negociaciones-con-vox-e-investidura-en-enero.html",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Moncloa.com",
+   "titulo": "Vox llega a la ronda de consultas de investidura con el voto a Feijóo comprometido y sin pacto cerrado",
+   "url": "https://www.moncloa.com/2026/12/24/vox-ronda-consultas-investidura-feijoo-3493249/",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Demócrata",
+   "titulo": "El nuevo resultado del 29N tras el voto CERA: 132 escaños del PP, 117 del PSOE y 52 de Vox",
+   "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/",
+   "fecha": "05/12/2026"
+  },
+  {
+   "medio": "Política Electoral",
+   "titulo": "Elecciones generales 2026: resultados del 29-N por partido",
+   "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "ESP"
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhcrAYCmFdJ/"
+}
