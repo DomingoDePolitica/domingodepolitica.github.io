@@ -1,0 +1,178 @@
+{
+ "tipo": "placa",
+ "slug": "vietnam-crece-mekong-fmi-cumbre-guilin",
+ "fecha": "2026-12-27",
+ "hora": "14:00",
+ "etiqueta": "Economía, Sudeste asiático",
+ "titulo": "Vietnam crece al cuádruple del ritmo de Tailandia mientras China recibe a los líderes del Mekong",
+ "bajada": "Según el FMI, Vietnam crecería 8,4 % en 2026, el ritmo más alto del sudeste asiático. Camboya, Tailandia y Myanmar quedan debajo del promedio mundial.",
+ "secciones": [
+  "economia",
+  "geopolitica"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "datos": [
+  {
+   "valor": "8,4 %",
+   "texto": "crecimiento proyectado de Vietnam en 2026"
+  },
+  {
+   "valor": "2,1 %",
+   "texto": "crecimiento proyectado de Tailandia"
+  },
+  {
+   "valor": "3,1 %",
+   "texto": "crecimiento mundial proyectado por el FMI"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Los países que comparten el río Mekong avanzan a velocidades muy distintas. Según las proyecciones que el Fondo Monetario Internacional (FMI) publicó en octubre de 2026, Vietnam crecería 8,4 % este año, el ritmo más alto del sudeste asiático y más del doble del promedio mundial, de 3,1 %. Es también cuatro veces la tasa prevista para Tailandia."
+  },
+  {
+   "p": "Laos le sigue dentro de la cuenca con 4,5 %. Camboya, con 3 %, Tailandia, con 2,1 %, y Myanmar, con 2 %, quedan por debajo del promedio mundial. Son proyecciones: los datos definitivos del año se conocerán en 2027."
+  },
+  {
+   "g": "barras",
+   "titulo": "Vietnam lidera el crecimiento en el Mekong",
+   "sub": "Crecimiento del PIB proyectado para 2026, en %",
+   "items": [
+    {
+     "n": "Vietnam",
+     "v": 8.4,
+     "t": "8,4 %",
+     "d": true,
+     "b": "vn"
+    },
+    {
+     "n": "Laos",
+     "v": 4.5,
+     "t": "4,5 %",
+     "b": "la"
+    },
+    {
+     "n": "Mundo",
+     "v": 3.1,
+     "t": "3,1 %"
+    },
+    {
+     "n": "Camboya",
+     "v": 3.0,
+     "t": "3 %",
+     "b": "kh"
+    },
+    {
+     "n": "Tailandia",
+     "v": 2.1,
+     "t": "2,1 %",
+     "b": "th"
+    },
+    {
+     "n": "Myanmar",
+     "v": 2.0,
+     "t": "2 %",
+     "b": "mm"
+    }
+   ],
+   "fuente": "FMI, Perspectivas de la economía mundial, octubre de 2026"
+  },
+  {
+   "h": "¿Por qué ahora?"
+  },
+  {
+   "p": "Del 27 al 29 de diciembre, China recibe en Guilin, en la región de Guangxi, la quinta reunión de líderes de la Cooperación Lancang-Mekong. La copresiden el primer ministro chino, Li Qiang, y el de Tailandia, Anutin Charnvirakul. Según la Cancillería china, también fueron invitados los líderes de Camboya, Laos, Myanmar y Vietnam. Lancang es el nombre que recibe el Mekong en su tramo chino."
+  },
+  {
+   "h": "Qué explica la diferencia"
+  },
+  {
+   "p": "El FMI señala que el ciclo tecnológico ligado a la inteligencia artificial sostiene las exportaciones y la inversión. El impulso que llega desde Corea del Sur y Taiwán beneficia sobre todo a Singapur, y después a Vietnam y Malasia, a través de la industria."
+  },
+  {
+   "p": "Desde abril, el organismo mejoró sus cálculos para Vietnam y Tailandia, y recortó un punto el de Camboya. Aun con esa mejora, Tailandia seguiría en 2,1 % en 2027. Para ese país, el FMI recomienda ayudas dirigidas a los hogares vulnerables y endeudados, en lugar de subsidios generales a los combustibles."
+  },
+  {
+   "g": "barras",
+   "titulo": "El FMI mejoró a Vietnam y recortó a Camboya",
+   "sub": "Cambio en la proyección de crecimiento para 2026 entre abril y octubre, en puntos porcentuales",
+   "items": [
+    {
+     "n": "Vietnam",
+     "v": 1.3,
+     "t": "+1,3",
+     "d": true,
+     "b": "vn"
+    },
+    {
+     "n": "Tailandia",
+     "v": 0.6,
+     "t": "+0,6",
+     "b": "th"
+    },
+    {
+     "n": "Camboya",
+     "v": -1.0,
+     "t": "−1,0",
+     "b": "kh"
+    }
+   ],
+   "fuente": "FMI, octubre de 2026, según The Nation"
+  },
+  {
+   "h": "Qué mirar en estos datos"
+  },
+  {
+   "p": "La tasa mide cuánto crece cada economía, no su tamaño ni el ingreso de sus habitantes. Para 2027, el FMI espera que Vietnam se desacelere, aunque los medios consultados difieren en la cifra: dos citan 7,5 % y otro, 6,7 %."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Khaosod English",
+   "titulo": "IMF forecasts Thailand growth at 2.1% in 2026, among ASEAN’s slowest",
+   "url": "https://www.khaosodenglish.com/featured/2026/10/14/imf-forecasts-thailand-growth-at-2-1-in-2026-among-aseans-slowest/",
+   "fecha": "14/10/2026"
+  },
+  {
+   "medio": "Indonesia Business Post",
+   "titulo": "Vietnam to lead Southeast Asian growth in 2026 as Indonesia expands 5.1%",
+   "url": "https://indonesiabusinesspost.com/7701/markets-and-finance/vietnam-to-lead-southeast-asian-growth-in-2026-as-indonesia-expands-5-1",
+   "fecha": "29/10/2026"
+  },
+  {
+   "medio": "The Nation",
+   "titulo": "IMF to Thailand: Shield Indebted Households, Not Fuel Prices, as ASEAN Peers Pull Ahead",
+   "url": "https://www.nationthailand.com/business/40072306",
+   "fecha": "15/10/2026"
+  },
+  {
+   "medio": "TNGlobal",
+   "titulo": "IMF projects global economy to grow 3.1% in 2026",
+   "url": "https://technode.global/2026/10/13/global-economy-can-grow-3-1-in-2026-vietnam-malaysia-can-lead-southeast-asia/",
+   "fecha": "13/10/2026"
+  },
+  {
+   "medio": "Ministerio de Relaciones Exteriores de China",
+   "titulo": "Li Qiang to Attend the Fifth Lancang-Mekong Cooperation Leaders’ Meeting",
+   "url": "https://www.mfa.gov.cn/mfa_eng/xw/wsrc/202612/t20261223_12084942.html",
+   "fecha": "23/12/2026"
+  },
+  {
+   "medio": "CGTN",
+   "titulo": "Chinese premier to attend 5th Lancang-Mekong Cooperation Leaders' Meeting",
+   "url": "https://news.cgtn.com/news/2026-12-23/Premier-Li-to-attend-5th-Lancang-Mekong-Cooperation-Leaders-Meeting-1T6UH5fHGeY/share_amp.html",
+   "fecha": "23/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "VNM",
+   "LAO",
+   "KHM",
+   "THA"
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhcrDPSDSO_/"
+}
