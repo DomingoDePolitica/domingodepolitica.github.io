@@ -1,0 +1,168 @@
+{
+ "slug": "israel-mata-jefe-militar-hezbola-beirut",
+ "fecha": "2026-12-27",
+ "hora": "19:30",
+ "etiqueta": "Geopolítica, Líbano",
+ "titulo": "Israel mata al jefe militar de Hezbolá en el ataque más cercano a Beirut desde la tregua de junio",
+ "bajada": "Hezbolá confirmó la muerte de Mohammad Ali Sharaf, «Abu Issa», y avisó en su funeral que tiene «todas las opciones sobre la mesa». Es el primer golpe a un alto mando de la milicia con Gadi Eisenkot como primer ministro.",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "medio"
+ ],
+ "datos": [
+  {
+   "valor": "26/12",
+   "texto": "noche del ataque en Doha al Hoss, al sur de Beirut"
+  },
+  {
+   "valor": "3",
+   "texto": "muertos en el ataque, contando al comandante, según el Ministerio de Salud libanés"
+  },
+  {
+   "valor": "31/12",
+   "texto": "vence el mandato de la misión de paz de la ONU en el sur del Líbano"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Hezbolá confirmó el domingo 27 de diciembre la muerte de Mohammad Ali Sharaf, conocido como Abu Issa, su comandante militar desde 2025. Murió la noche del sábado 26 en un ataque aéreo israelí contra un edificio de departamentos en Doha al Hoss, al sur de Beirut. Es el ataque más cercano a la capital libanesa desde el alto el fuego de junio, mediado por Estados Unidos."
+  },
+  {
+   "p": "También es el primer golpe contra un alto mando de la milicia desde que Gadi Eisenkot reemplazó a Benjamín Netanyahu como primer ministro de Israel, el 10 de diciembre. Según el Ministerio de Salud libanés murieron otras dos personas, y una madre y su hijo resultaron heridos."
+  },
+  {
+   "h": "¿Qué dice Israel?"
+  },
+  {
+   "p": "El Ejército israelí lo llama Bilal Abu Issa y lo presenta como jefe del Estado Mayor de Hezbolá. Sostiene que era una figura clave en la reconstrucción de la capacidad militar del grupo y que representaba una amenaza inmediata. Funcionarios israelíes dijeron que avisaron a Estados Unidos antes del ataque."
+  },
+  {
+   "h": "¿Qué dice Hezbolá?"
+  },
+  {
+   "p": "El funeral fue el domingo en los suburbios del sur de Beirut. Allí Ali Damoush, jefe del Consejo Ejecutivo de la organización, advirtió que habrá consecuencias graves para el Líbano y la región y que el grupo mantiene «todas las opciones sobre la mesa». Hasta la tarde del domingo no se había informado una respuesta militar."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Dos jefes militares de Hezbolá muertos en ataques israelíes en poco más de un año",
+   "items": [
+    {
+     "f": "Noviembre de 2025",
+     "t": "Un ataque israelí mata a Haytham Ali Tabatabai, entonces jefe militar de Hezbolá. Según Israel, Abu Issa lo reemplaza ese mismo mes."
+    },
+    {
+     "f": "Marzo de 2026",
+     "t": "Se reanudan los combates entre Israel y Hezbolá."
+    },
+    {
+     "f": "Junio de 2026",
+     "t": "Nuevo alto el fuego, con mediación de Estados Unidos."
+    },
+    {
+     "f": "26 de diciembre de 2026",
+     "t": "Un ataque israelí al sur de Beirut mata a Abu Issa."
+    },
+    {
+     "f": "27 de diciembre de 2026",
+     "t": "Funeral en Beirut y nuevos bombardeos israelíes en el valle de la Becá."
+    }
+   ],
+   "fuente": "Euronews (AP), BBC News Mundo, Al Jazeera y The Jerusalem Post"
+  },
+  {
+   "h": "¿Cómo reaccionó el gobierno libanés?"
+  },
+  {
+   "p": "El presidente Joseph Aoun habló de una escalada peligrosa y de una violación flagrante de la soberanía del Líbano. El domingo Israel también bombardeó la Becá, en el este del país: destruyó un edificio en Nabi Chit después de ordenar la evacuación de la zona. El Ejército israelí dijo que apuntó a instalaciones de Hezbolá."
+  },
+  {
+   "h": "Un momento delicado en el Líbano"
+  },
+  {
+   "p": "El ataque llegó en plena tensión interna. Partidarios de Hezbolá habían bloqueado el sábado los accesos al aeropuerto de Beirut, en protesta contra decisiones del gobierno sobre las armas y la actividad militar del grupo. La sentada se suspendió para el funeral, pero el domingo a la noche volvieron los cortes en otras rutas de Beirut y de la Becá."
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "li": "Si Hezbolá responde y si el alto el fuego de junio resiste."
+  },
+  {
+   "li": "Hasta dónde llegan las protestas contra el gobierno libanés."
+  },
+  {
+   "li": "Qué reemplaza a la misión de paz de la ONU (FINUL): su mandato vence el 31 de diciembre, el retiro se hará durante 2027 y todavía no hay una decisión sobre qué vendrá después."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Al Jazeera",
+   "titulo": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "Euronews (AP)",
+   "titulo": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+   "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "Mi Diario (BBC News Mundo)",
+   "titulo": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+   "url": "https://www.midiario.com/mundo/israel-mata-al-jefe-militar-de-hezbola-en-un-ataque-aereo-cerca-de-beirut/",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "El Colombiano (AFP)",
+   "titulo": "Israel mató al jefe militar de Hezbolá en la primera ofensiva de gran escala de Eisenkot",
+   "url": "https://www.elcolombiano.com/internacional/muerte-jefe-militar-hezbola-mohamad-ali-shara-ataque-por-israel-ML45286390",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "Quartz en español",
+   "titulo": "",
+   "url": "https://es.qz.com/israeli-strike-hezbollah-military-commander-beirut-122726",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "L’Orient Today",
+   "titulo": "Road closures resume in Beirut, Bekaa after Hezbollah military chief's funeral",
+   "url": "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "The Jerusalem Post",
+   "titulo": "",
+   "url": "https://jpost.com/israel-news/defense-news/article-919420",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "Israel National News",
+   "titulo": "'All options on the table': Hezbollah issues warning at Abu Issa's funeral",
+   "url": "https://www.israelnationalnews.com/news/439675",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon",
+   "fecha": "18/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "LBN"
+  ],
+  "puntos": [
+   [
+    35.48,
+    33.79
+   ]
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhdqcfkhQNd/",
+ "youtube": "3S_uVI8N6V8"
+}
