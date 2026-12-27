@@ -1,0 +1,160 @@
+{
+ "tipo": "placa",
+ "slug": "impuestos-america-latina-brasil-recauda-mas",
+ "fecha": "2026-12-27",
+ "hora": "11:30",
+ "etiqueta": "Economía, América Latina",
+ "titulo": "Impuestos en América Latina: Brasil recauda el doble que Perú y Paraguay",
+ "bajada": "El Estado brasileño cobró en 2024 impuestos por el 33,7 % del PIB, el nivel más alto de la región. El promedio regional es 21,7 %, lejos del 34,1 % de la OCDE.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "33,7 %",
+   "texto": "del PIB recaudó Brasil en impuestos en 2024, el máximo de la región"
+  },
+  {
+   "valor": "21,7 %",
+   "texto": "promedio de América Latina y el Caribe"
+  },
+  {
+   "valor": "34,1 %",
+   "texto": "promedio de los países de la OCDE"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Brasil es el país de América Latina y el Caribe donde el Estado se queda con una porción más grande de lo que produce la economía. En 2024 recaudó impuestos, incluidas las cotizaciones a la seguridad social, por el 33,7 % de su PIB, según el informe Estadísticas tributarias en América Latina y el Caribe 2026, que elaboran la OCDE, la CEPAL, el CIAT y el BID."
+  },
+  {
+   "p": "Detrás vienen dos países del Caribe, Barbados y Jamaica (30,7 % cada uno), y después Argentina y Nicaragua (27,6 %) y Uruguay (27,3 %). En Perú (16,3 %) y Paraguay (15,8 %) la recaudación es menos de la mitad que en Brasil. Los niveles más bajos de la región son los de Guyana (9,2 %), Panamá (11,3 %) y Guatemala (14,3 %). El promedio de los 28 países del informe, que no incluye a Venezuela por falta de datos, subió 0,2 puntos, hasta 21,7 %."
+  },
+  {
+   "g": "barras",
+   "titulo": "Brasil recauda el doble que Perú y Paraguay",
+   "sub": "Recaudación tributaria en % del PIB, 2024, países seleccionados",
+   "items": [
+    {
+     "n": "Brasil",
+     "v": 33.7,
+     "t": "33,7 %",
+     "d": true
+    },
+    {
+     "n": "Argentina",
+     "v": 27.6,
+     "t": "27,6 %"
+    },
+    {
+     "n": "Uruguay",
+     "v": 27.3,
+     "t": "27,3 %"
+    },
+    {
+     "n": "Chile",
+     "v": 20.5,
+     "t": "20,5 %"
+    },
+    {
+     "n": "Colombia",
+     "v": 19.9,
+     "t": "19,9 %"
+    },
+    {
+     "n": "México",
+     "v": 18.3,
+     "t": "18,3 %"
+    },
+    {
+     "n": "Perú",
+     "v": 16.3,
+     "t": "16,3 %"
+    },
+    {
+     "n": "Paraguay",
+     "v": 15.8,
+     "t": "15,8 %"
+    }
+   ],
+   "fuente": "OCDE, CEPAL, CIAT y BID (2026)"
+  },
+  {
+   "h": "¿Por qué importa ahora?"
+  },
+  {
+   "p": "En Colombia el tema está en plena discusión. Su recaudación cayó 2,2 puntos entre 2023 y 2024, de 22,1 % a 19,9 % del PIB. El 24 de diciembre, el presidente Abelardo de la Espriella sancionó la Ley 2646 de 2026, de Rescate Económico, que sube los impuestos al tabaco y al alcohol, baja el nivel de ingresos desde el que hay que declarar renta y elimina el impuesto al patrimonio desde 2027. También ordena recortes de gasto, como una baja del 50 % en los contratos de prestación de servicios en 2027."
+  },
+  {
+   "g": "columnas",
+   "titulo": "La región sigue lejos de la OCDE",
+   "sub": "Recaudación tributaria en % del PIB, 2024",
+   "items": [
+    {
+     "n": "América Latina y el Caribe",
+     "v": 21.7,
+     "t": "21,7 %"
+    },
+    {
+     "n": "OCDE",
+     "v": 34.1,
+     "t": "34,1 %",
+     "d": true
+    }
+   ],
+   "fuente": "OCDE, CEPAL, CIAT y BID (2026)"
+  },
+  {
+   "h": "Qué dice y qué no dice el dato"
+  },
+  {
+   "p": "La relación entre impuestos y PIB mide cuánto recauda el Estado en proporción al tamaño de la economía; no dice cuánto paga cada persona ni cómo se usa ese dinero. Tampoco incluye ingresos no tributarios, como las regalías por recursos naturales, que en algunos países son importantes. El promedio de la OCDE de 2024 es una estimación del informe, porque no todos sus miembros tenían datos completos, y puede corregirse."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "OCDE, CEPAL, CIAT y BID",
+   "titulo": "Estadísticas tributarias en América Latina y el Caribe 2026",
+   "url": "https://publications.iadb.org/publications/spanish/document/Estadisticas-tributarias-en-America-Latina-y-el-Caribe-2026.pdf",
+   "fecha": "2026"
+  },
+  {
+   "medio": "CEPAL",
+   "titulo": "Reformas tributarias impulsaron la recaudación en América Latina y el Caribe en 2024",
+   "url": "https://www.cepal.org/es/comunicados/reformas-tributarias-impulsaron-la-recaudacion-america-latina-caribe-2024",
+   "fecha": "5/5/2026"
+  },
+  {
+   "medio": "Revista Mercado",
+   "titulo": "Ranking de los países con mayor carga tributaria en América Latina para 2026",
+   "url": "https://revistamercado.do/actualidad/ranking-de-los-paises-con-mayor-carga-tributaria-en-america-latina-para-2026/",
+   "fecha": "12/5/2026"
+  },
+  {
+   "medio": "La República",
+   "titulo": "De la Espriella sancionó la Ley de Rescate Económico que incluye recorte de gasto",
+   "url": "https://larepublica.co/economia/de-la-espriella-sanciono-la-ley-de-rescate-economico-que-incluye-recorte-de-gasto-4554498",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Portafolio",
+   "titulo": "Reforma tributaria sancionada por De La Espriella: estos son los cambios en impuestos, salud y gasto público",
+   "url": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "El País (Cali)",
+   "titulo": "De la Espriella sancionó la Ley de Rescate Económico este 24 de diciembre: estos son los recortes y cambios tributarios",
+   "url": "https://elpais.com.co/economia/de-la-espriella-sanciono-la-ley-de-rescate-economico-este-24-de-diciembre-estos-son-los-recortes-y-cambios-tributarios-2549.html",
+   "fecha": "25/12/2026"
+  }
+ ],
+ "mapa": {
+  "region": "latam"
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhcrB6zjBks/"
+}
