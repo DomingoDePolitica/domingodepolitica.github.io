@@ -1,0 +1,185 @@
+{
+ "slug": "carne-paraguaya-precio-record-menos-toneladas-chaco",
+ "fecha": "2026-12-27",
+ "hora": "17:30",
+ "etiqueta": "Campo, Paraguay",
+ "titulo": "Carne paraguaya: precio récord de exportación, menos toneladas y dudas por las inundaciones en el Chaco",
+ "bajada": "Entre enero y noviembre, Paraguay exportó 22,5 % menos carne bovina que en 2025, pero cobró cerca de 21 % más por tonelada. Los gremios advierten que el agua en las zonas de cría puede reducir la cantidad de terneros.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "257.010 t",
+   "texto": "de carne bovina sin menudencias exportadas entre enero y noviembre de 2026 (Senacsa)"
+  },
+  {
+   "valor": "−22,5 %",
+   "texto": "de volumen frente al mismo período de 2025"
+  },
+  {
+   "valor": "US$ 7.200",
+   "texto": "precio promedio aproximado por tonelada, cerca de 21 % más que en 2025"
+  },
+  {
+   "valor": "214.600 t",
+   "texto": "suman los cinco principales compradores (BCP)"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Paraguay exportó 257.010 toneladas de carne bovina sin menudencias entre enero y noviembre de 2026, según datos del Servicio Nacional de Calidad y Salud Animal (Senacsa). Es un 22,5 % menos que en el mismo período de 2025. En cambio, el precio promedio subió cerca de un 21 %, a unos US$ 7.200 por tonelada."
+  },
+  {
+   "p": "El mejor precio compensó buena parte de la caída, pero no toda: los ingresos sumaron unos US$ 1.850 millones, alrededor de un 6,1 % menos que un año antes."
+  },
+  {
+   "g": "barras",
+   "titulo": "Chile compra más carne paraguaya que ningún otro país",
+   "sub": "Toneladas, enero a noviembre de 2026, sin menudencias",
+   "fuente": "Banco Central del Paraguay, publicado por Forbes Paraguay",
+   "items": [
+    {
+     "n": "Chile",
+     "b": "cl",
+     "v": 78800,
+     "t": "78.800",
+     "d": true
+    },
+    {
+     "n": "Estados Unidos",
+     "b": "us",
+     "v": 54700,
+     "t": "54.700"
+    },
+    {
+     "n": "Israel",
+     "b": "il",
+     "v": 37500,
+     "t": "37.500"
+    },
+    {
+     "n": "Taiwán",
+     "b": "tw",
+     "v": 32500,
+     "t": "32.500"
+    },
+    {
+     "n": "Canadá",
+     "b": "ca",
+     "v": 11100,
+     "t": "11.100"
+    }
+   ]
+  },
+  {
+   "p": "Esos cinco destinos suman 214.600 toneladas. Chile también lidera en valor: concentra el 31 % de los ingresos por carne bovina, seguido por Estados Unidos (19 %), Israel (17 %) y Taiwán (13 %), según el Senacsa."
+  },
+  {
+   "h": "¿Por qué se exporta menos?"
+  },
+  {
+   "p": "Porque se faenaron menos animales. Hasta noviembre, la faena para exportación fue de 1.680.333 cabezas, un 19 % menos que en 2025. El presidente de la Asociación Rural del Paraguay (ARP), Daniel Prieto Davey, lo vincula con la retención de hembras para recomponer el rodeo, después de años de reducción de la base productiva."
+  },
+  {
+   "p": "La Asociación Paraguaya de Productores y Exportadores de Carne (Appec) estima que el año puede cerrar con unas 400.000 cabezas menos que 2025."
+  },
+  {
+   "h": "¿Por qué sube el precio?"
+  },
+  {
+   "p": "La FAO informó que la carne bovina se encareció en noviembre en el mercado mundial, sobre todo por la mayor demanda de China y de Estados Unidos por la carne de Brasil. Su índice general de carnes, en cambio, quedó casi sin cambios, porque bajaron el cerdo, las aves y el ovino."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Se pagó más por cada tonelada de carne paraguaya",
+   "sub": "Precio promedio de exportación, US$ por tonelada, enero a noviembre",
+   "fuente": "Senacsa",
+   "items": [
+    {
+     "n": "2025",
+     "v": 5943,
+     "t": "5.943"
+    },
+    {
+     "n": "2026",
+     "v": 7200,
+     "t": "≈7.200",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "El récord corresponde a la carne deshuesada: según Appec, en noviembre se exportó a un promedio de US$ 7.906 por tonelada, su noveno mes consecutivo de máximos históricos."
+  },
+  {
+   "h": "¿Le llega esa suba al productor?"
+  },
+  {
+   "p": "Solo en parte, según el propio sector. El vicepresidente de Appec, Esteban Vasconcellos, reconoció mejoras en el precio del ganado, pero dijo que el productor primario no recibió todos los beneficios esperados, por la baja del dólar y por los márgenes dentro de la cadena."
+  },
+  {
+   "h": "¿Qué puede pasar con el Chaco inundado?"
+  },
+  {
+   "p": "El agua afecta campos de Presidente Hayes y Alto Paraguay y la ribera del río Paraguay, además de Ñeembucú y Misiones, en la Región Oriental. Nicolás Silva, presidente de la Regional Central Chaco de la ARP, advirtió que los pastos cubiertos por el agua se pudren y que las vacas tardan más en recuperarse y volver a preñarse. Todavía no hay una cifra precisa de pérdidas."
+  },
+  {
+   "p": "Vasconcellos señaló que pueden bajar la marcación de terneros y los índices de preñez, y que la magnitud se conocerá con los próximos controles y campañas de vacunación. Como un ternero tarda unos dos años en llegar a la faena, Appec calcula que el impacto en la oferta se sentiría en 2028 y 2029. Son advertencias de los gremios, no proyecciones oficiales."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "ABC Color",
+   "titulo": "Menos vacas y mejor precio: la carne cierra rozando los US$ 2.000 millones",
+   "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/26/menos-vacas-y-mejor-precio-la-carne-cierra-2026-rozando-los-us-2000-millones/",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Exportaciones del complejo cárnico cayeron en noviembre, pero subió el valor de la carne",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/01/exportaciones-del-complejo-carnico-cayeron-en-noviembre-pero-subio-el-valor-de-la-carne/",
+   "fecha": "1/12/2026"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Carne: precio de ciertos cortes bajó, pero aumentó a nivel internacional",
+   "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/22/carne-precio-de-ciertos-cortes-bajo-pero-aumento-a-nivel-internacional/",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Industria cárnica enfrenta un cierre de año desafiante por el fenómeno climático El Niño",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/24/industria-carnica-enfrenta-un-cierre-de-ano-desafiante-por-el-fenomeno-climatico-el-nino/",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Chaco: las inundaciones amenazan a la ganadería",
+   "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/14/chaco-las-inundaciones-amenazan-a-la-ganaderia/",
+   "fecha": "14/12/2026"
+  },
+  {
+   "medio": "Última Hora",
+   "titulo": "Inundaciones amenazan producción ganadera y podrían reducir oferta de terneros hasta 2028",
+   "url": "https://www.ultimahora.com/inundaciones-amenazan-produccion-ganadera-y-podrian-reducir-oferta-de-terneros-hasta-2028",
+   "fecha": "20/12/2026"
+  },
+  {
+   "medio": "FAO",
+   "titulo": "FAO Food Price Index declines in November, led by maize and sugar prices",
+   "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
+   "fecha": "4/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "PRY"
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhddbgiIUl9/",
+ "youtube": "NvxUE88MRSE"
+}
