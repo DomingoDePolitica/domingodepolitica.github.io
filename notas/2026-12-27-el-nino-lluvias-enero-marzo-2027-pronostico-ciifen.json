@@ -1,0 +1,181 @@
+{
+ "tipo": "placa",
+ "slug": "el-nino-lluvias-enero-marzo-2027-pronostico-ciifen",
+ "fecha": "2026-12-27",
+ "hora": "16:30",
+ "etiqueta": "Clima, América Latina",
+ "titulo": "El Niño: más lluvia en el sur de Sudamérica y menos en el norte hasta marzo, según el CIIFEN",
+ "bajada": "Para enero-marzo de 2027 se prevén lluvias sobre lo normal en la costa de Ecuador y Perú, gran parte de Argentina, Paraguay y Uruguay y el sur de Brasil, y un trimestre más seco en Centroamérica, Colombia y Venezuela.",
+ "secciones": [
+  "ciencia",
+  "sociedad"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "Enero",
+   "texto": "mes en que El Niño alcanzaría su pico, según la OMM"
+  },
+  {
+   "valor": "3,7 °C",
+   "texto": "sobre el promedio llegaría a estar el Pacífico ecuatorial central en enero, según la OMM"
+  },
+  {
+   "valor": "2,5 a 4 °C",
+   "texto": "sobre lo normal estaría el aire en gran parte de Sudamérica tropical, según el CIIFEN"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El norte de América Latina tendría menos lluvia de lo habitual hasta marzo, y el sudeste de Sudamérica y la costa de Ecuador y Perú, más. Es lo que prevé el boletín de diciembre del Centro Internacional para la Investigación del Fenómeno de El Niño (CIIFEN) para el primer trimestre de 2027."
+  },
+  {
+   "h": "¿Dónde se espera más lluvia?"
+  },
+  {
+   "li": "Las zonas costeras de Ecuador y Perú."
+  },
+  {
+   "li": "Gran parte de Argentina, Paraguay y Uruguay."
+  },
+  {
+   "li": "El sur de Brasil."
+  },
+  {
+   "h": "¿Dónde se espera menos?"
+  },
+  {
+   "li": "Centroamérica."
+  },
+  {
+   "li": "El norte de Sudamérica: Colombia, Venezuela, las Guayanas y el norte de Brasil."
+  },
+  {
+   "li": "El altiplano boliviano y el sur de Chile."
+  },
+  {
+   "p": "La Organización Meteorológica Mundial (OMM) describe un panorama parecido: menos lluvia en el sur de Centroamérica, el sur del Caribe y el norte de Sudamérica, incluida la Amazonía, y más en el este de Sudamérica, donde las inundaciones podrían agravarse."
+  },
+  {
+   "h": "¿Cuándo va a aflojar El Niño?"
+  },
+  {
+   "p": "La OMM calcula que el fenómeno llegará a su punto máximo en enero y que después se debilitará de a poco, aunque seguirá fuerte al menos hasta marzo. Según el CIIFEN, las condiciones neutras podrían volver entre abril y junio."
+  },
+  {
+   "g": "columnas",
+   "titulo": "El Niño llegaría a su pico en enero y bajaría desde febrero",
+   "sub": "Temperatura del Pacífico ecuatorial central (región Niño 3.4), en °C sobre el promedio 1991-2020. Noviembre: dato observado; 2027: pronóstico",
+   "items": [
+    {
+     "n": "Nov. 2026",
+     "v": 3.2,
+     "t": "3,2"
+    },
+    {
+     "n": "Ene. 2027",
+     "v": 3.7,
+     "t": "3,7",
+     "d": true
+    },
+    {
+     "n": "Feb. 2027",
+     "v": 3.4,
+     "t": "3,4"
+    },
+    {
+     "n": "Mar. 2027",
+     "v": 2.8,
+     "t": "2,8"
+    }
+   ],
+   "fuente": "OMM, citada por Infobae"
+  },
+  {
+   "h": "¿Dónde va a hacer más calor?"
+  },
+  {
+   "p": "El CIIFEN prevé temperaturas del aire de 2,5 a 4 °C por encima de lo normal en Brasil, las Guayanas, Venezuela, Colombia, Ecuador, Perú, Bolivia y Chile. También haría más calor que lo habitual en gran parte de Centroamérica. En Argentina, Paraguay y Uruguay, los valores estarían más cerca de lo normal."
+  },
+  {
+   "h": "Qué daños ya dejó"
+  },
+  {
+   "p": "Las lluvias y los deslizamientos ya golpean a varios países. La agencia EFE contaba el 26 de diciembre al menos 200 muertos en la región. Es una cifra provisoria: los balances de cada país tienen fechas de corte distintas y siguen cambiando."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El Niño, paso a paso",
+   "items": [
+    {
+     "f": "13 de diciembre de 2026",
+     "t": "Ecuador y Perú declaran la emergencia."
+    },
+    {
+     "f": "22 de diciembre de 2026",
+     "t": "La OMM anuncia que el pico llegaría en enero."
+    },
+    {
+     "f": "Primera quincena de enero de 2027",
+     "t": "El CIIFEN actualiza su pronóstico."
+    },
+    {
+     "f": "Abril a junio de 2027",
+     "t": "Podrían volver las condiciones neutras, según el CIIFEN."
+    }
+   ],
+   "fuente": "OMM, CIIFEN y EFE"
+  },
+  {
+   "h": "Qué no dice el pronóstico"
+  },
+  {
+   "p": "Son probabilidades para tres meses y para zonas amplias: no indican cuánto va a llover en una ciudad ni en qué días. La OMM aclara que estas proyecciones no reemplazan los pronósticos diarios de cada servicio meteorológico."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Infobae",
+   "titulo": "Cómo será el clima para Centroamérica entre enero y marzo de 2027, estos son los países donde El Niño generará olas de calor y fuertes lluvias",
+   "url": "https://www.infobae.com/america/medio-ambiente/2026/12/23/como-sera-el-clima-para-centroamerica-entre-enero-y-marzo-de-2027-estos-son-los-paises-donde-el-nino-generara-olas-de-calor-y-fuertes-lluvias/",
+   "fecha": "23/12/2026"
+  },
+  {
+   "medio": "La Unión",
+   "titulo": "El Niño eleva hasta 9 grados la temperatura del Pacífico y anticipa un verano extremo en América Latina",
+   "url": "https://www.launion.digital/sociedad/el-nino-eleva-9-grados-temperatura-pacifico-anticipa-verano-extremo-america-latina-n248423",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "El Niño alcanzará su pico máximo en enero y sus efectos se extenderán durante 2027, advirtió la Organización Meteorológica Mundial",
+   "url": "https://www.infobae.com/america/medio-ambiente/2026/12/22/el-nino-alcanzara-su-pico-maximo-en-enero-y-sus-efectos-se-extenderan-durante-2027-advirtio-la-organizacion-meteorologica-mundial/",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "Yahoo Noticias (EFE)",
+   "titulo": "El Niño alcanzará su pico en enero, pero sus efectos se prolongarán bien entrado 2027",
+   "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-alcanzar%C3%A1-pico-enero-efectos-161820988.html",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "Diario Libre (EFE)",
+   "titulo": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord",
+   "url": "https://www.diariolibre.com/planeta/medioambiente/2026/12/26/el-nino-golpea-a-latinoamerica/3758991",
+   "fecha": "26/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "ARG",
+   "URY",
+   "PRY",
+   "ECU",
+   "PER"
+  ]
+ },
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhcrH3xGpUf/"
+}
