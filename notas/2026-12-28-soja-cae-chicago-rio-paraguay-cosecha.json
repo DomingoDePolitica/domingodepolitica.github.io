@@ -1,0 +1,218 @@
+{
+ "slug": "soja-cae-chicago-rio-paraguay-cosecha",
+ "fecha": "2026-12-28",
+ "hora": "17:30",
+ "etiqueta": "Economía, Paraguay",
+ "titulo": "La soja cae en Chicago por la tensión entre EE. UU. y China, y el río complica la cosecha en Paraguay",
+ "bajada": "El precio bajó unos US$ 8 por tonelada por la ley de chips y la promesa de contramedidas de Pekín. En Paraguay, que viene de una cosecha récord, la crecida del río afecta puertos y silos.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "US$ 460,7",
+   "texto": "por tonelada de soja en Chicago (marzo de 2027) en la rueda nocturna del lunes, US$ 8,4 menos"
+  },
+  {
+   "valor": "12,6 M t",
+   "texto": "cosecha récord de soja de Paraguay en 2025/26, según la estimación de Capeco"
+  },
+  {
+   "valor": "9,23 m",
+   "texto": "nivel del río Paraguay en Asunción el lunes 28; el récord anterior era de 9,01 m, de 1983"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "La soja empezó la semana en baja en la Bolsa de Chicago, la referencia del precio mundial. El contrato de marzo de 2027 perdió US$ 8,4 por tonelada en la rueda nocturna del lunes 28 de diciembre y quedó en US$ 460,7. Cerca del mediodía cotizaba a unos US$ 461,8. Son valores durante la rueda, no de cierre."
+  },
+  {
+   "p": "La caída llega en un momento delicado para Paraguay: el país viene de una cosecha récord, pero la crecida del río Paraguay, que superó su máximo histórico en Asunción, ya complica la operación de puertos y silos a pocas semanas de la nueva cosecha."
+  },
+  {
+   "h": "¿Por qué baja la soja?"
+  },
+  {
+   "p": "El presidente de Estados Unidos, Donald Trump, dijo que no va a firmar ni vetar una ley que limita la venta a China de chips avanzados de inteligencia artificial, así que se convertiría en ley el 1 de enero. Pekín anunció que tomará contramedidas, aunque no dijo cuáles. También presionan las lluvias en Brasil, que alejan el temor a una mala cosecha."
+  },
+  {
+   "p": "El mercado teme que China compre menos soja estadounidense, aunque no se registraron cancelaciones oficiales. Según operadores consultados por Reuters, le faltan entre 2,5 y 3 millones de toneladas para completar las 25 millones acordadas con Washington. En noviembre, China importó 6,1 millones de toneladas de todos los orígenes, la cifra más baja para ese mes desde 2018."
+  },
+  {
+   "g": "columnas",
+   "titulo": "La soja perdió unos US$ 15 en una semana en Chicago",
+   "sub": "Contrato de marzo de 2027, US$ por tonelada, valores durante la rueda",
+   "fuente": "AgroLatam (21/12/2026) y Saladillo Campo (28/12/2026)",
+   "items": [
+    {
+     "n": "Lunes 21/12",
+     "v": 475.6,
+     "t": "475,6"
+    },
+    {
+     "n": "Lunes 28/12",
+     "v": 460.7,
+     "t": "460,7",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "¿Qué pasa en Brasil?"
+  },
+  {
+   "p": "Brasil, el mayor productor del mundo, se encamina a otra cosecha grande: la Conab, su agencia oficial de abastecimiento, proyecta 181,6 millones de toneladas para 2026/27, que sería un récord si se confirma. El clima mueve el precio: el 21 de diciembre, el pronóstico de calor y tiempo seco había llevado la soja a más de US$ 475."
+  },
+  {
+   "h": "¿Cómo llega Paraguay?"
+  },
+  {
+   "p": "Paraguay cosechó 12,6 millones de toneladas de soja en 2025/26, la mayor cifra de su historia, según la estimación de la Cámara Paraguaya de Exportadores y Comercializadores de Cereales y Oleaginosas (Capeco). La soja y sus derivados dejaron ingresos por unos US$ 4.800 millones en 2026, según el balance del mismo gremio."
+  },
+  {
+   "p": "Argentina es el principal comprador: recibió el 85 % del volumen de soja en grano exportado entre enero y octubre, según Capeco. Brasil le sigue, con el 11 %."
+  },
+  {
+   "g": "burbujas",
+   "titulo": "Brasil produce más de 14 veces la soja de Paraguay",
+   "sub": "Millones de toneladas: proyección 2026/27 de Brasil (Conab) y estimación 2025/26 de Paraguay (Capeco)",
+   "fuente": "Conab (vía Portal do Agronegócio) y Capeco (vía ABC Color y AFP)",
+   "items": [
+    {
+     "n": "Brasil",
+     "v": 181.6,
+     "t": "181,6 M t"
+    },
+    {
+     "n": "Paraguay",
+     "v": 12.6,
+     "t": "12,6 M t",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "¿Qué complica el río?"
+  },
+  {
+   "p": "El río Paraguay superó el 24 de diciembre, en Asunción, la marca de 9,01 metros que tenía desde 1983. El lunes 28 llegó a 9,23 metros, y las proyecciones oficiales lo ubican entre 9,50 y 9,70."
+  },
+  {
+   "p": "La Cámara Paraguaya de Procesadores de Oleaginosas y Cereales (Cappro) advirtió que los puertos están comprometidos y que hay silos con acceso limitado o totalmente aislados. En Mariano Roque Alonso, cerca de la capital, dos terminales dejaron de operar. Los gremios piden habilitar el paso de camiones por el Puente de la Integración, que une Paraguay con Brasil."
+  },
+  {
+   "h": "¿Qué falta saber?"
+  },
+  {
+   "li": "Cuáles serán las represalias de China y si afectan las compras de soja."
+  },
+  {
+   "li": "Cuánto tarda en bajar el río antes de que empiece la nueva cosecha, prevista para las próximas semanas."
+  },
+  {
+   "li": "Si el clima en Brasil cambia la proyección de su cosecha."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "DataPortuaria",
+   "titulo": "Chicago arranca la semana en baja por la tensión comercial entre EE.UU. y China",
+   "url": "https://dataportuaria.com/es/argentina/agro/chicago-arranca-la-semana-en-baja-por-la-tension-comercial-entre-ee-uu-y-china",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "Saladillo Campo",
+   "titulo": "La soja cae hasta US$ 8 en Chicago por el temor a una nueva disputa comercial entre Estados Unidos y China: el maíz y el trigo también en rojo",
+   "url": "https://saladillocampo.com.ar/blog/2026/12/28/la-soja-cae-hasta-us-8-en-chicago-por-el-temor-a-una-nueva-disputa-comercial-entre-estados-unidos-y-china-el-maiz-y-el-trigo-tambien-en-rojo/",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "La Nación (AFP)",
+   "titulo": "Inundaciones por El Niño amenazan la próxima cosecha de soja y las exportaciones paraguayas",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/18/inundaciones-por-el-nino-amenazan-la-proxima-cosecha-de-soja-y-las-exportaciones-paraguayas/",
+   "fecha": "2026-12-18"
+  },
+  {
+   "medio": "Agroempresario",
+   "titulo": "Soja en Chicago: cae US$8 tras la advertencia de Trump sobre China",
+   "url": "https://agroempresario.com/publicacion/125353/soja-en-chicago-cae-us8-tras-la-advertencia-de-trump-sobre-china/",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "CompreRural",
+   "titulo": "Soja em Chicago cai mais de 22 pontos com nova tensão entre China e EUA",
+   "url": "https://www.comprerural.com/soja-em-chicago-queda-china-eua/",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "AgroLatam",
+   "titulo": "La soja supera los USD 475 por tonelada en Chicago y el clima de Brasil mueve los granos",
+   "url": "https://www.agrolatam.com/mercados-latam/la-soja-supera-los-usd-475-por-tonelada-en-chicago-y-el-clima-de-brasil-mueve-los-granos/",
+   "fecha": "2026-12-21"
+  },
+  {
+   "medio": "UkrAgroConsult",
+   "titulo": "China's soybean imports fall to an eight-year low for November",
+   "url": "https://ukragroconsult.com/en/news/chinas-soybean-imports-fall-to-an-eight-year-low-for-november/",
+   "fecha": "2026-12-09"
+  },
+  {
+   "medio": "Portal do Agronegócio",
+   "titulo": "Safra de grãos 2026/27 deve atingir 365,3 milhões de toneladas no Brasil, projeta Conab",
+   "url": "https://www.portaldoagronegocio.com.br/gestao-rural/analise-de-mercado/noticias/safra-de-graos-2026-27-deve-atingir-365-3-milhoes-de-toneladas-no-brasil-projeta-conab",
+   "fecha": "2026-12-15"
+  },
+  {
+   "medio": "ABC Color",
+   "titulo": "Soja: Paraguay se encamina a un récord de producción en la campaña 2025/26",
+   "url": "https://www.abc.com.py/negocios/abc-campo/2026/11/19/soja-paraguay-se-encamina-a-un-record-de-produccion-en-la-campana-202526/",
+   "fecha": "2026-11-19"
+  },
+  {
+   "medio": "Revista PLUS",
+   "titulo": "Récord de exportaciones agrícolas en 2026, pero impacto cambiario deja fuera de la economía US$ 1.500 millones",
+   "url": "https://revistaplus.com.py/2026/12/15/record-de-exportaciones-agricolas-en-2026-pero-impacto-cambiario-deja-fuera-de-la-economia-us-1-500-millones/",
+   "fecha": "2026-12-15"
+  },
+  {
+   "medio": "ABC Color",
+   "titulo": "Cappro advierte que inundaciones podrían comprometer el comercio exterior de Paraguay",
+   "url": "https://www.abc.com.py/economia/2026/12/22/cappro-advierte-que-inundaciones-podrian-comprometer-el-comercio-exterior-de-paraguay/",
+   "fecha": "2026-12-22"
+  },
+  {
+   "medio": "ABC Color",
+   "titulo": "Puertos de Mariano Roque Alonso ya no pueden operar debido a las inundaciones",
+   "url": "https://www.abc.com.py/nacionales/2026/12/28/puertos-de-mariano-roque-alonso-ya-no-pueden-operar-debido-a-las-inundaciones/",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "Revista PLUS",
+   "titulo": "Río Paraguay alcanza los 9,23 metros en Asunción y supera en 22 centímetros su récord histórico",
+   "url": "https://revistaplus.com.py/2026/12/28/rio-paraguay-alcanza-los-923-metros-en-asuncion-y-supera-en-22-centimetros-su-record-historico/",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "La crecida del río Paraguay sigue fuera de control: superó su máximo histórico y prevén que llegue a 9,70 metros en Asunción",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/27/la-crecida-del-rio-paraguay-sigue-fuera-de-control-supero-su-maximo-historico-y-preven-que-llegue-a-970-metros-en-asuncion/",
+   "fecha": "2026-12-27"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "PRY"
+  ],
+  "puntos": [
+   [
+    -57.63,
+    -25.28
+   ]
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhgBTw0Ppzx/",
+ "youtube": "SM2GImMLeeU"
+}
