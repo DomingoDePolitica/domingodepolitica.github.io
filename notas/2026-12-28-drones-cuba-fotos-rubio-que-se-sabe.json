@@ -1,0 +1,153 @@
+{
+ "slug": "drones-cuba-fotos-rubio-que-se-sabe",
+ "fecha": "2026-12-28",
+ "hora": "11:30",
+ "tipo": "reel",
+ "etiqueta": "Geopolítica, Cuba",
+ "titulo": "Los drones que Estados Unidos dice haber destruido en Cuba: qué muestran las fotos y qué falta saber",
+ "bajada": "Marco Rubio difundió imágenes de los aparatos después del ataque a La Habana. No fueron verificadas de forma independiente, y Cuba niega haber desarrollado armas para atacar a Estados Unidos.",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "latam",
+  "eeuu"
+ ],
+ "mapa": {
+  "paises": [
+   "CUB"
+  ],
+  "puntos": [
+   [
+    -82.35,
+    23.14
+   ]
+  ]
+ },
+ "datos": [
+  {
+   "valor": "3",
+   "texto": "aparatos distintos en las fotos que se ven en el video"
+  },
+  {
+   "valor": "4",
+   "texto": "depósitos alcanzados en La Habana, según funcionarios citados por CBS"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Después del ataque a La Habana del lunes 28 de diciembre, el secretario de Estado de Estados Unidos, Marco Rubio, publicó en X fotos de los drones que, según su gobierno, fueron destruidos en la operación."
+  },
+  {
+   "h": "Qué se ve en las imágenes"
+  },
+  {
+   "li": "Un aparato naranja, con alas, apoyado sobre una base."
+  },
+  {
+   "li": "Otro plateado, colocado sobre una balanza."
+  },
+  {
+   "li": "Uno mucho más grande, con forma de submarino, dentro de un galpón."
+  },
+  {
+   "p": "Rubio afirma que formaban parte de un programa peligroso, que era una amenaza para la seguridad de su país. El presidente Donald Trump sostiene que se fabricaban, se armaban y se probaban en el puerto de La Habana."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Del ataque a las fotos y las reacciones",
+   "sub": "28 de diciembre, hora de La Habana y de Washington",
+   "fuente": "CBS News, Univision y publicaciones en X",
+   "items": [
+    {
+     "f": "2:00",
+     "t": "Empieza el ataque en La Habana."
+    },
+    {
+     "f": "2:10",
+     "t": "Trump lo anuncia en Truth Social."
+    },
+    {
+     "f": "Más tarde",
+     "t": "Rubio publica en X las fotos de los aparatos."
+    },
+    {
+     "f": "6:03",
+     "t": "Díaz-Canel confirma daños en una instalación de las Fuerzas Armadas y un herido."
+    },
+    {
+     "f": "Durante la mañana",
+     "t": "Macron y Schumer cuestionan el ataque."
+    },
+    {
+     "f": "Más tarde, el lunes",
+     "t": "El canciller cubano anuncia la ruptura de relaciones diplomáticas con Estados Unidos."
+    }
+   ]
+  },
+  {
+   "h": "Lo que todavía no se sabe"
+  },
+  {
+   "p": "Washington no informó qué modelos son ni cuántos había, y las fotos no fueron verificadas de forma independiente. Tampoco hay una evaluación independiente de los daños."
+  },
+  {
+   "h": "La respuesta de Cuba"
+  },
+  {
+   "p": "El presidente Miguel Díaz-Canel dice que el blanco fue una instalación del sistema empresarial de las Fuerzas Armadas. Afirma que Cuba no adquirió ni desarrolló armamento ofensivo para atacar el territorio estadounidense, y que no lo hará. Calificó el motivo del ataque de “calumnioso y falso”."
+  },
+  {
+   "h": "Las críticas de Macron y Schumer"
+  },
+  {
+   "p": "El presidente de Francia, Emmanuel Macron, sostiene que la acción militar violó el derecho internacional y espera que Estados Unidos actúe con moderación. También le pide al gobierno cubano que respete las aspiraciones de libertad y prosperidad de su población."
+  },
+  {
+   "p": "En Washington, el líder demócrata del Senado, Chuck Schumer, dice que ni él ni el Congreso fueron consultados. Trump afirma que su gobierno avisó al Congreso justo antes del ataque."
+  },
+  {
+   "h": "Último momento: Cuba rompe relaciones"
+  },
+  {
+   "p": "El canciller cubano, Bruno Rodríguez Parrilla, anunció este lunes que su país rompe relaciones diplomáticas con Estados Unidos después del ataque."
+  },
+  {
+   "p": "La información es de la mañana del lunes y puede cambiar."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "CBS News",
+   "titulo": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "CBS News",
+   "titulo": "Live Updates: U.S. launches military strikes on Cuba after months of threats, tensions",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "ABC News (Australia)",
+   "titulo": "Live: US launches 'precision strike' against Cuba",
+   "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "Xinhua",
+   "titulo": "U.S. military action against Cuba violates international law: Macron",
+   "url": "https://english.news.cn/20261228/15d35772d3d74af59c54fc2231bf0c0e/c.html",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "The Hill",
+   "titulo": "Trump strikes Cuba, ‘locked and loaded’ for wider war",
+   "url": "https://thehill.com/newsletters/morning-report/6303585-trump-strikes-cuba-locked-and-loaded-for-wider-war/",
+   "fecha": "28/12/2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/Dhft0l9N3zr/",
+ "youtube": "_293Cng_qGk"
+}
