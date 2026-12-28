@@ -1,0 +1,146 @@
+{
+ "slug": "estados-unidos-ataca-la-habana-cuba-drones",
+ "fecha": "2026-12-28",
+ "hora": "09:00",
+ "tipo": "reel",
+ "etiqueta": "Geopolítica, Cuba",
+ "titulo": "Estados Unidos atacó La Habana: qué se sabe y qué dicen Trump y Díaz-Canel",
+ "bajada": "Washington dice que destruyó un programa de drones en el puerto. Cuba confirma un herido y daños, niega haber desarrollado armas para atacar a Estados Unidos y promete defenderse.",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "latam",
+  "eeuu"
+ ],
+ "mapa": {
+  "paises": [
+   "CUB"
+  ],
+  "puntos": [
+   [
+    -82.35,
+    23.14
+   ]
+  ]
+ },
+ "datos": [
+  {
+   "valor": "4",
+   "texto": "depósitos alcanzados en La Habana, según funcionarios citados por CBS"
+  },
+  {
+   "valor": "1",
+   "texto": "persona herida, según el gobierno cubano"
+  },
+  {
+   "valor": "32",
+   "texto": "bombas de precisión usadas, según Trump"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Estados Unidos atacó en la madrugada del lunes 28 de diciembre una instalación militar y un astillero del puerto de La Habana. El presidente Donald Trump lo anunció en Truth Social y lo describió como un ataque de precisión contra un programa cubano de drones y misiles."
+  },
+  {
+   "p": "Según funcionarios estadounidenses citados por CBS News, la operación empezó a las 2 de la mañana y alcanzó cuatro depósitos donde se guardaban drones aéreos y submarinos. La dirigió el Comando Sur, con cazas F-35 que dispararon desde afuera del espacio aéreo cubano."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Del anuncio de Trump a la respuesta de Cuba",
+   "sub": "Hora de La Habana y de Washington",
+   "fuente": "CBS News, Univision y Al Jazeera",
+   "items": [
+    {
+     "f": "24 de diciembre",
+     "t": "Trump dice que en las próximas semanas decide si ordena una acción militar."
+    },
+    {
+     "f": "27 de diciembre",
+     "t": "Díaz-Canel escribe que Cuba no quiere la guerra, pero no le teme."
+    },
+    {
+     "f": "28 de diciembre, 2:00",
+     "t": "Empieza el ataque en La Habana."
+    },
+    {
+     "f": "28 de diciembre, 2:10",
+     "t": "Trump lo anuncia en Truth Social."
+    },
+    {
+     "f": "28 de diciembre, 6:03",
+     "t": "Díaz-Canel confirma daños en una instalación de las Fuerzas Armadas y un herido."
+    }
+   ]
+  },
+  {
+   "h": "Qué dice Estados Unidos"
+  },
+  {
+   "p": "Trump sostiene que en ese lugar se fabricaban, se armaban y se probaban drones que podían amenazar a su país. El secretario de Estado, Marco Rubio, habló de un programa peligroso y publicó fotos de los aparatos. Ningún analista independiente verificó hasta ahora de qué modelos se trata ni dónde se tomaron las imágenes."
+  },
+  {
+   "h": "Qué responde Cuba"
+  },
+  {
+   "p": "El presidente Miguel Díaz-Canel dijo que el blanco fue una instalación del sistema empresarial de las Fuerzas Armadas. Lo definió como un ataque limitado, pero injustificado, y calificó de falso el motivo que dio Washington. Afirmó que Cuba no adquirió ni desarrolló armamento para atacar el territorio estadounidense."
+  },
+  {
+   "p": "También aseguró que su gobierno hará lo posible para evitar una escalada, pero que responderá con fuerza a cualquier agresión."
+  },
+  {
+   "h": "Qué puede pasar ahora"
+  },
+  {
+   "li": "Trump dice que no planea más ataques, salvo que Cuba responda. En ese caso, promete uno mucho más fuerte."
+  },
+  {
+   "li": "También afirma que La Habana quiere hablar y que Rubio está en contacto con dirigentes cubanos. El gobierno de la isla no confirmó esas conversaciones."
+  },
+  {
+   "li": "La autoridad de aviación de Estados Unidos prohibió a sus aerolíneas volar sobre Cuba hasta las 14:00 de Washington."
+  },
+  {
+   "h": "Las reacciones"
+  },
+  {
+   "p": "México y Brasil ya habían rechazado una intervención militar en la isla. Irán condenó la operación. En el Congreso estadounidense, legisladores demócratas cuestionaron que se atacara sin autorización, mientras que el republicano Carlos Giménez la respaldó."
+  },
+  {
+   "p": "No hay una evaluación independiente de los daños. La información es de la mañana del lunes y puede cambiar."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "CBS News",
+   "titulo": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "US launches strike against Cuba, Trump says",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "Univision",
+   "titulo": "Cuba EN VIVO: ¿Cuál es la situación? Te contamos el minuto a minuto de lo que está ocurriendo en la isla",
+   "url": "https://www.univision.com/noticias/america-latina/cuba-en-vivo-cual-es-la-situacion-te-contamos-el-minuto-a-minuto-de-lo-que-esta-ocurriendo-en-la-isla",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "Diario Libre",
+   "url": "https://www.diariolibre.com/mundo/caribe/2026/12/28/cuba-condena-ataque-militar-de-estados-unidos-contra-instalaciones/3759862",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "Clash Report",
+   "titulo": "Trump Cuba Photos: 10 Images of Alleged Drones Before Havana Strike",
+   "url": "https://clashreport.com/defense/articles/trump-posts-10-images-of-alleged-cuban-drones-vessels-before-havana-strike-sm5ncsw6sy",
+   "fecha": "28/12/2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhfZJ-iz4rW/",
+ "youtube": "1HMO_FJEX7g"
+}
