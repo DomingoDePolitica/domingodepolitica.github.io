@@ -1,0 +1,152 @@
+{
+ "slug": "trump-ataque-taiwan-inevitable-ley-chips",
+ "fecha": "2026-12-28",
+ "hora": "12:30",
+ "tipo": "reel",
+ "etiqueta": "Geopolítica, Taiwán",
+ "titulo": "Trump advierte que la ley de chips hace inevitable un ataque de China a Taiwán",
+ "bajada": "Un mensaje privado enviado en nombre del presidente a legisladores republicanos culpa a la nueva ley de exportaciones. Trump no la firma ni la veta, y se convierte en ley el 1 de enero.",
+ "secciones": [
+  "geopolitica",
+  "economia"
+ ],
+ "regiones": [
+  "asia",
+  "eeuu"
+ ],
+ "datos": [
+  {
+   "valor": "331 a 0",
+   "texto": "fue la votación en la Cámara de Representantes; el Senado la aprobó por consenso"
+  },
+  {
+   "valor": "1/1",
+   "texto": "la norma se convierte en ley sin la firma de Trump"
+  },
+  {
+   "valor": "150 días",
+   "texto": "tienen los aliados para alinear sus controles sobre las máquinas que fabrican chips"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Donald Trump advirtió en un mensaje privado que un ataque de China contra Taiwán es ahora inevitable, y responsabilizó a una ley de su propio Congreso. El texto, enviado en su nombre a legisladores republicanos durante las fiestas, fue revelado por Axios el 27 de diciembre. Ahí se afirma que Taiwán es parte de China y que la pelea con Beijing podría terminar en una Tercera Guerra Mundial."
+  },
+  {
+   "h": "Qué cambia con la ley"
+  },
+  {
+   "p": "La Ley de Modernización de los Controles de Exportación de 2026 deja fuera del mercado chino a los chips de la gama Blackwell de Nvidia y obliga al Gobierno a avisar al Congreso antes de autorizar la venta de otros chips avanzados. También prevé sistemas para verificar dónde están los chips exportados, sube las multas y da 150 días a los aliados para alinear sus controles sobre las máquinas que fabrican semiconductores. Varias de esas medidas necesitan reglas posteriores, así que no se aplican todas desde el primer día."
+  },
+  {
+   "p": "El Senado la aprobó por consenso el 20 de diciembre y la Cámara de Representantes, por 331 votos a 0, el 21. Un veto se podía anular con dos tercios de cada cámara."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "De la firma prometida a una ley sin firma",
+   "sub": "Cronología de la ley de controles de exportación, diciembre de 2026 y enero de 2027",
+   "fuente": "Quartz, TechCrunch, The Next Web, Xataka y EFE",
+   "items": [
+    {
+     "f": "20 y 21 de diciembre",
+     "t": "El Senado y la Cámara de Representantes aprueban la ley sin votos en contra."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "Trump dice a la cadena NBC que va a firmarla."
+    },
+    {
+     "f": "27 de diciembre",
+     "t": "Anuncia que no la firma, pero que la deja avanzar. Axios revela el mensaje privado."
+    },
+    {
+     "f": "28 de diciembre",
+     "t": "China promete contramedidas firmes; Taiwán rechaza las palabras de Trump."
+    },
+    {
+     "f": "1 de enero",
+     "t": "Fecha prevista para que se convierta en ley."
+    }
+   ]
+  },
+  {
+   "h": "Qué dijo Trump en público"
+  },
+  {
+   "p": "En su mensaje en Truth Social, Trump no repitió la advertencia sobre un ataque. Dijo que no firmará la ley porque la considera mala y peligrosa para el país y para su seguridad nacional. También escribió que casi todos los chips se fabrican en China y agregó, entre paréntesis, el nombre de Taiwán. Además, culpó a la norma de que se cayera un aumento de las compras chinas de productos agrícolas, como soja y trigo; China no lo confirmó."
+  },
+  {
+   "h": "Qué responden China y Taiwán"
+  },
+  {
+   "p": "La portavoz de la Cancillería china, Mao Ning, dijo el lunes que el texto contradice los consensos entre los dos presidentes y que China adoptará contramedidas firmes si sigue adelante. No detalló cuáles. El Ministerio de Comercio ya había amenazado con responder."
+  },
+  {
+   "p": "La Cancillería de Taiwán, sede de los principales fabricantes de chips avanzados, calificó de erróneas las palabras de Trump y recordó que la República Popular China nunca gobernó la isla. Mao Ning replicó que Taiwán forma parte de China. Estados Unidos toma nota de la postura de Beijing, pero oficialmente no la respalda."
+  },
+  {
+   "h": "Qué falta saber"
+  },
+  {
+   "p": "Según The Wall Street Journal, citado por Quartz, el mensaje lo envió una asistente personal de Trump. No se conoce ningún anuncio de China sobre una acción contra Taiwán: por ahora, es una advertencia atribuida al presidente. Falta saber qué contramedidas tomará Beijing y si se mantiene la tregua comercial entre los dos países, prorrogada hasta el 10 de julio de 2027."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Quartz",
+   "titulo": "Trump warns Congress's chip export bill makes a Chinese attack on Taiwan 'inevitable'",
+   "url": "https://qz.com/trump-chip-export-bill-taiwan-attack-warning-122826",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "TechCrunch",
+   "titulo": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "fecha": "2026-12-27"
+  },
+  {
+   "medio": "Investing.com (Yahoo News)",
+   "titulo": "Trump says he won't sign China chip bill but will let it become law",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html",
+   "fecha": "2026-12-27"
+  },
+  {
+   "medio": "The Next Web",
+   "titulo": "Trump refuses to sign the AI chip bill but will let it become law",
+   "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "EFE (Infobae)",
+   "titulo": "China mantiene su amenaza de represalias pese a que Trump no firmará la ley de chips",
+   "url": "https://www.infobae.com/america/agencias/2026/12/28/china-mantiene-su-amenaza-de-represalias-pese-a-que-trump-no-firmara-la-ley-de-chips/",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "Xataka",
+   "titulo": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
+   "url": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "Revista Cloud",
+   "titulo": "Trump no firma la ley de chips S.6088, pero será ley",
+   "url": "https://revistacloud.com/trump-no-firma-ley-chips-s6088-entrara-en-vigor-que-cambia/",
+   "fecha": "2026-12-28"
+  },
+  {
+   "medio": "El Folio",
+   "titulo": "Trump dice que Taiwán es parte de China y provoca el rechazo de Taipéi",
+   "url": "https://elfolio.es/trump-taiwan-parte-de-china/",
+   "fecha": "2026-12-28"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "TWN"
+  ],
+  "zoom": 0.45
+ },
+ "instagram": "https://www.instagram.com/reel/Dhfn5YbBQUd/",
+ "youtube": "s4Q3tux5Wng"
+}
