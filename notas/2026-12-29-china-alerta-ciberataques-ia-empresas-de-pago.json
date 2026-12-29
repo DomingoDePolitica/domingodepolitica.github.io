@@ -1,0 +1,112 @@
+{
+ "tipo": "placa",
+ "slug": "china-alerta-ciberataques-ia-empresas-de-pago",
+ "fecha": "2026-12-29",
+ "hora": "09:00",
+ "etiqueta": "Ciencia y tecnología, China",
+ "titulo": "China alerta por ciberataques con inteligencia artificial: más de 50 empresas de pago, atacadas",
+ "bajada": "Los reguladores chinos pidieron reforzar las defensas ante una ola de ataques con IA contra el sistema financiero. Al menos una empresa perdió varios millones de yuanes, según Caixin.",
+ "secciones": [
+  "ciencia",
+  "economia"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "CHN"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "+50",
+   "texto": "empresas de servicios de pago con cuentas atacadas en China"
+  },
+  {
+   "valor": "Millones de yuanes",
+   "texto": "perdió al menos una de ellas, según Caixin"
+  },
+  {
+   "valor": "Septiembre",
+   "texto": "de 2026: a fines de ese mes empezó la ola de ataques con IA contra el sistema financiero"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "China está en alerta por una serie de ciberataques con ayuda de inteligencia artificial contra su sistema de pagos. Los reguladores financieros pidieron el viernes 25 de diciembre reforzar las defensas, después de que los atacantes vulneraran cuentas que conectan de forma directa a empresas con los bancos."
+  },
+  {
+   "p": "El portal económico Caixin informó un día después que fueron atacadas las cuentas de más de 50 empresas de servicios de pago de terceros y que al menos una perdió varios millones de yuanes, el equivalente a cientos de miles de dólares. Es el primer caso conocido en China continental dentro de la ola de ataques con IA contra el sistema financiero que empezó a fines de septiembre."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo llegó la alerta en China",
+   "fuente": "Caixin, citado por Reuters, EFE y Anadolu",
+   "items": [
+    {
+     "f": "Fines de septiembre de 2026",
+     "t": "Comienza una ola mundial de ciberataques con ayuda de IA contra instituciones financieras."
+    },
+    {
+     "f": "24 de diciembre",
+     "t": "A la noche se produce la última oleada conocida contra empresas de pago en China, según Caixin."
+    },
+    {
+     "f": "25 de diciembre",
+     "t": "Los reguladores financieros chinos piden reforzar las defensas. Kingdee y Yonyou envían avisos urgentes a sus clientes."
+    },
+    {
+     "f": "26 de diciembre",
+     "t": "Caixin informa que más de 50 empresas fueron atacadas."
+    }
+   ]
+  },
+  {
+   "h": "Cómo entraron"
+  },
+  {
+   "p": "Según Caixin, los atacantes aprovecharon fallas en los programas de gestión y de automatización de oficinas de las empresas, modificaron el código y enviaron órdenes de transferencia no autorizadas a los bancos. La mayoría de las firmas afectadas usaba programas de gestión de proveedores como los chinos Kingdee y Yonyou. Lo publicado ubica la intrusión del lado de las empresas y no menciona que se haya vulnerado a los bancos."
+  },
+  {
+   "h": "Qué se les pidió a las empresas"
+  },
+  {
+   "p": "Kingdee recomendó a sus clientes activar una segunda aprobación para cada pago, limitar los montos, armar listas de destinatarios autorizados y, si hace falta, suspender los pagos por conexión directa con los bancos. Los bancos también pidieron a sus clientes que agreguen pasos de aprobación."
+  },
+  {
+   "h": "Qué no se sabe todavía"
+  },
+  {
+   "p": "No se conocen el monto total robado ni quiénes están detrás de los ataques, y el informe no precisa qué herramientas de inteligencia artificial se usaron. Tampoco está claro cuántas de las más de 50 empresas perdieron dinero. Los datos provienen de Caixin y de fuentes del sector que cita ese medio; una de ellas dijo que su equipo esperaba otro ataque durante el fin de semana."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "La Jornada (Reuters)",
+   "titulo": "China alerta de ciberataques financieros asistidos por IA",
+   "url": "https://www.jornada.com.mx/2026/12/28/economia/020n2eco",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "El Universo (EFE)",
+   "titulo": "Ataques informáticos con IA afectan a más de 50 empresas de servicios de pago en China",
+   "url": "https://www.eluniverso.com/internacional/asia/ataques-informaticos-con-ia-afectan-a-mas-de-50-empresas-de-servicios-de-pago-en-china-nota/",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "SiliconANGLE",
+   "titulo": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+   "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "aNews (Anadolu)",
+   "titulo": "AI-assisted cyberattacks target China's financial payment systems: Report",
+   "url": "https://www.anews.com.tr/tech/2026/12/27/ai-assisted-cyberattacks-target-chinas-financial-payment-systems-report",
+   "fecha": "27/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhh0XSxCR_P/"
+}
