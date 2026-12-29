@@ -1,0 +1,143 @@
+{
+ "tipo": "placa",
+ "slug": "produccion-cafe-2026-27-brasil-vietnam-colombia",
+ "fecha": "2026-12-29",
+ "hora": "14:00",
+ "etiqueta": "Economía, Mundo",
+ "titulo": "Café: Brasil cosechará 72,5 millones de bolsas, más que Vietnam, Colombia y Etiopía juntos",
+ "bajada": "El Departamento de Agricultura de EE. UU. elevó en diciembre su proyección para 2026/27 y prevé una producción mundial récord. Desde el 30 de diciembre, la UE exige café sin deforestación.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam",
+  "asia",
+  "africa"
+ ],
+ "mapa": {
+  "paises": [
+   "BRA"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "72,5 M",
+   "texto": "bolsas de 60 kilos proyectadas para Brasil, un récord"
+  },
+  {
+   "valor": "38 de cada 100",
+   "texto": "cafés del mundo saldrían de Brasil"
+  },
+  {
+   "valor": "191,6 M",
+   "texto": "bolsas: producción mundial proyectada, también récord"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Brasil cosechará 72,5 millones de bolsas de café de 60 kilos en la campaña 2026/27, según la proyección de diciembre del Departamento de Agricultura de Estados Unidos (USDA). Es un récord, supera por 9,5 millones a la campaña anterior y equivale a casi cuatro de cada diez cafés que se producirán en el mundo. Vietnam, Colombia y Etiopía, que lo siguen en la lista, suman 58,7 millones."
+  },
+  {
+   "g": "barras",
+   "titulo": "Brasil produce más que los tres siguientes juntos",
+   "sub": "Producción de café proyectada para 2026/27, en millones de bolsas de 60 kg",
+   "fuente": "USDA, Coffee: World Markets and Trade, diciembre de 2026",
+   "items": [
+    {
+     "n": "Brasil",
+     "v": 72.5,
+     "t": "72,5",
+     "d": true,
+     "b": "br"
+    },
+    {
+     "n": "Vietnam",
+     "v": 33.2,
+     "t": "33,2",
+     "b": "vn"
+    },
+    {
+     "n": "Colombia",
+     "v": 13.4,
+     "t": "13,4",
+     "b": "co"
+    },
+    {
+     "n": "Etiopía",
+     "v": 12.1,
+     "t": "12,1",
+     "b": "et"
+    },
+    {
+     "n": "Indonesia",
+     "v": 11.4,
+     "t": "11,4",
+     "b": "id"
+    }
+   ]
+  },
+  {
+   "p": "La producción mundial llegaría a 191,6 millones de bolsas, también récord y 10,9 millones más que en la campaña anterior. Vietnam alcanzaría su máximo, con más superficie y mejores rindes. Colombia sube a 13,4 millones y se recupera de un año de lluvias excesivas. En cambio, bajan Indonesia, afectada por las lluvias en el sur de Sumatra, e India."
+  },
+  {
+   "g": "puntos",
+   "titulo": "Casi 4 de cada 10 cafés del mundo, de Brasil",
+   "fuente": "USDA, diciembre de 2026",
+   "n": 38,
+   "grande": "38 de 100",
+   "texto": "bolsas de café producidas en el mundo en 2026/27 serían brasileñas, según la proyección."
+  },
+  {
+   "h": "Por qué importa ahora"
+  },
+  {
+   "p": "Desde el 30 de diciembre de 2026, la Unión Europea exige a las empresas grandes y medianas que el café, el cacao, la soja, el ganado bovino, el aceite de palma, el caucho y la madera que venden en su mercado no provengan de tierras deforestadas después de 2020. Las micro y pequeñas tienen plazo hasta el 30 de junio de 2027. La declaración debe incluir la ubicación de las parcelas donde se produjo cada materia prima. La UE es el mayor importador de café del mundo: compraría 50 millones de bolsas en 2026/27, según el USDA."
+  },
+  {
+   "h": "Los límites del dato"
+  },
+  {
+   "p": "Son proyecciones y cambian: en julio, el USDA calculaba 71,9 millones de bolsas para Brasil, 32,5 millones para Vietnam y 189,7 millones para el mundo. También varían según quién las hace: la oficina estatal brasileña Conab estimó en septiembre una cosecha de 67,6 millones de bolsas en 2026, por debajo de la cifra del USDA, aunque también récord en su serie."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "USDA (Foreign Agricultural Service)",
+   "titulo": "Coffee: World Markets and Trade",
+   "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/12/coffee.pdf",
+   "fecha": "diciembre de 2026"
+  },
+  {
+   "medio": "USDA (Foreign Agricultural Service)",
+   "titulo": "Coffee: World Markets and Trade",
+   "url": "https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf",
+   "fecha": "julio de 2026"
+  },
+  {
+   "medio": "Daily Coffee News",
+   "titulo": "Global Coffee Market Outlook: Record Production, Persistent Risks",
+   "url": "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
+   "fecha": "17 de diciembre de 2026"
+  },
+  {
+   "medio": "Agência Gov",
+   "titulo": "Produção de café deve fechar 2026 com 67,6 milhões de sacas, maior da série histórica",
+   "url": "https://agenciagov.ebc.com.br/noticias/202609/producao-de-cafe-e-estimada-em-67-6-milhoes-de-sacas-influenciada-por-bienalidade-positiva-em-2026",
+   "fecha": "24 de septiembre de 2026"
+  },
+  {
+   "medio": "Estrella Digital",
+   "titulo": "Qué cambia el 30 de diciembre con la ley europea contra la deforestación: café, cacao, muebles y papel",
+   "url": "https://www.estrelladigital.es/economia/ley-europea-deforestacion-30-diciembre-que-cambia-cafe-cacao-muebles-papel/20261226103000455696.html",
+   "fecha": "26 de diciembre de 2026"
+  },
+  {
+   "medio": "Ambientum",
+   "titulo": "Desde el 30 de diciembre, el café y el cacao que lleguen a la UE deberán demostrar que no vienen de tierras deforestadas",
+   "url": "https://www.ambientum.com/ambientum/responsabilidad-ambiental/eudr-trazabilidad-cafe-cacao.asp",
+   "fecha": "3 de diciembre de 2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhh0aoTjKiG/"
+}
