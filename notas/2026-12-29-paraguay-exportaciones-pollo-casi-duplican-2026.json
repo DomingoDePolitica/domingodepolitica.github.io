@@ -1,0 +1,151 @@
+{
+ "tipo": "reel",
+ "slug": "paraguay-exportaciones-pollo-casi-duplican-2026",
+ "fecha": "2026-12-29",
+ "hora": "17:30",
+ "etiqueta": "Economía, Paraguay",
+ "titulo": "Paraguay casi duplica lo que gana exportando pollo: US$ 18 millones, con Irak como principal comprador",
+ "bajada": "Las ventas avícolas pasaron de unas 9.000 a más de 14.500 toneladas en un año. El comercio mundial de pollo seguiría creciendo en 2027, según el Departamento de Agricultura de Estados Unidos, con Brasil muy por delante.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam",
+  "medio"
+ ],
+ "mapa": {
+  "paises": [
+   "PRY",
+   "IRQ"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "14.500 t",
+   "texto": "de pollo y subproductos exportados entre enero y noviembre de 2026"
+  },
+  {
+   "valor": "US$ 18 M",
+   "texto": "de ingresos, casi el doble que en 2025"
+  },
+  {
+   "valor": "29,6 %",
+   "texto": "de lo facturado lo pagó Irak"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Paraguay exportó entre enero y noviembre de 2026 unas 14.568 toneladas de carne de pollo, menudencias y despojos, según el Servicio Nacional de Calidad y Salud Animal (Senacsa). En el mismo período de 2025 habían sido 9.031. Es el mayor volumen de los últimos cinco años: el récord anterior de ese período era el de 2023, con 12.051 toneladas. Los ingresos llegaron a unos US$ 18 millones, contra US$ 9,5 millones un año antes. El Banco Central del Paraguay (BCP) registra US$ 18,2 millones, un 90,7 % más."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Los ingresos del pollo exportado casi se duplicaron",
+   "sub": "Millones de US$, enero a noviembre de cada año",
+   "fuente": "Senacsa",
+   "items": [
+    {
+     "n": "2025",
+     "v": 9.5,
+     "t": "9,5"
+    },
+    {
+     "n": "2026",
+     "v": 18,
+     "t": "18",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Quién compra el pollo paraguayo"
+  },
+  {
+   "p": "Irak es el principal destino: se quedó con el 29,6 % de lo facturado, unos US$ 5,4 millones. Le siguen Vietnam, con US$ 2,4 millones (13,1 %), y Albania, con US$ 2 millones (10,9 %), según datos del BCP citados por la agencia EFE."
+  },
+  {
+   "g": "barras",
+   "titulo": "Irak paga casi 3 de cada 10 dólares del pollo paraguayo",
+   "sub": "Participación en el valor exportado, enero a noviembre de 2026",
+   "fuente": "BCP, citado por EFE",
+   "items": [
+    {
+     "n": "Irak",
+     "v": 29.6,
+     "t": "29,6 %",
+     "d": true,
+     "b": "iq"
+    },
+    {
+     "n": "Vietnam",
+     "v": 13.1,
+     "t": "13,1 %",
+     "b": "vn"
+    },
+    {
+     "n": "Albania",
+     "v": 10.9,
+     "t": "10,9 %",
+     "b": "al"
+    }
+   ]
+  },
+  {
+   "p": "Durante 2026 se habilitaron además nuevos mercados. Taiwán dio su visto bueno en mayo y el 12 de octubre abrió el primer contenedor de pollo paraguayo. Emiratos Árabes Unidos también autorizó las compras. En diciembre, la autoridad sanitaria de Bahamas aceptó el certificado para importar carne y menudencias de aves de Paraguay."
+  },
+  {
+   "h": "Qué pasa en el mercado mundial"
+  },
+  {
+   "p": "El Departamento de Agricultura de Estados Unidos (USDA) proyecta que las exportaciones mundiales de carne de pollo crezcan un 3 % en 2027, hasta unos 15,6 millones de toneladas, y que la producción global suba un 2 %. China aumentaría sus ventas un 25 %, hasta 1,9 millones de toneladas. Brasil seguiría como el mayor exportador del mundo, con unos 5,5 millones de toneladas, un 1 % más."
+  },
+  {
+   "p": "La diferencia de escala es grande: al ritmo proyectado para 2027, Brasil exporta en un solo día más pollo que el que Paraguay vendió al exterior en once meses."
+  },
+  {
+   "h": "Qué puede significar para el campo paraguayo"
+  },
+  {
+   "p": "Si la demanda mundial crece como proyecta el USDA, el pollo paraguayo tendría espacio para ganar lugar en mercados nuevos. Pero el sector parte de una base chica y compite con exportadores mucho más grandes, como Brasil. Las cifras de 2026 llegan hasta noviembre: todavía falta el dato del año completo."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "La Nación",
+   "titulo": "Exportaciones avícolas crecen 60 % y marcan récord en cinco años",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/01/exportaciones-avicolas-crecen-60-y-marcan-record-en-cinco-anos/",
+   "fecha": "1/12/2026"
+  },
+  {
+   "medio": "ABC Color",
+   "titulo": "Sector avícola paraguayo suma un nuevo mercado de exportación",
+   "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/17/sector-avicola-paraguayo-suma-un-nuevo-mercado-de-exportacion/",
+   "fecha": "17/12/2026"
+  },
+  {
+   "medio": "EFE (Infobae)",
+   "titulo": "Paraguay exportará carne aviar a Bahamas",
+   "url": "https://www.infobae.com/america/agencias/2026/12/17/paraguay-exportara-carne-aviar-a-bahamas/",
+   "fecha": "17/12/2026"
+  },
+  {
+   "medio": "HOY",
+   "titulo": "Taiwán recibió el primer contenedor de carne de pollo paraguaya",
+   "url": "https://www.hoy.com.py/negocios/2026/10/12/taiwan-recibio-el-primer-contenedor-de-carne-de-pollo-paraguaya",
+   "fecha": "12/10/2026"
+  },
+  {
+   "medio": "USDA",
+   "titulo": "Livestock and Poultry: World Markets and Trade",
+   "url": "https://apps.fas.usda.gov/psdonline/circulars/livestock_poultry.PDF",
+   "fecha": "9/10/2026"
+  },
+  {
+   "medio": "aviNews",
+   "titulo": "Mercado mundial de carne de pollo crecerá en producción y exportaciones en 2027",
+   "url": "https://avinews.com/mercado-mundial-de-carne-de-pollo-crecera-2027/amp/",
+   "fecha": "23/10/2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/DhitIoBp8wp/",
+ "youtube": "xWTlmJiM4OA"
+}
