@@ -1,0 +1,165 @@
+{
+ "slug": "pasos-fronterizos-paraguay-argentina-cerrados-crecida",
+ "fecha": "2026-12-29",
+ "hora": "12:30",
+ "etiqueta": "Sociedad, Paraguay y Argentina",
+ "titulo": "Crecida: qué pasos entre Paraguay y Argentina están cerrados y cuáles siguen abiertos",
+ "bajada": "La crecida dejó 23 puestos migratorios fuera de servicio en Paraguay. Cinco cruces con Argentina están cerrados y el tránsito se concentra en Encarnación–Posadas y Ayolas–Ituzaingó.",
+ "secciones": [
+  "sociedad"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "23",
+   "texto": "puestos migratorios fuera de servicio en Paraguay, según Migraciones"
+  },
+  {
+   "valor": "5",
+   "texto": "pasos con Argentina cerrados por la crecida"
+  },
+  {
+   "valor": "08:00 a 21:00",
+   "texto": "horario de Ayolas–Ituzaingó, solo para autos y minibuses"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "La crecida de los ríos Paraguay y Pilcomayo complica los viajes entre Paraguay y Argentina en plena temporada de fin de año. Según la Dirección Nacional de Migraciones de Paraguay, hay 23 puestos migratorios fuera de servicio en el país, dos más que los 21 informados al principio."
+  },
+  {
+   "p": "Para quien piensa cruzar en estos días, la clave es saber qué pasos siguen funcionando. Por ahora, el tránsito se concentra en el puente Encarnación–Posadas y en el paso Ayolas–Ituzaingó, que amplió su horario."
+  },
+  {
+   "h": "Qué pasos con Argentina están cerrados"
+  },
+  {
+   "p": "El cierre de mayor impacto es el de Puerto Falcón–Clorinda, el cruce entre la zona de Asunción y Formosa: por ahí pasan unos 600 camiones por día. No funciona desde el 21 de diciembre, porque el desborde del Pilcomayo anegó la zona de control del lado paraguayo y sus accesos."
+  },
+  {
+   "p": "Además, según medios argentinos que citan a autoridades de los dos países, están clausurados en forma temporal estos cruces:"
+  },
+  {
+   "li": "Alberdi–Formosa. Migraciones mantiene trámites en forma manual, en coordinación con Argentina, para quienes viajan hacia Formosa."
+  },
+  {
+   "li": "Pilar–Puerto Cano. Paraguay busca reanudar la balsa, pero depende de obras y del nivel del río."
+  },
+  {
+   "li": "General Bruguez–General Belgrano."
+  },
+  {
+   "li": "Puerto Itá–Itatí."
+  },
+  {
+   "p": "También están suspendidos diez servicios de balsas y lanchas, entre ellos Itá Enramada–Puerto Pilcomayo y Presidente Franco–Puerto Iguazú."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo se fueron cerrando los pasos entre Paraguay y Argentina",
+   "sub": "Cruces fronterizos, diciembre de 2026",
+   "fuente": "Migraciones de Paraguay, La Nación, GN Noticias, HOY y MercoPress",
+   "items": [
+    {
+     "f": "21 de diciembre",
+     "t": "Cierra Puerto Falcón–Clorinda por el desborde del Pilcomayo."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Ayolas–Ituzaingó suma tres horas: atiende de 08:00 a 21:00."
+    },
+    {
+     "f": "27 de diciembre",
+     "t": "Medios argentinos informan otros cuatro cruces clausurados en forma temporal. Más de 300 camiones esperan en Posadas."
+    },
+    {
+     "f": "28 de diciembre",
+     "t": "Migraciones eleva a 23 los puestos fuera de servicio en Paraguay."
+    }
+   ]
+  },
+  {
+   "h": "Por dónde se puede cruzar"
+  },
+  {
+   "p": "El puente San Roque González, entre Encarnación y Posadas, sigue habilitado y recibe los autos, ómnibus y camiones desviados. Migraciones dice que no tiene riesgo inmediato de cierre, pero hay demoras: el 27 de diciembre, la fila de camiones del lado argentino llegó a unos ocho kilómetros."
+  },
+  {
+   "p": "El paso Ayolas–Ituzaingó funciona todos los días de 08:00 a 21:00. Pueden pasar autos, vehículos livianos y minibuses de hasta 24 pasajeros. Los camiones no, salvo autorización expresa de la Entidad Binacional Yacyretá."
+  },
+  {
+   "h": "Qué falta saber"
+  },
+  {
+   "p": "Todavía no hay fecha de reapertura para los pasos cerrados. La Cancillería paraguaya gestiona con Argentina un cruce más ágil para las cargas, con prioridad para los productos perecederos, y tenía prevista una nueva reunión para este martes 29 de diciembre. Antes de salir, conviene revisar los avisos oficiales de Migraciones de los dos países, porque la situación puede cambiar de un día para otro."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "HOY",
+   "titulo": "Crecida obliga a cerrar 23 puestos migratorios y complica el cruce a Posadas",
+   "url": "https://www.hoy.com.py/nacionales/2026/12/28/crecida-obliga-a-cerrar-23-puestos-migratorios-y-complica-el-cruce-a-posadas",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "Revista FOCO",
+   "titulo": "Crecida de ríos reconfigura el movimiento fronterizo",
+   "url": "https://revistafoco.com.py/2026/12/28/crecida-de-rios-reconfigura-el-movimiento-fronterizo/",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "MercoPress",
+   "titulo": "Más de 300 camiones esperan para cruzar de Argentina a Paraguay por las inundaciones",
+   "url": "https://es.mercopress.com/2026/12/28/mas-de-300-camiones-esperan-para-cruzar-de-argentina-a-paraguay-por-las-inundaciones",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "GN Noticias",
+   "titulo": "El Litoral: más de 10.000 evacuados y pasos cerrados con Paraguay",
+   "url": "https://gnnoticias.com.ar/sociedad/el-litoral-mas-de-10-000-evacuados-y-pasos-cerrados-con-paraguay",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "Conclusión",
+   "titulo": "Tras las inundaciones, cerraron paso fronterizo clave entre Argentina y Paraguay: desde cuándo rige la medida",
+   "url": "https://www.conclusion.com.ar/politica/nacional-politica/tras-las-inundaciones-cerraron-paso-fronterizo-clave-entre-argentina-y-paraguay-desde-cuando-rige-la-medida/12/2026/",
+   "fecha": "27/12/2026"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Cancillería trabaja para agilizar pasos fronterizos",
+   "url": "https://www.lanacion.com.py/politica/2026/12/25/cancilleria-trabaja-para-agilizar-pasos-fronterizos/",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "Paso Ayolas–Ituzaingó amplía su horario para agilizar el tránsito entre Paraguay y Argentina",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/23/paso-ayolasituzaingo-amplia-su-horario-para-agilizar-el-transito-entre-paraguay-y-argentina/",
+   "fecha": "23/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "PRY"
+  ],
+  "puntos": [
+   [
+    -57.7,
+    -25.26
+   ],
+   [
+    -55.88,
+    -27.35
+   ],
+   [
+    -56.8,
+    -27.45
+   ]
+  ],
+  "zoom": 1
+ },
+ "instagram": "https://www.instagram.com/reel/DhiJY4ph1r6/",
+ "youtube": "cXeAVFiY06g"
+}
