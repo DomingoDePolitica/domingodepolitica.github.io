@@ -1,0 +1,168 @@
+{
+ "slug": "rey-propone-feijoo-investidura-vox-apoyo",
+ "fecha": "2026-12-29",
+ "hora": "19:30",
+ "etiqueta": "Política, España",
+ "titulo": "España: el rey propone a Feijóo como candidato y Vox confirma que lo votará en la investidura",
+ "bajada": "Vox garantiza sus 52 votos aunque todavía no hay acuerdo de gobierno. Con los del PP y UPN suman 186, diez más que la mayoría absoluta. El debate será el 12 y el 13 de enero.",
+ "cuerpo": [
+  {
+   "p": "El rey Felipe VI propuso este martes 29 de diciembre a Alberto Núñez Feijóo, líder del Partido Popular (PP), como candidato a presidir el Gobierno de España. Se lo comunicó a la presidenta del Congreso, Cayetana Álvarez de Toledo, al cierre de la ronda de consultas con los partidos, un mes después de las elecciones generales del 29 de noviembre."
+  },
+  {
+   "h": "¿Cómo quedó el Congreso?"
+  },
+  {
+   "p": "El PP tiene 132 diputados y Unión del Pueblo Navarro (UPN), con el que fue en lista conjunta en Navarra, 2. El PSOE quedó segundo con 117 y Vox, tercero, con 52. Son los números que incluyen el voto de los españoles en el exterior: en el primer recuento, el PSOE tenía 116."
+  },
+  {
+   "g": "hemiciclo",
+   "titulo": "Sin Vox, Feijóo no llega a la mayoría absoluta",
+   "sub": "Diputados del Congreso tras las elecciones del 29 de noviembre de 2026, con el voto exterior",
+   "fuente": "Demócrata",
+   "partes": [
+    {
+     "n": "PP y UPN",
+     "v": 134
+    },
+    {
+     "n": "PSOE",
+     "v": 117
+    },
+    {
+     "n": "Vox",
+     "v": 52
+    },
+    {
+     "n": "Otros partidos",
+     "v": 47
+    }
+   ],
+   "total": 350,
+   "centro": "176",
+   "pie": "mayoría absoluta"
+  },
+  {
+   "p": "Para ser investido en la primera votación, Feijóo necesita 176 de los 350 votos. Con Vox, el PP llega a 184; si se suma UPN, que también anunció su apoyo, son 186."
+  },
+  {
+   "h": "¿Qué dijo Vox?"
+  },
+  {
+   "p": "El líder de Vox, Santiago Abascal, confirmó que sus diputados votarán a favor de Feijóo. Según Abascal, la investidura «va a producirse en cualquier circunstancia», más allá de cómo terminen las negociaciones."
+  },
+  {
+   "p": "Pero PP y Vox todavía no cerraron un acuerdo. Abascal deja abiertas tres posibilidades: entrar en una coalición, apoyar desde afuera con un pacto de legislatura o respaldar solo la investidura. Feijóo prefiere un gobierno de coalición."
+  },
+  {
+   "p": "Abascal reconoció que hay posiciones distantes. Una es la política internacional: tras el ataque de Estados Unidos a Cuba, Feijóo pidió contención y respeto al derecho internacional, mientras que Abascal respaldó a la administración de Donald Trump. También negocian la «prioridad nacional» en el acceso a las ayudas públicas, que pide Vox."
+  },
+  {
+   "h": "¿Qué viene ahora?"
+  },
+  {
+   "p": "El debate empieza el 12 de enero y la votación será el 13. Si Feijóo no reúne 176 votos, hay una segunda votación 48 horas después, en la que alcanza con más votos a favor que en contra. Mientras tanto, Pedro Sánchez, del PSOE, sigue como presidente en funciones."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "De las elecciones a la investidura, en seis semanas",
+   "sub": "Fechas clave, 2026 y 2027",
+   "fuente": "Infobae, Mundiario y Vozpópuli",
+   "items": [
+    {
+     "f": "29 de noviembre",
+     "t": "Elecciones generales: gana el PP y Vox queda tercero."
+    },
+    {
+     "f": "23 de diciembre",
+     "t": "Se constituyen las nuevas Cortes; Álvarez de Toledo preside el Congreso."
+    },
+    {
+     "f": "28 y 29 de diciembre",
+     "t": "El rey recibe a los partidos y propone a Feijóo como candidato."
+    },
+    {
+     "f": "12 y 13 de enero",
+     "t": "Debate y votación de investidura."
+    }
+   ]
+  }
+ ],
+ "datos": [
+  {
+   "valor": "186",
+   "texto": "votos suman PP, UPN y Vox, diez más que la mayoría absoluta"
+  },
+  {
+   "valor": "52",
+   "texto": "diputados tiene Vox, sin los que Feijóo no llega a 176"
+  },
+  {
+   "valor": "12 y 13",
+   "texto": "de enero: debate y votación de investidura"
+  }
+ ],
+ "secciones": [
+  "politica"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "fuentes": [
+  {
+   "medio": "Infobae España",
+   "titulo": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para los días 12 y 13 de enero",
+   "url": "https://www.infobae.com/espana/2026/12/29/cayetana-alvarez-de-toledo-convoca-la-investidura-de-feijoo-para-los-dias-12-y-13-de-enero/",
+   "fecha": "2026-12-29"
+  },
+  {
+   "medio": "Mundiario",
+   "titulo": "El Rey propone a Feijóo para la investidura con los 52 votos de Vox garantizados",
+   "url": "https://mundiario.com/politica/rey-propone-feijoo-investidura-52-votos-vox-garantizados/20261229150159461191.html",
+   "fecha": "2026-12-29"
+  },
+  {
+   "medio": "HerQles",
+   "titulo": "Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero con 186 apoyos",
+   "url": "https://herqles.com/2026/12/29/investidura-feijoo-12-13-enero-congreso/",
+   "fecha": "2026-12-29"
+  },
+  {
+   "medio": "elDiario.es",
+   "titulo": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
+   "url": "https://eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
+   "fecha": "2026-12-29"
+  },
+  {
+   "medio": "Los Andes",
+   "titulo": "España: el rey Felipe VI propuso a Feijóo como presidente y Vox confirmó los votos necesarios",
+   "url": "https://www.losandes.com.ar/mundo/espana-el-rey-felipe-vi-propuso-feijoo-como-presidente-y-vox-confirmo-los-votos-necesarios-n6019603",
+   "fecha": "2026-12-29"
+  },
+  {
+   "medio": "Demócrata",
+   "titulo": "El nuevo resultado del 29N tras el voto CERA: 132 escaños del PP, 117 del PSOE y 52 de Vox",
+   "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/",
+   "fecha": "2026-12-05"
+  },
+  {
+   "medio": "Vozpópuli",
+   "titulo": "Las Navidades de Feijóo: consultas con el Rey, negociaciones con Vox e investidura en enero",
+   "url": "https://www.vozpopuli.com/espana/politica/las-navidades-de-feijoo-consultas-con-el-rey-negociaciones-con-vox-e-investidura-en-enero.html",
+   "fecha": "2026-12-24"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "ESP"
+  ],
+  "puntos": [
+   [
+    -3.697,
+    40.416
+   ]
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhixcMvhiiO/",
+ "youtube": "z2_mAphk_y0"
+}
