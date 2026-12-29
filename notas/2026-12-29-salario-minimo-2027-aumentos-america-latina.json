@@ -1,0 +1,204 @@
+{
+ "tipo": "placa",
+ "slug": "salario-minimo-2027-aumentos-america-latina",
+ "fecha": "2026-12-29",
+ "hora": "11:30",
+ "etiqueta": "Economía, América Latina",
+ "titulo": "Salario mínimo 2027: México sube 10,5 % y Colombia 10,1 %, los mayores aumentos anuales ya oficiales",
+ "bajada": "Desde el 1 de enero rigen nuevos mínimos en varios países de América Latina. Guatemala sube hasta 8 %, Brasil 7,5 %, Uruguay 7 % en dos tramos y Ecuador 3,7 %.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "MEX",
+   "COL",
+   "BRA",
+   "URY",
+   "ECU"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "10,5 %",
+   "texto": "aumento en México: 348,12 pesos por día"
+  },
+  {
+   "valor": "R$ 1.743",
+   "texto": "nuevo salario mínimo mensual de Brasil"
+  },
+  {
+   "valor": "US$ 500",
+   "texto": "salario básico de Ecuador en 2027"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Desde el viernes 1 de enero de 2027 rigen nuevos salarios mínimos en varios países de América Latina. Entre los aumentos anuales ya oficiales, México encabeza la lista con 10,5 % y Colombia lo sigue con 10,1 %. Brasil sube 7,5 %, Uruguay 7 % repartido en dos tramos y Ecuador 3,7 %."
+  },
+  {
+   "g": "barras",
+   "titulo": "México y Colombia, con los aumentos más altos",
+   "sub": "Aumento del salario mínimo para 2027 en cinco países, en %",
+   "fuente": "decretos y resoluciones oficiales, noviembre y diciembre de 2026",
+   "items": [
+    {
+     "n": "México",
+     "v": 10.5,
+     "t": "10,5 %",
+     "d": true,
+     "b": "mx"
+    },
+    {
+     "n": "Colombia",
+     "v": 10.1,
+     "t": "10,1 %",
+     "d": true,
+     "b": "co"
+    },
+    {
+     "n": "Brasil",
+     "v": 7.5,
+     "t": "7,5 %",
+     "b": "br"
+    },
+    {
+     "n": "Uruguay",
+     "v": 7,
+     "t": "7 %",
+     "b": "uy"
+    },
+    {
+     "n": "Ecuador",
+     "v": 3.7,
+     "t": "3,7 %",
+     "b": "ec"
+    }
+   ]
+  },
+  {
+   "h": "Cuánto queda en cada país"
+  },
+  {
+   "li": "México: el mínimo general pasa de 315,04 a 348,12 pesos por día (unos 10.588 pesos por mes), según la resolución publicada en el Diario Oficial de la Federación. En la frontera norte, donde el mínimo es más alto, sube 5 %."
+  },
+  {
+   "li": "Colombia: pasa de 1.750.905 a 1.927.746 pesos por mes, tras el primer acuerdo entre Gobierno, empresarios y la mayoría de las centrales sindicales en tres años. La central CUT no lo acompañó y pedía una suba mayor."
+  },
+  {
+   "li": "Brasil: sube de 1.621 a 1.743 reales por mes, según el decreto publicado el 24 de diciembre."
+  },
+  {
+   "li": "Uruguay: llega a 26.300 pesos en enero (3,6 % más) y a 27.150 en julio (otro 3,2 %)."
+  },
+  {
+   "li": "Ecuador: el salario básico pasa de 482 a 500 dólares, por un decreto del presidente Daniel Noboa."
+  },
+  {
+   "g": "columnas",
+   "titulo": "México: el aumento de 2027 es menor que los dos anteriores",
+   "sub": "Aumento anual del salario mínimo general, en %",
+   "fuente": "Líder Empresarial, con datos oficiales",
+   "items": [
+    {
+     "n": "2025",
+     "v": 12,
+     "t": "12 %"
+    },
+    {
+     "n": "2026",
+     "v": 13,
+     "t": "13 %"
+    },
+    {
+     "n": "2027",
+     "v": 10.5,
+     "t": "10,5 %",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Qué significa y qué no"
+  },
+  {
+   "p": "El porcentaje mide cuánto sube el salario en la moneda de cada país, no cuánto se puede comprar con él: un aumento alto puede quedar compensado por una inflación alta. En México, el ajuste de 2027 es el menor desde 2019. En Brasil, el reajuste también eleva las jubilaciones y los beneficios atados al mínimo."
+  },
+  {
+   "p": "En Guatemala, el Gobierno decretó un 8 % para las actividades no agrícolas y un 6 % para el campo, la exportación y la maquila. Costa Rica sube 1,7 %."
+  },
+  {
+   "h": "Quiénes quedan fuera de la comparación"
+  },
+  {
+   "p": "Argentina no entra en la lista porque actualiza su mínimo mes a mes: ya fijó montos de enero a abril. Chile lo reajusta en enero según la inflación acumulada entre mayo y diciembre, que todavía no se conoce. Panamá mantiene en 2027 los valores vigentes y Paraguay hizo su último ajuste en julio de 2026."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Por Esto",
+   "titulo": "Es oficial: salario mínimo en México subirá a 348.12 pesos diarios en 2027; DOF publica aumento",
+   "url": "https://www.poresto.com/mexico/2026/12/22/es-oficial-salario-minimo-mexico-subira-pesos-diarios-dof-publica-aumento.amp.html",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "Líder Empresarial",
+   "titulo": "¿Cuánto aumentará el salario mínimo en 2027 en México?",
+   "url": "https://www.liderempresarial.com/sheinbaum-anuncia-aumento-de-10-5-al-salario-minimo-en-2027-superara-los-10-mil-pesos-mensuales/amp/",
+   "fecha": "07/12/2026"
+  },
+  {
+   "medio": "Portafolio",
+   "titulo": "Colombia rompe tres años sin concertación salarial: así quedó el aumento del salario mínimo para el próximo año",
+   "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
+   "fecha": "15/12/2026"
+  },
+  {
+   "medio": "Noticias RCN",
+   "titulo": "Gobierno expide el decreto con aumento del salario mínimo 2027 luego de llegar a un acuerdo",
+   "url": "https://www.noticiasrcn.com/economia/salario-minimo-2027-gobierno-expide-el-decreto-con-aumento-del-10-1-1094963",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "CNN Brasil",
+   "titulo": "Governo publica decreto e confirma salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027",
+   "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "IMPO (Uruguay)",
+   "titulo": "Decreto N° 333/026: Fijación de salario mínimo nacional. Enero 2027",
+   "url": "https://www.impo.com.uy/bases/decretos/333-2026",
+   "fecha": "23/12/2026"
+  },
+  {
+   "medio": "Extra",
+   "titulo": "Salario básico de $500 en Ecuador: ¿qué dice el decreto que firmó Daniel Noboa?",
+   "url": "https://www.extra.ec/noticia/economia/salario-basico-500-ecuador-dice-decreto-firmo-daniel-noboa-168720.html",
+   "fecha": "23/11/2026"
+  },
+  {
+   "medio": "Swissinfo (EFE)",
+   "titulo": "El Gobierno de Guatemala aumenta entre un 6 % y 8 % el salario mínimo para 2027",
+   "url": "https://www.swissinfo.ch/spa/el-gobierno-de-guatemala-aumenta-entre-un-6-%25-y-8-%25-el-salario-m%c3%adnimo-para-2027/92585502",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "La República",
+   "titulo": "Colombia se ubica entre los cinco salarios mínimos más altos de la región para 2027",
+   "url": "https://www.larepublica.co/globoeconomia/colombia-se-ubica-entre-los-cinco-salarios-minimos-mas-altos-de-la-region-para-2027-4551009",
+   "fecha": "21/12/2026"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "Salario mínimo 2027: qué países de América Latina ya definieron cuánto subirá y cuáles lo negocian",
+   "url": "https://www.bloomberglinea.com/latinoamerica/salario-minimo-2027-que-paises-de-america-latina-ya-definieron-cuanto-subira-y-cuales-lo-negocian/",
+   "fecha": "03/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhh0ZI6ngHs/"
+}
