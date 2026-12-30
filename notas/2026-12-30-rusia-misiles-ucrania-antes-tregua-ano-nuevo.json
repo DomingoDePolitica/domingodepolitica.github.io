@@ -1,0 +1,137 @@
+{
+ "tipo": "reel",
+ "slug": "rusia-misiles-ucrania-antes-tregua-ano-nuevo",
+ "fecha": "2026-12-30",
+ "hora": "12:30",
+ "etiqueta": "Geopolítica, Ucrania",
+ "titulo": "Rusia lanza unos 55 misiles y 350 drones sobre Ucrania horas antes de la tregua de Año Nuevo",
+ "bajada": "El ataque dejó al menos un muerto en las afueras de Kiev y más de 420.000 hogares sin luz. En Rusia, un ataque ucraniano mató a diez personas, según el gobernador de Kursk. La tregua de 48 horas empieza esta noche.",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "UKR"
+  ],
+  "puntos": [
+   [
+    30.52,
+    50.45
+   ]
+  ]
+ },
+ "datos": [
+  {
+   "valor": "55",
+   "texto": "misiles, 15 de ellos balísticos, según Ucrania"
+  },
+  {
+   "valor": "350",
+   "texto": "drones, aproximadamente, en el mismo ataque"
+  },
+  {
+   "valor": "420.000",
+   "texto": "hogares seguían sin luz, según Zelenski"
+  },
+  {
+   "valor": "48 h",
+   "texto": "dura la tregua de Año Nuevo, desde la noche del 30 de diciembre"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Rusia atacó Ucrania entre la noche del martes y la mañana del miércoles 30 de diciembre con unos 55 misiles y cerca de 350 drones, según la Fuerza Aérea ucraniana y el presidente Volodímir Zelenski. El ataque llegó pocas horas antes de una tregua de 48 horas por Año Nuevo, acordada con mediación de Estados Unidos."
+  },
+  {
+   "p": "Ucrania dice que derribó 310 drones y 38 misiles de crucero, pero solo dos de los 15 misiles balísticos. En las afueras de Kiev murió una persona en un ataque que incendió un depósito. En la capital hubo varios heridos y un misil alcanzó un edificio de servicios sociales, según el alcalde Vitali Klitschko."
+  },
+  {
+   "h": "Qué se vio afectado"
+  },
+  {
+   "p": "El blanco principal fue la red de energía. Zelenski habló de más de 420.000 hogares sin electricidad, y hubo cortes de emergencia en Kiev y en otras nueve regiones. En Krivói Rog, un apagón dejó bajo tierra a 223 mineros; todos fueron llevados a la superficie, según el alcalde Oleksandr Vilkul."
+  },
+  {
+   "h": "Qué dice Rusia"
+  },
+  {
+   "p": "El Ministerio de Defensa ruso sostuvo que atacó objetivos militares y energéticos: lugares de armado y depósito de drones en Kiev, una subestación eléctrica en la región de Leópolis y un barco al suroeste de Odesa. Las autoridades ucranianas no confirmaron los blancos militares."
+  },
+  {
+   "p": "También hubo víctimas del lado ruso. En Lgov, en la región de Kursk, un ataque ucraniano mató a diez personas, ocho civiles y dos policías, y dejó 27 heridos, según el gobernador Alexandr Jinshtéin. Son datos de cada parte, sin verificación independiente."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Tres treguas cortas, con ataques en el medio",
+   "sub": "Pausas acordadas entre Rusia y Ucrania por las fiestas",
+   "fuente": "AP, Reuters y Meduza",
+   "items": [
+    {
+     "f": "24 y 25 de diciembre",
+     "t": "Primera tregua, por Navidad. Las dos partes se acusaron de violarla."
+    },
+    {
+     "f": "26 de diciembre",
+     "t": "Vence la pausa y, en menos de una hora, Rusia vuelve a atacar Kiev."
+    },
+    {
+     "f": "30 de diciembre",
+     "t": "Ataque masivo sobre Ucrania. A la medianoche de Moscú (18:00 de Paraguay) empieza la segunda tregua, de 48 horas."
+    },
+    {
+     "f": "6 al 8 de enero",
+     "t": "Tercera tregua prevista, por la Navidad ortodoxa."
+    }
+   ]
+  },
+  {
+   "h": "El canje de prisioneros"
+  },
+  {
+   "p": "El mismo miércoles empezó en Bielorrusia la última etapa del mayor canje de la guerra. Rusia informó que cada parte entregó 350 prisioneros. El acuerdo prevé 700 por lado entre el miércoles y el jueves, con lo que el total de diciembre superaría los 3.400."
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "p": "No hay avances hacia un alto el fuego duradero. Zelenski afirmó que ataques como este le quitan sentido a la diplomacia y pidió más defensa aérea y sanciones. Falta ver si la tregua se cumple y si, cuando termine, vuelven los ataques, como pasó después de Navidad."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "AP (Spectrum News)",
+   "titulo": "Russia and Ukraine begin prisoner swap despite barrages and before brief ceasefire begins",
+   "url": "https://spectrumlocalnews.com/us/snplus/international/2026/12/30/russia-ukraine-prisoner-swap-barrages-ceasefire",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "Reuters (Cyprus Mail)",
+   "titulo": "Russia pounds Ukraine on eve of US-backed New Year truce",
+   "url": "https://cyprus-mail.com/2026/12/30/russia-pounds-ukraine-on-eve-of-us-backed-new-year-truce",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "The New Voice of Ukraine",
+   "titulo": "Russia launches massive missile attack on Ukraine hours before New Year's truce",
+   "url": "https://english.nv.ua/nation/russian-missile-barrage-hits-ukraine-hours-before-truce-50672029.html",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "HNGN",
+   "titulo": "Russia Pounds Ukraine's Grid Hours Before New Year Truce",
+   "url": "https://www.hngn.com/articles/274277/20261230/russia-pounds-ukraines-grid-hours-before-new-year-truce.htm",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "Meduza",
+   "titulo": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+   "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+   "fecha": "26/12/2026"
+  }
+ ],
+ "instagram": "https://www.instagram.com/reel/Dhks-qDBkhQ/",
+ "youtube": "tKMUVL-hwYs"
+}
