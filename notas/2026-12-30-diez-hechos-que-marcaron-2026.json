@@ -1,0 +1,236 @@
+{
+ "slug": "diez-hechos-que-marcaron-2026",
+ "fecha": "2026-12-30",
+ "hora": "19:30",
+ "etiqueta": "Geopolítica, Mundo",
+ "titulo": "Los 10 hechos que marcaron 2026: de la captura de Maduro al ataque de Estados Unidos en La Habana",
+ "bajada": "La guerra con Irán, la vuelta a la Luna, los terremotos en Venezuela, el cuarto mandato de Lula y un cambio de gobierno en Israel completan un año que termina con varias historias abiertas.",
+ "secciones": [
+  "geopolitica",
+  "politica"
+ ],
+ "regiones": [
+  "latam",
+  "eeuu",
+  "medio",
+  "europa"
+ ],
+ "datos": [
+  {
+   "valor": "3 de enero",
+   "texto": "Estados Unidos captura a Nicolás Maduro en Caracas"
+  },
+  {
+   "valor": "6.509",
+   "texto": "muertos por los dos terremotos del 24 de junio en Venezuela, según el balance oficial"
+  },
+  {
+   "valor": "56 a 44",
+   "texto": "mayoría demócrata en el Senado de Estados Unidos desde enero"
+  },
+  {
+   "valor": "Más de 3.400",
+   "texto": "prisioneros prevé el mayor canje entre Rusia y Ucrania, sumando los dos bandos"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El año 2026 empezó con una operación militar de Estados Unidos en Caracas y termina con otra en La Habana. En el medio hubo una guerra con Irán, la primera misión tripulada alrededor de la Luna desde 1972, una tragedia sísmica en Venezuela y cambios de poder en Brasil, Estados Unidos e Israel. Estos son los diez hechos que marcaron la agenda internacional."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Un año, diez hechos",
+   "sub": "Fechas de 2026",
+   "fuente": "NPR, AP, CBS News, Euronews, Excélsior, Al Jazeera e Infobae",
+   "items": [
+    {
+     "f": "3 de enero",
+     "t": "Estados Unidos captura a Nicolás Maduro en Caracas y lo traslada a Nueva York."
+    },
+    {
+     "f": "28 de febrero",
+     "t": "Estados Unidos e Israel atacan Irán; muere el líder supremo, Alí Jamenei."
+    },
+    {
+     "f": "1 al 10 de abril",
+     "t": "Artemis II lleva a cuatro astronautas alrededor de la Luna."
+    },
+    {
+     "f": "24 de junio",
+     "t": "Dos terremotos golpean Venezuela."
+    },
+    {
+     "f": "19 de julio",
+     "t": "España le gana 1-0 a Argentina la final del Mundial, en la prórroga."
+    },
+    {
+     "f": "25 de octubre",
+     "t": "Lula vence a Flávio Bolsonaro y logra un cuarto mandato."
+    },
+    {
+     "f": "3 de noviembre",
+     "t": "Los demócratas ganan la Cámara de Representantes y el Senado."
+    },
+    {
+     "f": "10 de diciembre",
+     "t": "Gadi Eisenkot asume como primer ministro de Israel."
+    },
+    {
+     "f": "Diciembre",
+     "t": "Rusia y Ucrania hacen su mayor canje de prisioneros."
+    },
+    {
+     "f": "28 de diciembre",
+     "t": "Estados Unidos ataca el puerto de La Habana y Cuba rompe relaciones."
+    }
+   ]
+  },
+  {
+   "h": "Dos operaciones militares en el Caribe"
+  },
+  {
+   "p": "El 3 de enero, fuerzas de Estados Unidos capturaron a Nicolás Maduro en Caracas y lo llevaron a Nueva York, donde enfrenta cargos de narcoterrorismo. En su primera audiencia se declaró no culpable. Casi un año después, el 28 de diciembre, Estados Unidos atacó el puerto de La Habana. Washington afirma que allí se fabricaban drones de ataque; el gobierno cubano lo niega y anunció la ruptura de relaciones diplomáticas. Hasta la tarde del 30 de diciembre no se habían informado nuevos ataques. Donald Trump habla de conversaciones muy buenas; La Habana no las confirmó y sostiene que no negocia bajo presión militar."
+  },
+  {
+   "h": "Irán: una guerra sin acuerdo"
+  },
+  {
+   "p": "El 28 de febrero, Estados Unidos e Israel atacaron Irán y los medios estatales iraníes confirmaron la muerte de su líder supremo, Alí Jamenei. Un entendimiento preliminar de junio se cayó en julio y diez meses después no hay acuerdo. Washington propuso este mes negociaciones directas; Teherán responde que no hablará mientras sigan las sanciones y el bloqueo naval, y pone condiciones para reabrir el estrecho de Ormuz, clave para el petróleo mundial."
+  },
+  {
+   "h": "Ciencia, deporte y una tragedia"
+  },
+  {
+   "p": "En abril, la misión Artemis II llevó a cuatro astronautas alrededor de la Luna, algo que no ocurría desde 1972. En junio, dos terremotos golpearon Venezuela; el balance oficial, actualizado en agosto, llegó a 6.509 muertos. En julio, España ganó su segundo Mundial al vencer 1-0 a Argentina en la prórroga."
+  },
+  {
+   "h": "Cambios de poder"
+  },
+  {
+   "p": "En Brasil, Lula da Silva venció en segunda vuelta a Flávio Bolsonaro, con cerca del 51,8 % de los votos, y consiguió un cuarto mandato, algo inédito en el país. En Estados Unidos, los demócratas ganaron las dos cámaras del Congreso en las elecciones de mitad de mandato, con 260 bancas de 435 en la Cámara de Representantes: desde enero, Trump gobernará con un Congreso opositor. En Israel, Gadi Eisenkot ganó el voto de confianza del Parlamento y reemplazó a Benjamín Netanyahu como primer ministro."
+  },
+  {
+   "g": "hemiciclo",
+   "titulo": "Los demócratas controlarán el Senado",
+   "sub": "Bancas del Senado de Estados Unidos desde enero de 2027. Los 56 incluyen a dos independientes aliados",
+   "fuente": "NBC News y Congress Countdown (AP)",
+   "partes": [
+    {
+     "n": "Demócratas",
+     "v": 56
+    },
+    {
+     "n": "Republicanos",
+     "v": 44
+    }
+   ],
+   "total": 100,
+   "centro": "56",
+   "pie": "bancas demócratas"
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "p": "Rusia y Ucrania pactaron en diciembre su mayor canje de prisioneros, con más de 3.400 personas sumando los dos bandos. Todavía no terminó: el 30 de diciembre volvieron 350 por cada lado y se espera otra entrega el 31. Tampoco hay acuerdo de paz. Varias de estas historias, del juicio a Maduro a la crisis entre Washington y La Habana, llegan abiertas a 2027."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "NPR (WGBH)",
+   "titulo": "Maduro and wife plead not guilty to narco-terrorism charges",
+   "url": "https://www.wgbh.org/news/2026-01-05/maduro-and-wife-plead-not-guilty-to-narco-terrorism-charges",
+   "fecha": "5/1/2026"
+  },
+  {
+   "medio": "AP (Fortune)",
+   "titulo": "Iranian Supreme Leader Khamenei dies after major attack by Israel and the U.S., Iranian state media confirms",
+   "url": "https://fortune.com/2026/02/28/iranian-supreme-leader-khamenei-dead-state-media-confirms-attack-israel-us/",
+   "fecha": "28/2/2026"
+  },
+  {
+   "medio": "Iran International",
+   "titulo": "Hormuz to reopen, talks to start if US accepts Iran’s 7 terms – state TV",
+   "url": "https://www.iranintl.com/en/202612286964",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "CBS News",
+   "titulo": "9 highlights from Artemis II's epic journey around the moon",
+   "url": "https://www.cbsnews.com/news/artemis-ii-moon-mission-highlights/",
+   "fecha": "10/4/2026"
+  },
+  {
+   "medio": "AP (Primera Hora)",
+   "titulo": "Venezuela: Aumenta a 6,509 la cifra de fallecidos por los dos terremotos del 24 de junio",
+   "url": "https://www.primerahora.com/noticias/mundo/notas/venezuela-aumenta-a-6509-la-cifra-de-fallecidos-por-los-dos-terremotos-del-24-de-junio/",
+   "fecha": "25/8/2026"
+  },
+  {
+   "medio": "Euronews",
+   "titulo": "España conquista el Mundial 2026 ante Argentina con un gol de Ferran Torres en la prórroga",
+   "url": "https://es.euronews.com/2026/07/19/espana-conquista-mundial-2026-ante-argentina-gol-ferran-torres",
+   "fecha": "19/7/2026"
+  },
+  {
+   "medio": "Excélsior",
+   "titulo": "Lula vence a Flávio Bolsonaro en el balotaje y logra histórico cuarto mandato",
+   "url": "https://www.excelsior.com.mx/internacional/lula-reeleccion-brasil",
+   "fecha": "25/10/2026"
+  },
+  {
+   "medio": "El Peruano",
+   "titulo": "Lula gana las elecciones presidenciales tras una remontada inédita ante Flávio Bolsonaro",
+   "url": "https://elperuano.pe/noticia/307591-lula-gana-las-elecciones-presidenciales-tras-una-remontada-inedita-ante-flavio-bolsonaro",
+   "fecha": "25/10/2026"
+  },
+  {
+   "medio": "Congress Countdown",
+   "titulo": "2026 Election Results: Democrats Win Both Chambers",
+   "url": "https://www.congresscountdown.com/elections/2026",
+   "fecha": "datos al 28/12/2026"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+   "url": "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "fecha": "10/12/2026"
+  },
+  {
+   "medio": "Infobae",
+   "titulo": "Rusia y Ucrania iniciaron la etapa final de su mayor canje de prisioneros de guerra: intercambiaron 350 por bando",
+   "url": "https://www.infobae.com/america/mundo/2026/12/30/rusia-y-ucrania-iniciaron-la-etapa-final-de-su-mayor-canje-de-prisioneros-de-guerra-intercambiaron-350-por-bando/",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "Diario Libre",
+   "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/28/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-ataque/3760156",
+   "fecha": "28/12/2026"
+  },
+  {
+   "medio": "Euronews",
+   "titulo": "Trump celebra unas \"conversaciones extremadamente buenas\" con Cuba tras los ataques de EE.UU.",
+   "url": "https://es.euronews.com/2026/12/30/trump-celebra-unas-muy-buenas-conversaciones-con-cuba-y-sugiere-que-las-armas-proceden-de-",
+   "fecha": "30/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "VEN",
+   "CUB",
+   "IRN"
+  ],
+  "puntos": [
+   [
+    -66.9,
+    10.5
+   ],
+   [
+    -82.36,
+    23.13
+   ]
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhlXmcJBxJ6/",
+ "youtube": "5LD-ojTci44"
+}
