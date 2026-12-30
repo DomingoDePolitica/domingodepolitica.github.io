@@ -1,0 +1,153 @@
+{
+ "tipo": "placa",
+ "slug": "cepal-crecimiento-2027-peru-argentina-mexico",
+ "fecha": "2026-12-30",
+ "hora": "11:30",
+ "etiqueta": "Economía, América Latina",
+ "titulo": "Crecimiento 2027: Perú y Argentina liderarían entre las grandes economías de América Latina, según la CEPAL",
+ "bajada": "La proyección de la CEPAL ubica a Perú con 3,3 % y a Argentina con 2,6 %, mientras Brasil, la mayor economía de la región, crecería 1,9 %.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "PER",
+   "ARG"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "3,3 %",
+   "texto": "crecimiento proyectado para Perú en 2027"
+  },
+  {
+   "valor": "1,9 %",
+   "texto": "proyección para Brasil, la más baja de las seis grandes"
+  },
+  {
+   "valor": "2,4 %",
+   "texto": "crecería América Latina y el Caribe en 2027"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Entre las seis mayores economías de América Latina, Perú sería la que más crezca en 2027, con 3,3 %, según el Balance Preliminar que la CEPAL presentó el 16 de diciembre. Lo siguen Argentina (2,6 %), México (2,3 %), Chile (2,2 %), Colombia (2,0 %) y Brasil (1,9 %)."
+  },
+  {
+   "g": "barras",
+   "titulo": "Perú y Argentina, al frente de las grandes economías en 2027",
+   "sub": "Proyección de crecimiento del PIB en 2027, en %",
+   "fuente": "CEPAL, Balance Preliminar 2026",
+   "items": [
+    {
+     "n": "Perú",
+     "v": 3.3,
+     "t": "3,3 %",
+     "d": true,
+     "b": "pe"
+    },
+    {
+     "n": "Argentina",
+     "v": 2.6,
+     "t": "2,6 %",
+     "d": true,
+     "b": "ar"
+    },
+    {
+     "n": "México",
+     "v": 2.3,
+     "t": "2,3 %",
+     "b": "mx"
+    },
+    {
+     "n": "Chile",
+     "v": 2.2,
+     "t": "2,2 %",
+     "b": "cl"
+    },
+    {
+     "n": "Colombia",
+     "v": 2.0,
+     "t": "2,0 %",
+     "b": "co"
+    },
+    {
+     "n": "Brasil",
+     "v": 1.9,
+     "t": "1,9 %",
+     "b": "br"
+    }
+   ]
+  },
+  {
+   "h": "Un 2027 algo mejor que 2026"
+  },
+  {
+   "p": "Para la región en conjunto, la CEPAL proyecta un crecimiento de 2,4 % en 2027, después de un 2026 estimado en 1,9 %. Entre las seis grandes, Chile y Argentina muestran el mayor repunte entre un año y otro: Chile pasaría de una caída de 0,5 % a un alza de 2,2 %, y Argentina, de 1,2 % a 2,6 %. Brasil, en cambio, se desaceleraría levemente, de 2,0 % a 1,9 %."
+  },
+  {
+   "p": "Fuera de las seis grandes, las proyecciones más altas para 2027 son las de Guyana (17 %), Venezuela (6,5 %) y Panamá (4,5 %), mientras que Cuba seguiría en contracción, con una caída de 5,2 %. República Dominicana crecería 4,4 %; Paraguay, 4,0 %; Ecuador, 2,4 %, y Uruguay, 1,8 %."
+  },
+  {
+   "g": "columnas",
+   "titulo": "La región aceleraría en 2027",
+   "sub": "Crecimiento del PIB de América Latina y el Caribe, en %",
+   "fuente": "CEPAL, Balance Preliminar 2026",
+   "items": [
+    {
+     "n": "2025",
+     "v": 2.4,
+     "t": "2,4 %"
+    },
+    {
+     "n": "2026 (estimado)",
+     "v": 1.9,
+     "t": "1,9 %"
+    },
+    {
+     "n": "2027 (proyección)",
+     "v": 2.4,
+     "t": "2,4 %",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Qué significa y qué no"
+  },
+  {
+   "p": "Son proyecciones, no resultados, y la CEPAL advierte que pueden cambiar por las tensiones geopolíticas, el encarecimiento de la energía, un crédito internacional más duro y los efectos de El Niño. Además, la comparación es solo entre las economías más grandes: países más chicos, como Guyana o Venezuela, tienen proyecciones mucho más altas, y una economía grande que crece poco puede sumar más producción que una chica que crece mucho."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "CEPAL",
+   "titulo": "Balance Preliminar de las Economías de América Latina y el Caribe, 2026",
+   "url": "https://repositorio.cepal.org/handle/11362/90570",
+   "fecha": "16/12/2026"
+  },
+  {
+   "medio": "Bloomberg Línea",
+   "titulo": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
+   "url": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "Forbes Perú",
+   "titulo": "Cepal proyecta que el Perú crecerá 3,3% en 2027: ¿cómo se ubica frente a la región?",
+   "url": "https://forbes.pe/economia-y-finanzas/2026-12-16/cepal-proyecta-que-el-peru-crecera-33-en-2027-como-se-ubica-frente-a-la-region/",
+   "fecha": "16/12/2026"
+  },
+  {
+   "medio": "Perú Retail",
+   "titulo": "Cepal estima que Perú crecerá 3,3% en 2027: ¿qué lugar ocuparía en la región?",
+   "url": "https://www.peru-retail.com/cepal-proyecta-que-la-economia-peruana-crecera-33-en-2027-y-advierte-riesgos-por-el-nino/",
+   "fecha": "17/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhkZXm-GPuQ/"
+}
