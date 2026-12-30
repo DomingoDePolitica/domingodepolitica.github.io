@@ -1,0 +1,165 @@
+{
+ "slug": "el-nino-lluvias-cosecha-soja-sudamerica",
+ "fecha": "2026-12-30",
+ "hora": "17:30",
+ "etiqueta": "Economía, Sudamérica",
+ "titulo": "El Niño llega a su etapa más fuerte y la lluvia complica la próxima cosecha de soja en Sudamérica",
+ "bajada": "Estados Unidos prevé un Niño fuerte o muy fuerte hasta marzo. En Paraguay llovió el doble de lo habitual y el temor es que el agua siga en plena cosecha.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "81 %",
+   "texto": "probabilidad de un Niño fuerte o muy fuerte entre enero y marzo, según la NOAA"
+  },
+  {
+   "valor": "+5 °C",
+   "texto": "anomalía del Pacífico frente a Perú y Ecuador en noviembre"
+  },
+  {
+   "valor": "800 mm",
+   "texto": "lluvia de octubre a principios de diciembre en las cuencas del Paraguay y el Paraná, el doble de lo habitual"
+  },
+  {
+   "valor": "12,6 millones de t",
+   "texto": "cosecha récord de soja de Paraguay en la campaña pasada"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El fenómeno de El Niño entra en su etapa más intensa y sus lluvias ya complican la próxima cosecha de soja en varios países de Sudamérica. El Centro de Predicción Climática de la NOAA, la agencia climática de Estados Unidos, estimó en su informe del 10 de diciembre una probabilidad del 81 % de que el fenómeno sea fuerte o muy fuerte entre enero y marzo de 2027. El pico llegaría en uno o dos meses y después se debilitaría."
+  },
+  {
+   "p": "El origen está en el océano: en noviembre, el Pacífico frente a Perú y Ecuador llegó a estar 5 °C por encima de lo normal. Ese calentamiento altera el régimen de lluvias de buena parte del continente."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Lo que viene con El Niño",
+   "sub": "Pronósticos oficiales para el verano 2026-2027",
+   "fuente": "NOAA y OMM; Ministerio de Agricultura y Ganadería de Paraguay y Capeco, citados por AFP y Mundo Agropecuario",
+   "items": [
+    {
+     "f": "Enero",
+     "t": "Pico probable de El Niño y comienzo de la cosecha de soja en Paraguay."
+    },
+    {
+     "f": "Hasta febrero",
+     "t": "Lluvias por encima de lo normal, según los pronósticos oficiales."
+    },
+    {
+     "f": "Febrero y marzo",
+     "t": "La mayor preocupación del Ministerio de Agricultura: que la lluvia siga en plena cosecha."
+    },
+    {
+     "f": "Hasta marzo",
+     "t": "El Niño seguiría fuerte o muy fuerte, con 81 % de probabilidad."
+    }
+   ]
+  },
+  {
+   "h": "Qué pasa en la región"
+  },
+  {
+   "p": "En Ecuador, las lluvias asociadas a El Niño ya causaron la pérdida de 28.634 hectáreas de cultivos, según el balance de la Secretaría Nacional de Gestión de Riesgos al 23 de diciembre. En Argentina, la Bolsa de Comercio de Rosario registra el mayor atraso de las últimas cinco campañas en la siembra de soja de segunda, por el exceso de agua: al 24 de diciembre faltaba sembrar el 42 % de la superficie prevista, unas 670.000 hectáreas."
+  },
+  {
+   "h": "Paraguay: el doble de lluvia"
+  },
+  {
+   "p": "Según Edgar Mayeregger, responsable de Gestión de Riesgos del Ministerio de Agricultura y Ganadería, entre octubre y principios de diciembre cayeron unos 800 milímetros en las cuencas de los ríos Paraguay y Paraná, el doble de lo habitual. El exceso de agua y la falta de sol afectan a los cultivos."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Paraguay recibió el doble de la lluvia habitual",
+   "sub": "Milímetros, de octubre a principios de diciembre de 2026, cuencas de los ríos Paraguay y Paraná (aproximado)",
+   "fuente": "Ministerio de Agricultura y Ganadería de Paraguay, citado por AFP",
+   "items": [
+    {
+     "n": "Lo habitual",
+     "v": 400,
+     "t": "≈ 400"
+    },
+    {
+     "n": "2026",
+     "v": 800,
+     "t": "≈ 800",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "En el campo, el problema es concreto. Con el suelo saturado, a las máquinas les cuesta entrar a fumigar y a controlar malezas; algunos productores usan drones, aunque hay pocos. En departamentos como San Pedro e Itapúa hay caminos rurales deteriorados y puentes caídos, según la Unión de Gremios de la Producción. Además, la crecida del Paraná ya impidió operar a varios puertos, según la Cámara Paraguaya de Exportadores y Comercializadores de Cereales y Oleaginosas (Capeco)."
+  },
+  {
+   "h": "Qué falta saber"
+  },
+  {
+   "p": "La cosecha empieza en enero y la etapa más intensa arrancaría en la segunda mitad del mes. Hay productores que ya reportan daños puntuales en zonas bajas, pero el Ministerio de Agricultura evitó pronosticar cuánto se podría perder y no hay una estimación para todo el país. El punto de partida es alto: la campaña pasada fue récord, con unos 12,6 millones de toneladas de soja, según Capeco."
+  },
+  {
+   "p": "La clave será el clima de las próximas semanas. El presidente de la Unión de Gremios de la Producción, Héctor Cristaldo, espera un enero lluvioso y una vuelta a condiciones normales recién en febrero. Si el agua sigue más allá, coincidiría con la cosecha."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "El Observador (AFP)",
+   "titulo": "Inundaciones por El Niño amenazan la cosecha de soja en Paraguay",
+   "url": "https://www.elobservador.com.uy/agro/inundaciones-el-nino-amenazan-la-cosecha-soja-paraguay-n6067571",
+   "fecha": "17/12/2026"
+  },
+  {
+   "medio": "Unión de Gremios de la Producción (UGP)",
+   "url": "https://www.ugp.org.py/2026/12/21/lluvias-complican-a-los-productores-caminos-destruidos-perdidas-y-preocupacion-por-la-cosecha/",
+   "fecha": "21/12/2026"
+  },
+  {
+   "medio": "The Watchers",
+   "url": "https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/",
+   "fecha": "10/12/2026"
+  },
+  {
+   "medio": "Meteored Chile",
+   "titulo": "NOAA actualiza El Niño Muy Fuerte: baja al 25 % la probabilidad de récord y qué implica para el verano en Chile",
+   "url": "https://www.meteored.cl/noticias/actualidad/noaa-actualiza-el-nino-muy-fuerte-baja-al-25-la-probabilidad-de-record-y-que-implica-para-el-verano-en-chile.html",
+   "fecha": "10/12/2026"
+  },
+  {
+   "medio": "La Capital",
+   "titulo": "Los excesos hídricos provocan el mayor atraso en la siembra de soja de segunda en cinco años",
+   "url": "https://www.lacapital.com.ar/agro/los-excesos-hidricos-provocan-el-mayor-atraso-la-siembra-soja-segunda-cinco-anos-n10299392.html",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Extra",
+   "titulo": "El Niño en Ecuador: las cifras que deja 2026 y el pronóstico de lluvias para fin de año",
+   "url": "https://www.extra.ec/noticia/ecuador/nino-ecuador-cifras-deja-2026-pronostico-lluvias-ano-171815.html",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Última Hora",
+   "titulo": "El Niño: Lluvias dificultan control de plagas y crece preocupación ante la cosecha de la soja",
+   "url": "https://www.ultimahora.com/el-nino-lluvias-dificultan-control-de-plagas-y-crece-preocupacion-ante-la-cosecha-de-la-soja",
+   "fecha": "25/12/2026"
+  },
+  {
+   "medio": "Mundo Agropecuario",
+   "titulo": "Las lluvias amenazan la próxima cosecha de soja paraguaya",
+   "url": "https://mundoagropecuario.com/paraguay-lluvias-amenazan-cosecha-soja/",
+   "fecha": "21/12/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "PRY",
+   "ARG",
+   "ECU",
+   "PER"
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhlKaqqPHMI/",
+ "youtube": "8b0bLr9BZUE"
+}
