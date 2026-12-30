@@ -1,0 +1,152 @@
+{
+ "tipo": "placa",
+ "slug": "brasil-ley-reciprocidad-union-europea-carne",
+ "fecha": "2026-12-30",
+ "hora": "09:00",
+ "etiqueta": "Economía, Brasil",
+ "titulo": "Brasil pide activar su ley de reciprocidad contra la Unión Europea por el veto a su carne",
+ "bajada": "Es la primera vez que el gobierno de Lula recurre a esta ley contra el bloque. Responde a las restricciones a carnes, miel y otros productos animales que rigen desde septiembre.",
+ "secciones": [
+  "economia",
+  "geopolitica"
+ ],
+ "regiones": [
+  "latam",
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "BRA"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "US$ 1.840 M",
+   "texto": "compró la UE a Brasil en productos pecuarios en 2025"
+  },
+  {
+   "valor": "3 de septiembre",
+   "texto": "empezaron a regir las restricciones europeas"
+  },
+  {
+   "valor": "12",
+   "texto": "senadores habían pedido una respuesta del gobierno"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Brasil dio el primer paso formal para aplicar medidas comerciales contra la Unión Europea. El Ministerio de Relaciones Exteriores y el de Agricultura presentaron el lunes 28 de diciembre un pedido conjunto para activar la Ley de Reciprocidad Económica, aprobada en 2025, en respuesta a las restricciones europeas a carnes, miel y otros productos de origen animal. El anuncio se conoció el martes 29."
+  },
+  {
+   "p": "Es la primera vez que la ley se dirige contra el bloque europeo. En agosto de 2025, el gobierno ya había iniciado un proceso con la misma norma por los aranceles de Estados Unidos."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Cómo se llegó al pedido de reciprocidad",
+   "sub": "Principales pasos del conflicto, 2026",
+   "fuente": "Painel Político, Exame, Canal Rural, O Tempo",
+   "items": [
+    {
+     "f": "12 de mayo",
+     "t": "La UE saca a Brasil de la lista de países que cumplen su reglamento sobre antimicrobianos en el ganado."
+    },
+    {
+     "f": "3 de septiembre",
+     "t": "Empiezan a regir las restricciones a carnes, miel y otros productos animales brasileños."
+    },
+    {
+     "f": "9 de diciembre",
+     "t": "Los países de la UE no alcanzan la mayoría necesaria para volver a habilitar la carne de ave y la miel de Brasil."
+    },
+    {
+     "f": "21 de diciembre",
+     "t": "El presidente del Senado, Davi Alcolumbre, envía al gobierno el pedido de respuesta de 12 senadores."
+    },
+    {
+     "f": "28 de diciembre",
+     "t": "Cancillería y Agricultura piden activar la Ley de Reciprocidad Económica."
+    }
+   ]
+  },
+  {
+   "h": "Qué reclama Brasil"
+  },
+  {
+   "p": "El gobierno sostiene que mantener las restricciones a la carne de ave y a la miel es injustificado, que faltan transparencia y previsibilidad y que el trato es discriminatorio. También afirma que una auditoría de los propios técnicos europeos tuvo un resultado ampliamente favorable."
+  },
+  {
+   "h": "Cuánto comercio está en juego"
+  },
+  {
+   "p": "La Unión Europea compró a Brasil unos 1.840 millones de dólares en productos pecuarios en 2025. La carne bovina y la de ave concentraron casi todo. Esa cifra es el total del sector antes de las restricciones, no una medición de las pérdidas."
+  },
+  {
+   "g": "burbujas",
+   "titulo": "La carne bovina y la de ave, lo que más vendía Brasil a la UE",
+   "sub": "Exportaciones de Brasil a la Unión Europea en 2025, en millones de dólares",
+   "fuente": "Agrostat, citado por SBT News",
+   "items": [
+    {
+     "n": "Carne bovina",
+     "v": 1050,
+     "t": "1.050",
+     "d": true
+    },
+    {
+     "n": "Carne de ave",
+     "v": 763,
+     "t": "763"
+    }
+   ]
+  },
+  {
+   "h": "Qué dice la Unión Europea"
+  },
+  {
+   "p": "Bruselas exige garantías sobre el uso de antimicrobianos en la producción animal, con requisitos que también rigen para los productores europeos. En septiembre, un portavoz calificó la medida como proporcional y no discriminatoria, y dijo que las ventas podrán reanudarse cuando Brasil demuestre que cumple."
+  },
+  {
+   "h": "Qué puede pasar ahora"
+  },
+  {
+   "p": "La ley permite responder con medidas comerciales cuando decisiones de otros países perjudican a Brasil. El pedido quedó en manos de un comité interministerial. Por ahora no hay ninguna medida concreta ni una lista de productos europeos alcanzados."
+  },
+  {
+   "p": "En paralelo, la habilitación de la carne de ave y la miel vuelve a tratarse en enero de 2027, en un comité de apelación de la Unión Europea."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "O Tempo",
+   "titulo": "Governo Lula aciona Lei de Reciprocidade contra União Europeia por restrições ao agro",
+   "url": "https://www.otempo.com.br/economia/2026/12/29/governo-lula-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro",
+   "fecha": "29/12/2026"
+  },
+  {
+   "medio": "Painel Político",
+   "titulo": "Veto a frango e mel leva Brasil a acionar reciprocidade contra a UE",
+   "url": "https://painelpolitico.com/brasil-aciona-lei-reciprocidade-uniao-europeia-veto-frango-mel",
+   "fecha": "29/12/2026"
+  },
+  {
+   "medio": "Exame",
+   "titulo": "Alcolumbre cobra reação do governo ao veto da UE à carne brasileira",
+   "url": "https://exame.com/agro/alcolumbre-veto-ue-carne-brasileira/",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "Canal Rural",
+   "titulo": "Senadores cobram reação do governo a restrições da União Europeia ao agro",
+   "url": "https://www.canalrural.com.br/politica/senadores-cobram-reacao-do-governo-a-restricoes-da-uniao-europeia-ao-agro/",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "SBT News",
+   "titulo": "União Europeia reage a possível reciprocidade do Brasil",
+   "url": "https://sbtnews.sbt.com.br/noticia/economia/uniao-europeia-reage-a-possivel-reciprocidade-do-brasil",
+   "fecha": "4/9/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhkZWHED-fo/"
+}
