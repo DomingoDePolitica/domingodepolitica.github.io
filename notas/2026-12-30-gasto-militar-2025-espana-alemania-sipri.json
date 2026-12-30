@@ -1,0 +1,203 @@
+{
+ "tipo": "placa",
+ "slug": "gasto-militar-2025-espana-alemania-sipri",
+ "fecha": "2026-12-30",
+ "hora": "16:30",
+ "etiqueta": "Geopolítica, Mundo",
+ "titulo": "España subió 50 % su gasto militar en 2025, el mayor salto entre los 15 países que más gastan",
+ "bajada": "El mundo llegó a un récord de 2,89 billones de dólares en defensa, según el SIPRI. Europa explicó buena parte del aumento, mientras que Estados Unidos, el que más gasta, lo bajó 7,5 %.",
+ "secciones": [
+  "geopolitica",
+  "economia"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "ESP",
+   "DEU"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "+50 %",
+   "texto": "subió el gasto militar de España en 2025"
+  },
+  {
+   "valor": "US$ 2,89 billones",
+   "texto": "gasto militar mundial, un récord"
+  },
+  {
+   "valor": "+14 %",
+   "texto": "creció el gasto de Europa"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "España aumentó 50 % su gasto militar en 2025, hasta 40.200 millones de dólares, según el Instituto Internacional de Estocolmo para la Investigación de la Paz (SIPRI). Es la mayor suba entre los 15 países que más gastan, un grupo en el que entró por primera vez, en el puesto 15. Superó el 2 % de su economía por primera vez desde 1994."
+  },
+  {
+   "g": "barras",
+   "titulo": "España encabeza las subas entre los grandes gastadores",
+   "sub": "Variación del gasto militar en 2025, en % (términos reales), países seleccionados",
+   "fuente": "SIPRI, abril de 2026",
+   "items": [
+    {
+     "n": "España",
+     "v": 50,
+     "t": "+50 %",
+     "d": true,
+     "b": "es"
+    },
+    {
+     "n": "Alemania",
+     "v": 24,
+     "t": "+24 %",
+     "d": false,
+     "b": "de"
+    },
+    {
+     "n": "Polonia",
+     "v": 23,
+     "t": "+23 %",
+     "b": "pl"
+    },
+    {
+     "n": "Ucrania",
+     "v": 20,
+     "t": "+20 %",
+     "b": "ua"
+    },
+    {
+     "n": "Italia",
+     "v": 20,
+     "t": "+20 %",
+     "b": "it"
+    },
+    {
+     "n": "Japón",
+     "v": 9.7,
+     "t": "+9,7 %",
+     "b": "jp"
+    },
+    {
+     "n": "India",
+     "v": 8.9,
+     "t": "+8,9 %",
+     "b": "in"
+    },
+    {
+     "n": "China",
+     "v": 7.4,
+     "t": "+7,4 %",
+     "b": "cn"
+    },
+    {
+     "n": "Rusia",
+     "v": 5.9,
+     "t": "+5,9 %",
+     "b": "ru"
+    },
+    {
+     "n": "Estados Unidos",
+     "v": -7.5,
+     "t": "−7,5 %",
+     "b": "us"
+    }
+   ]
+  },
+  {
+   "p": "Fuera de ese grupo hubo saltos mayores: Bélgica subió 59 % y Nigeria, 55 %, con presupuestos más chicos. Alemania aumentó 24 %, hasta 114.000 millones, quedó cuarta en el mundo y pasó el 2 % de su economía por primera vez desde 1990."
+  },
+  {
+   "h": "Quién gasta más"
+  },
+  {
+   "p": "Estados Unidos sigue primero por lejos, con 954.000 millones de dólares, aunque lo redujo 7,5 % porque en 2025 no aprobó nuevos paquetes de ayuda militar a Ucrania. China, segunda, gastó 336.000 millones y encadenó su 31.º año de subas. Rusia llegó a 190.000 millones. Los tres juntos suman el 51 % del total mundial."
+  },
+  {
+   "p": "La baja estadounidense puede durar poco: lo aprobado por el Congreso para 2026 ya supera el billón de dólares. En Europa, el gasto de los miembros de la OTAN creció en 2025 al ritmo más rápido desde 1953."
+  },
+  {
+   "g": "barras",
+   "titulo": "Europa fue la región que más aumentó",
+   "sub": "Variación del gasto militar en 2025, en %, por región",
+   "fuente": "SIPRI, abril de 2026",
+   "items": [
+    {
+     "n": "Europa",
+     "v": 14,
+     "t": "+14 %",
+     "d": true
+    },
+    {
+     "n": "África",
+     "v": 8.5,
+     "t": "+8,5 %"
+    },
+    {
+     "n": "Asia y Oceanía",
+     "v": 8.1,
+     "t": "+8,1 %"
+    },
+    {
+     "n": "Medio Oriente",
+     "v": 0.1,
+     "t": "+0,1 %"
+    },
+    {
+     "n": "América",
+     "v": -6.6,
+     "t": "−6,6 %"
+    }
+   ]
+  },
+  {
+   "h": "Qué significa y sus límites"
+  },
+  {
+   "p": "El gasto militar mundial creció 2,9 % en términos reales, su undécimo año seguido de subas, y equivale al 2,5 % de la economía global. Sin contar a Estados Unidos, el aumento fue de 9,2 %. En América el gasto cayó por la baja estadounidense; el Reino Unido (−2 %) e Israel (−4,9 %) también lo redujeron. Las cifras de varios países, como China y Rusia, son estimaciones del instituto, y un porcentaje alto puede partir de una base baja."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "SIPRI",
+   "titulo": "Global military spending rise continues as European and Asian expenditures surge",
+   "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge",
+   "fecha": "27/4/2026"
+  },
+  {
+   "medio": "SIPRI",
+   "titulo": "Trends in World Military Expenditure, 2025",
+   "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+   "fecha": "27/4/2026"
+  },
+  {
+   "medio": "elDiario.es",
+   "titulo": "El gasto militar español crece un 50% hasta los 40.200 millones de dólares, la mayor subida en el top 15 mundial",
+   "url": "https://www.eldiario.es/1_c903ad",
+   "fecha": "27/4/2026"
+  },
+  {
+   "medio": "Euronews",
+   "titulo": "España entra por primera vez en el top 15 mundial de gasto militar tras aumentar su inversión",
+   "url": "https://es.euronews.com/2026/04/27/espana-entra-por-primera-vez-top-15-mundial-gasto-militar-tras-aumentar-su-inversion",
+   "fecha": "27/4/2026"
+  },
+  {
+   "medio": "Defense News",
+   "titulo": "Global military spending surges and reaches record high",
+   "url": "https://www.defensenews.com/global/2026/04/27/global-military-spending-surges-and-reaches-record-high/",
+   "fecha": "27/4/2026"
+  },
+  {
+   "medio": "Ara",
+   "titulo": "España, por primera vez entre los 15 países que más gastan en defensa",
+   "url": "https://es.ara.cat/internacional/espana-primera-vez-15-paises-gastan-defensa_1_5720561.html",
+   "fecha": "27/4/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhkZcv0ncgI/"
+}
