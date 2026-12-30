@@ -1,0 +1,175 @@
+{
+ "tipo": "placa",
+ "slug": "ojivas-nucleares-rusia-estados-unidos-china-sipri",
+ "fecha": "2026-12-30",
+ "hora": "14:00",
+ "etiqueta": "Geopolítica, Mundo",
+ "titulo": "Armas nucleares: Rusia tiene casi nueve veces más ojivas que China, aunque Pekín amplía su arsenal más rápido",
+ "bajada": "Según el SIPRI, Rusia y Estados Unidos concentran la gran mayoría de las 12.187 ojivas del mundo; China tiene unas 620 y es la que más rápido suma.",
+ "secciones": [
+  "geopolitica"
+ ],
+ "regiones": [
+  "asia",
+  "europa",
+  "eeuu"
+ ],
+ "mapa": {
+  "paises": [
+   "RUS",
+   "CHN"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "5.420",
+   "texto": "ojivas nucleares de Rusia en enero de 2026"
+  },
+  {
+   "valor": "620",
+   "texto": "ojivas de China, unas 20 más que un año antes"
+  },
+  {
+   "valor": "12.187",
+   "texto": "ojivas en el mundo, entre nueve países"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Rusia tenía 5.420 ojivas nucleares en enero de 2026 y Estados Unidos, 5.042, según el anuario del Instituto Internacional de Estocolmo para la Investigación de la Paz (SIPRI). China, con unas 620, tiene casi nueve veces menos que Rusia, pero es el país que más rápido amplía su arsenal."
+  },
+  {
+   "g": "barras",
+   "titulo": "Rusia y Estados Unidos, muy por delante del resto",
+   "sub": "Inventario total estimado de ojivas nucleares, enero de 2026",
+   "fuente": "SIPRI Yearbook 2026",
+   "items": [
+    {
+     "n": "Rusia",
+     "v": 5420,
+     "t": "5.420",
+     "d": true,
+     "b": "ru"
+    },
+    {
+     "n": "Estados Unidos",
+     "v": 5042,
+     "t": "5.042",
+     "b": "us"
+    },
+    {
+     "n": "China",
+     "v": 620,
+     "t": "620",
+     "d": true,
+     "b": "cn"
+    }
+   ]
+  },
+  {
+   "h": "Por qué importa China"
+  },
+  {
+   "p": "El SIPRI estima que China sumó unas 20 ojivas en un año, que cargó cientos de misiles en tres campos de silos del norte y que sus ojivas desplegadas pasaron de 24 a 34."
+  },
+  {
+   "p": "El dato vuelve a cobrar interés por el informe anual del Pentágono sobre el poder militar chino, publicado el 29 de diciembre. Según el documento, el arsenal de Pekín creció levemente y sigue en el orden de las 600 ojivas, con un ritmo menor que en años anteriores. También sostiene que China desarrolla opciones para usar la fuerza sobre Taiwán si su conducción lo decide."
+  },
+  {
+   "h": "Menos ojivas en total, más listas para usarse"
+  },
+  {
+   "p": "Los nueve países con armas nucleares sumaban unas 12.187 ojivas en enero de 2026. El total sigue bajando, pero solo porque Rusia y Estados Unidos desmantelan ojivas retiradas, y el SIPRI advierte que esa tendencia puede revertirse en los próximos años. En cambio, crecen las desplegadas en misiles y aviones: son unas 4.012."
+  },
+  {
+   "g": "linea",
+   "titulo": "Rusia suma ojivas desplegadas desde 2022",
+   "sub": "Ojivas nucleares rusas desplegadas, estimación a enero de cada año",
+   "fuente": "SIPRI, citado por Kyiv Post y Ukrainska Pravda",
+   "items": [
+    {
+     "x": 0,
+     "n": "2022",
+     "v": 1588,
+     "t": "1.588"
+    },
+    {
+     "x": 1,
+     "n": "2023",
+     "v": 1674,
+     "t": "1.674"
+    },
+    {
+     "x": 2,
+     "n": "2024",
+     "v": 1710,
+     "t": "1.710"
+    },
+    {
+     "x": 3,
+     "n": "2025",
+     "v": 1718,
+     "t": "1.718"
+    },
+    {
+     "x": 4,
+     "n": "2026",
+     "v": 1796,
+     "t": "1.796"
+    }
+   ]
+  },
+  {
+   "h": "Qué mide el dato y qué no"
+  },
+  {
+   "p": "El inventario total incluye las ojivas desplegadas, las almacenadas y las retiradas que esperan su desmantelamiento; en Rusia, estas últimas son unas 1.020. Son estimaciones, porque la falta de transparencia de los países dificulta el cálculo. Aun si China superara las 1.000 ojivas hacia 2030, según el SIPRI tendría cerca de una cuarta parte de las reservas militares actuales de Rusia o de Estados Unidos."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "SIPRI",
+   "titulo": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now",
+   "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+   "fecha": "8/6/2026"
+  },
+  {
+   "medio": "SIPRI Yearbook 2026",
+   "titulo": "8. World nuclear forces",
+   "url": "https://www.sipri.org/yearbook/2026/08",
+   "fecha": "2026"
+  },
+  {
+   "medio": "Kyiv Post",
+   "titulo": "Russia's Deployed Nuclear Warheads Hit Post-2017 High",
+   "url": "https://www.kyivpost.com/post/84340",
+   "fecha": "12/9/2026"
+  },
+  {
+   "medio": "Ukrainska Pravda",
+   "titulo": "Russia deploys highest number of nuclear warheads in nine years – SIPRI",
+   "url": "https://www.pravda.com.ua/eng/news/2026/09/12/8053055/",
+   "fecha": "12/9/2026"
+  },
+  {
+   "medio": "Militarnyi",
+   "titulo": "China, Russia, and North Korea Increase Deployed Nuclear Warheads, NATO Holds Steady — SIPRI",
+   "url": "https://militarnyi.com/en/news/china-russia-and-north-korea-increase-deployed-nuclear-warheads-nato-holds-steady-sipri/",
+   "fecha": "13/9/2026"
+  },
+  {
+   "medio": "SBS News",
+   "titulo": "Pentagon: China Enhanced Joint Operations Capabilities Needed for Taiwan Invasion",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008917099",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "PRESS Insider",
+   "titulo": "Pentagon warns China's military expansion raises risk of crises",
+   "url": "https://pressinsider.com/policy/pentagon-china-military-power-report-2026/",
+   "fecha": "30/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhkZZITJean/"
+}
