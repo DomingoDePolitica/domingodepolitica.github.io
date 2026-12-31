@@ -1,0 +1,173 @@
+{
+ "slug": "mexico-servicio-universal-salud-urgencias-24-estados",
+ "fecha": "2026-12-31",
+ "hora": "19:30",
+ "etiqueta": "Sociedad, México",
+ "titulo": "México estrena el Servicio Universal de Salud: urgencias sin importar la afiliación en 24 estados",
+ "bajada": "Desde el 1 de enero, el IMSS, el ISSSTE y el IMSS-Bienestar atienden urgencias de cualquier persona en 24 estados. Ocho estados que administran su propio sistema quedan fuera de la primera etapa.",
+ "secciones": [
+  "sociedad",
+  "politica"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "24",
+   "texto": "estados donde arranca el Servicio Universal de Salud el 1 de enero"
+  },
+  {
+   "valor": "8",
+   "texto": "estados que quedan fuera de la primera etapa"
+  },
+  {
+   "valor": "1.315",
+   "texto": "consultorios sin turno previo que abren el lunes 4 de enero"
+  },
+  {
+   "valor": "079",
+   "texto": "línea para reportar si un hospital niega una urgencia"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El 1 de enero de 2027 empieza a funcionar en México el Servicio Universal de Salud. En su primera etapa, que abarca 24 estados, las urgencias se atienden en los hospitales del Instituto Mexicano del Seguro Social (IMSS), del instituto de los trabajadores del Estado (ISSSTE) y del IMSS-Bienestar sin importar a cuál de ellos esté afiliado el paciente, ni si tiene seguridad social. El Gobierno presentó el esquema el 30 de diciembre en la conferencia matutina de la presidenta Claudia Sheinbaum, con la exposición del subsecretario de Salud Eduardo Clark."
+  },
+  {
+   "h": "Qué cambia desde el 1 de enero"
+  },
+  {
+   "p": "La regla central es que nadie puede ser rechazado en una urgencia por no tener derechohabiencia. El Gobierno enumeró como ejemplos los infartos, los accidentes cerebrovasculares, las hemorragias, los traumatismos graves y las emergencias del embarazo. La atención de la urgencia es gratuita hasta el alta. Si un hospital la niega, el paciente puede reportarlo a la línea 079. Las unidades disponibles se consultan en el sitio sus.gob.mx."
+  },
+  {
+   "li": "Vacunación: cualquier vacuna del programa universal se puede aplicar en centros de las tres instituciones."
+  },
+  {
+   "li": "Continuidad de tratamientos: pacientes con cáncer, VIH, hemofilia, insuficiencia renal crónica o un trasplante pueden seguir en su hospital al menos un año aunque pierdan la afiliación, con posibilidad de prórroga."
+  },
+  {
+   "li": "Consultorios de primer contacto: abren el lunes 4 de enero, sin turno previo y sin costo. No reemplazan a las urgencias de los hospitales."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El sistema arranca por etapas durante 2027",
+   "sub": "Calendario anunciado por el Gobierno de México",
+   "fuente": "UnoTV, Infobae y La Opinión de Santiago",
+   "items": [
+    {
+     "f": "1 de enero",
+     "t": "Urgencias sin importar la afiliación, vacunación y continuidad de tratamientos en 24 estados."
+    },
+    {
+     "f": "4 de enero",
+     "t": "Abren 1.315 consultorios de primer contacto, sin turno previo."
+    },
+    {
+     "f": "Fin de enero",
+     "t": "El Gobierno prevé más de 6.000 consultorios."
+    },
+    {
+     "f": "Julio",
+     "t": "Segunda etapa: laboratorio, estudios de imagen y radioterapia."
+    }
+   ]
+  },
+  {
+   "h": "Cuántos consultorios y cuándo"
+  },
+  {
+   "p": "La red crece semana a semana: según el calendario oficial, arranca con 1.315 consultorios y debería superar los 6.000 a fines de enero. El Gobierno apunta a unos 12.000 durante 2027. La meta para enero se achicó: en agosto se habían anunciado 12.750 y en noviembre, 6.710, según el repaso de UnoTV. La mayoría va a atender de lunes a viernes de 8 a 16, y 766 abrirían todos los días de 8 a 20."
+  },
+  {
+   "g": "linea",
+   "titulo": "México prevé pasar de 1.315 a más de 6.000 consultorios en enero",
+   "sub": "Consultorios previstos del Servicio Universal de Salud, total acumulado, enero de 2027",
+   "fuente": "UnoTV e Infobae, con datos del Gobierno de México",
+   "items": [
+    {
+     "x": 4,
+     "n": "4 ene.",
+     "v": 1315,
+     "t": "1.315"
+    },
+    {
+     "x": 11,
+     "n": "11 ene.",
+     "v": 1757,
+     "t": "1.757"
+    },
+    {
+     "x": 18,
+     "n": "18 ene.",
+     "v": 4476,
+     "t": "4.476"
+    },
+    {
+     "x": 25,
+     "n": "25 ene.",
+     "v": 5504,
+     "t": "5.504"
+    },
+    {
+     "x": 31,
+     "n": "31 ene.",
+     "v": 6305,
+     "t": "6.305"
+    }
+   ]
+  },
+  {
+   "h": "Qué estados quedan afuera"
+  },
+  {
+   "p": "Jalisco, Nuevo León, Guanajuato, Chihuahua, Coahuila, Querétaro, Aguascalientes y Durango no entran en la primera etapa. El servicio arranca solo donde opera el IMSS-Bienestar, es decir, donde el Gobierno federal ya administra los servicios de salud que antes llevaban los estados. Los ocho pueden incorporarse mediante un convenio, y Sheinbaum dijo que los que quieran entrar pueden solicitarlo. No se anunció una fecha para ellos."
+  },
+  {
+   "h": "Qué falta saber"
+  },
+  {
+   "p": "El arranque es gradual y quedan puntos abiertos. Las reglas no aclaran cómo va a funcionar la atención de urgencias en los hospitales federales de los ocho estados que quedan afuera. También resta ver si los consultorios abren al ritmo previsto y cómo funciona en la práctica la compensación de gastos entre las instituciones, para la que se fijó una lista de costos."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Infobae",
+   "titulo": "Servicio Universal de Salud arranca el 1 de enero de 2027 en 24 estados: consultorios atenderán urgencias",
+   "url": "https://www.infobae.com/mexico/2026/12/30/servicio-universal-de-salud-arranca-el-1-de-enero-de-2027-en-24-estados-consultorios-atenderan-urgencias/",
+   "fecha": "30 de diciembre de 2026"
+  },
+  {
+   "medio": "UnoTV",
+   "titulo": "Servicio Universal de Salud inicia el 1 de enero en 24 estados con urgencias gratuitas, sin importar afiliación",
+   "url": "https://www.unotv.com/nacional/servicio-universal-salud-2027-consultorios-gratuitos-urgencias-imss-issste-estados/",
+   "fecha": "30 de diciembre de 2026"
+  },
+  {
+   "medio": "SinEmbargo",
+   "titulo": "Servicio Universal de Salud entrará en vigor el 1 de enero de 2027; ¿cómo funcionará?",
+   "url": "https://www.sinembargo.mx/4929454/servicio-universal-de-salud-entrara-en-vigor-el-1-de-enero-de-2027-como-funcionara/",
+   "fecha": "30 de diciembre de 2026"
+  },
+  {
+   "medio": "La Opinión de Santiago",
+   "titulo": "El Servicio Universal de Salud arranca el 1 de enero en 24 estados; Querétaro queda fuera y sin fecha",
+   "url": "https://laopiniondesantiago.com/salud/servicio-universal-salud-queretaro-fuera-24-estados",
+   "fecha": "30 de diciembre de 2026"
+  },
+  {
+   "medio": "El Independiente",
+   "titulo": "Servicio Universal de Salud iniciará en 24 estados el primero de enero",
+   "url": "https://elindependiente.mx/nacional/2026/12/30/servicio-universal-de-salud-iniciara-en-24-estados-el-primero-de-enero/",
+   "fecha": "30 de diciembre de 2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "MEX"
+  ],
+  "zoom": 1
+ },
+ "instagram": "https://www.instagram.com/reel/Dhn7SxbJyl-/",
+ "youtube": "zLuiMYaYdfk"
+}
