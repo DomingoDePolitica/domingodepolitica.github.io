@@ -1,0 +1,166 @@
+{
+ "tipo": "placa",
+ "slug": "trump-firma-ley-prohibe-autos-chinos-2042",
+ "fecha": "2026-12-31",
+ "hora": "14:00",
+ "etiqueta": "Geopolítica, Estados Unidos",
+ "titulo": "Trump firma la ley que prohíbe los autos chinos en Estados Unidos al menos hasta 2042",
+ "bajada": "La norma veta importar, fabricar y vender vehículos ligados a China, Rusia, Irán y Corea del Norte. Empieza a regir el 1 de enero de 2027 y se aplica por etapas al software y al hardware.",
+ "secciones": [
+  "geopolitica",
+  "economia"
+ ],
+ "regiones": [
+  "eeuu",
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "USA"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "2042",
+   "texto": "año mínimo hasta el que rige la prohibición"
+  },
+  {
+   "valor": "405 a 7",
+   "texto": "votación final en la Cámara de Representantes"
+  },
+  {
+   "valor": "4",
+   "texto": "países alcanzados: China, Rusia, Irán y Corea del Norte"
+  },
+  {
+   "valor": "US$ 1,5 M",
+   "texto": "multa mínima por infracción, o cinco veces el valor de la operación si es mayor"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Donald Trump firmó el miércoles 30 de diciembre la Ley de Seguridad de Vehículos Conectados, según informó la Casa Blanca. La norma prohíbe importar, fabricar y vender en Estados Unidos vehículos vinculados a China, Rusia, Irán y Corea del Norte durante al menos 15 años. El Departamento de Comercio puede otorgar excepciones y también extender la prohibición más allá de 2042."
+  },
+  {
+   "g": "hemiciclo",
+   "titulo": "Solo 7 representantes votaron en contra de vetar los autos chinos",
+   "sub": "Votos en la Cámara de Representantes, 17 de diciembre de 2026",
+   "partes": [
+    {
+     "n": "A favor",
+     "v": 405
+    },
+    {
+     "n": "En contra",
+     "v": 7
+    }
+   ],
+   "total": 412,
+   "centro": "405",
+   "pie": "votos a favor",
+   "fuente": "Motor1 y The Thursday Times"
+  },
+  {
+   "p": "El Senado había aprobado el texto un día antes, por consentimiento unánime. De los cuatro países, China es el único con una gran industria automotriz."
+  },
+  {
+   "h": "Qué prohíbe y desde cuándo"
+  },
+  {
+   "g": "tiempo",
+   "titulo": "La prohibición se aplica por etapas",
+   "sub": "Calendario previsto en la ley",
+   "fuente": "CarNewsChina, Motor1 y The Thursday Times",
+   "items": [
+    {
+     "f": "1 de enero de 2027",
+     "t": "Empiezan las restricciones a los vehículos. El software de conexión queda alcanzado desde los modelos 2027."
+    },
+    {
+     "f": "1 de enero de 2030",
+     "t": "Se suma el hardware de conexión para la mayoría de los vehículos."
+    },
+    {
+     "f": "31 de diciembre de 2032",
+     "t": "Llega el turno de los camiones pesados y los autobuses."
+    },
+    {
+     "f": "2042",
+     "t": "Plazo mínimo de la prohibición. Comercio puede extenderla."
+    }
+   ]
+  },
+  {
+   "p": "También quedan alcanzadas las automotrices de otros países con una participación importante de capital chino. El límite es de 25 % hasta fines de 2029 y baja a 20 % desde 2030. El Senado subió los dos topes cinco puntos. Con ese cambio, Mercedes-Benz, con cerca de 20 % en manos de dos accionistas chinos, queda apenas por debajo del límite."
+  },
+  {
+   "p": "La ley no obliga a retirar los vehículos que ya circulan."
+  },
+  {
+   "h": "Qué cambia si ya había aranceles"
+  },
+  {
+   "p": "Los autos eléctricos chinos ya pagaban aranceles de alrededor de 100 %. La diferencia es que ahora tampoco pueden fabricarse dentro del país, algo a lo que Trump había dicho en septiembre que no se opondría."
+  },
+  {
+   "h": "Qué dicen quienes la apoyan y quienes la critican"
+  },
+  {
+   "p": "Los impulsores sostienen que las cámaras, los sensores y la ubicación de los vehículos pueden enviar datos sensibles a China. La respaldaron el sindicato automotor UAW y la principal cámara de fabricantes. La senadora demócrata Elissa Slotkin afirmó que los autos chinos amenazan la supervivencia de la industria local."
+  },
+  {
+   "p": "Los críticos advierten que la medida limita la competencia y el acceso a eléctricos más baratos. El precio promedio publicado de un auto nuevo en Estados Unidos fue de 52.144 dólares en noviembre, según Catalyst IQ."
+  },
+  {
+   "h": "Cómo respondió China"
+  },
+  {
+   "p": "La Cancillería china expresó su “firme oposición” y acusó a Washington de estirar el concepto de seguridad nacional. Antes de la votación, Pekín había convocado a General Motors y a otras automotrices estadounidenses."
+  },
+  {
+   "p": "La firma llega días después de que los dos países extendieran por seis meses su tregua comercial. Falta saber si China tomará contramedidas y qué excepciones otorgará Comercio."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "USA Today vía Yahoo",
+   "titulo": "Trump signs Chinese car ban. What it means for US shoppers?",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-signs-chinese-car-ban-152629072.html",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "AFP vía Yahoo",
+   "titulo": "Trump signs bill banning Chinese car sales in US for 15 years",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-banning-chinese-082121511.html",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "Axios",
+   "titulo": "Trump locks in 15-year ban on Chinese cars",
+   "url": "https://www.axios.com/2026/12/31/trump-china-vehicle-auto-ban",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "The Thursday Times",
+   "titulo": "Trump signs law banning Chinese cars from US market until at least 2042",
+   "url": "https://thursdaytimes.com/2026/12/31/news/international/trump-signs-law-banning-chinese-cars-us-2042/",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "Korea JoongAng Daily (Reuters)",
+   "titulo": "U.S. Senate clears Chinese car ban through 2042",
+   "url": "https://www.koreajoongangdaily.com/world/us-senate-clears-chinese-car-ban-through-2042/13028536"
+  },
+  {
+   "medio": "CarNewsChina",
+   "url": "https://carnewschina.com/2026/12/17/us-senate-passes-amended-chinese-car-ban-bill-raising-ownership-limits-to-25-house-vote-next/",
+   "fecha": "17/12/2026"
+  },
+  {
+   "medio": "Motor1",
+   "url": "https://motor1.com/news/819289/connected-vehicle-security-act-scope/"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhm99jkmDdf/"
+}
