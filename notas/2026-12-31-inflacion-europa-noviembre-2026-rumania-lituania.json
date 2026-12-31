@@ -1,0 +1,218 @@
+{
+ "tipo": "placa",
+ "slug": "inflacion-europa-noviembre-2026-rumania-lituania",
+ "fecha": "2026-12-31",
+ "hora": "16:30",
+ "etiqueta": "Economía, Europa",
+ "titulo": "Rumania tiene la inflación más alta de la Unión Europea, con 6,7 %; Bulgaria y Lituania la siguen",
+ "bajada": "La inflación de la zona euro bajó a 3,7 % en noviembre, pero sigue muy por encima del 2,1 % de hace un año. Lituania, que preside la UE desde el 1 de enero, está entre las más altas.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "ROU",
+   "BGR",
+   "LTU"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "6,7 %",
+   "texto": "inflación anual de Rumania en noviembre, la más alta de la UE"
+  },
+  {
+   "valor": "3,7 %",
+   "texto": "inflación de la zona euro en noviembre"
+  },
+  {
+   "valor": "1,6 %",
+   "texto": "inflación anual de Suecia, la más baja de la UE"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Rumania registró en noviembre la inflación anual más alta de la Unión Europea: 6,7 %, según Eurostat. La siguen Bulgaria y Lituania, con 6,0 % cada una, Italia con 5,6 % y Bélgica con 5,1 %. En el otro extremo están Suecia (1,6 %), Chequia (2,0 %) y Eslovaquia (2,2 %)."
+  },
+  {
+   "g": "barras",
+   "titulo": "Rumania encabeza la inflación en la Unión Europea",
+   "sub": "Inflación anual de noviembre de 2026 (IPCA), en %",
+   "fuente": "Eurostat, 17/12/2026",
+   "items": [
+    {
+     "n": "Rumania",
+     "v": 6.7,
+     "t": "6,7 %",
+     "d": true,
+     "b": "ro"
+    },
+    {
+     "n": "Bulgaria",
+     "v": 6.0,
+     "t": "6,0 %",
+     "b": "bg"
+    },
+    {
+     "n": "Lituania",
+     "v": 6.0,
+     "t": "6,0 %",
+     "b": "lt"
+    },
+    {
+     "n": "Italia",
+     "v": 5.6,
+     "t": "5,6 %",
+     "b": "it"
+    },
+    {
+     "n": "Bélgica",
+     "v": 5.1,
+     "t": "5,1 %",
+     "b": "be"
+    },
+    {
+     "n": "España",
+     "v": 4.1,
+     "t": "4,1 %",
+     "b": "es"
+    },
+    {
+     "n": "Suecia",
+     "v": 1.6,
+     "t": "1,6 %",
+     "b": "se"
+    }
+   ]
+  },
+  {
+   "h": "Bajó, pero sigue alta"
+  },
+  {
+   "p": "La inflación de la zona euro bajó a 3,7 % en noviembre, desde 4,0 % en octubre. Un año antes estaba en 2,1 %. En el conjunto de la UE también fue de 3,7 %. Comparada con octubre, bajó en 18 países, se mantuvo en dos (Italia y Polonia) y subió en siete; el mayor aumento fue el de Suecia, que aun así conserva la tasa más baja."
+  },
+  {
+   "g": "columnas",
+   "titulo": "La zona euro, lejos del nivel de hace un año",
+   "sub": "Inflación anual de la zona euro, en %",
+   "fuente": "Eurostat, 17/12/2026",
+   "items": [
+    {
+     "n": "nov. 2025",
+     "v": 2.1,
+     "t": "2,1 %"
+    },
+    {
+     "n": "oct. 2026",
+     "v": 4.0,
+     "t": "4,0 %"
+    },
+    {
+     "n": "nov. 2026",
+     "v": 3.7,
+     "t": "3,7 %",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "La energía explica casi la mitad"
+  },
+  {
+   "p": "La energía costaba en noviembre 17,9 % más que un año antes. En octubre, esa suba era de 21,0 %, y ahí está la mayor parte del alivio. También se moderaron los servicios, de 3,3 % a 3,1 %. Sin contar energía, alimentos, alcohol ni tabaco, la inflación de la zona euro fue de 2,4 %."
+  },
+  {
+   "g": "barras",
+   "titulo": "La energía es lo que más empuja los precios en la zona euro",
+   "sub": "Aporte de cada rubro a la inflación anual de noviembre de 2026, en puntos porcentuales",
+   "fuente": "Eurostat, 17/12/2026",
+   "items": [
+    {
+     "n": "Energía",
+     "v": 1.63,
+     "t": "1,63",
+     "d": true
+    },
+    {
+     "n": "Servicios",
+     "v": 1.44,
+     "t": "1,44"
+    },
+    {
+     "n": "Alimentos, alcohol y tabaco",
+     "v": 0.3,
+     "t": "0,30"
+    },
+    {
+     "n": "Bienes industriales",
+     "v": 0.28,
+     "t": "0,28"
+    }
+   ]
+  },
+  {
+   "h": "Rumania baja; Lituania, Bulgaria e Italia suben en un año"
+  },
+  {
+   "p": "Rumania sigue primera, aunque su inflación era de 8,6 % en noviembre de 2025. En Lituania pasó en un año de 3,6 % a 6,0 %; en Bulgaria, que adoptó el euro en enero de 2026, de 3,7 % a 6,0 %, y en Italia, de 1,1 % a 5,6 %. Lituania preside el Consejo de la UE del 1 de enero al 30 de junio de 2027."
+  },
+  {
+   "p": "En España, el dato adelantado del INE para diciembre muestra una inflación de 3,5 %, medio punto menos que en noviembre, sobre todo por los combustibles. Con la medición europea, la que permite comparar, pasó de 4,1 % a 3,4 %. Son cifras provisionales: la definitiva está prevista para el 14 de enero."
+  },
+  {
+   "h": "Qué mide el dato"
+  },
+  {
+   "p": "Eurostat usa el índice de precios armonizado (IPCA), que se calcula con la misma metodología en todos los países; por eso puede diferir del índice nacional de cada uno. La tasa anual compara los precios con los del mismo mes del año anterior: que baje no significa que los precios bajen, sino que suben más despacio."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Agence Europe",
+   "titulo": "November 2026 euro area inflation confirmed at 3.7%",
+   "url": "https://agenceurope.eu/en/bulletin/article/14006/37/november-2026-euro-area-inflation-confirmed-at-37",
+   "fecha": "18/12/2026"
+  },
+  {
+   "medio": "Romania Journal",
+   "titulo": "Romania Posts Highest EU Inflation at 6.7% in November 2026",
+   "url": "https://www.romaniajournal.ro/business/financial/romania-posts-highest-eu-inflation-at-6-7-in-november-2026/",
+   "fecha": "17/12/2026"
+  },
+  {
+   "medio": "The Edge",
+   "titulo": "Euro Area Inflation Slows to 3.7% in November as Energy Prices Ease",
+   "url": "https://edgeconsultancykw.com/euro-area-inflation-slows-3-7-percent-november-2026/",
+   "fecha": "18/12/2026"
+  },
+  {
+   "medio": "GovtBudget",
+   "titulo": "Euro Area and EU Inflation Rate by Country",
+   "url": "https://govtbudget.com/eu-budget/inflation-rate",
+   "fecha": "23/12/2026"
+  },
+  {
+   "medio": "Capital",
+   "titulo": "El IPC baja al 3,5% en diciembre de 2026 mientras la inflación subyacente sigue en el 2,6%",
+   "url": "https://capital.es/economia/el-ipc-baja-al-3-5-en-diciembre-de-2026-mientras-la-inflacion-subyacente-sigue-en-el-2-6/245197",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "Estrella Digital",
+   "titulo": "El IPC baja al 3,5 % en diciembre, pero los precios siguen subiendo un 2,6 % sin energía ni alimentos frescos",
+   "url": "https://www.estrelladigital.es/economia/espana-cerraria-2026-inflacion-35-abaratamiento-carburantes/20261230121630456029.html",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "Ministerio de Finanzas de Lituania",
+   "titulo": "Lithuania takes over the ECOFIN on 1 January 2027: focus on Ukraine, European security, defence and competitiveness",
+   "url": "https://finmin.lrv.lt/en/news/lithuania-takes-over-the-ecofin-on-1-january-2027-focus-on-ukraine-european-security-defence-and-competitiveness-mw3Q",
+   "fecha": "11/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhm-CGwCUy-/"
+}
