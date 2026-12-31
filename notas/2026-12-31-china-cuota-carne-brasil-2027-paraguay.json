@@ -1,0 +1,230 @@
+{
+ "slug": "china-cuota-carne-brasil-2027-paraguay",
+ "fecha": "2026-12-31",
+ "hora": "17:30",
+ "etiqueta": "Economía, Paraguay y Brasil",
+ "titulo": "China reabre la cuota de carne para Brasil en 2027: qué puede cambiar para la carne paraguaya",
+ "bajada": "Brasil llenó en septiembre su cupo en China y este año vendió más carne a Estados Unidos y Chile, los dos principales compradores de Paraguay. El 1 de enero arranca una cuota nueva.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam",
+  "asia"
+ ],
+ "datos": [
+  {
+   "valor": "1.128.000 t",
+   "texto": "cuota de carne vacuna de Brasil en China para 2027"
+  },
+  {
+   "valor": "67 %",
+   "texto": "arancel total que paga en China la carne brasileña que supera la cuota"
+  },
+  {
+   "valor": "+56 %",
+   "texto": "carne que Brasil vendió a Estados Unidos entre enero y noviembre de 2026"
+  },
+  {
+   "valor": "78.800 t",
+   "texto": "carne vacuna paraguaya que compró Chile en once meses, el primer destino"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El 1 de enero de 2027 empieza a correr la nueva cuota de China para la carne vacuna importada. El cupo de Brasil sube a 1.128.000 toneladas, apenas un 2 % más que en 2026. Para Paraguay, el efecto es indirecto: cuando Brasil vende menos en China, puede buscar otros compradores, y dos de ellos son los principales destinos de la carne paraguaya."
+  },
+  {
+   "h": "Cómo funciona la cuota china"
+  },
+  {
+   "p": "Desde el 1 de enero de 2026, China aplica una salvaguardia a la carne vacuna importada: cada país tiene un volumen anual con el arancel habitual del 12 %, y lo que supera ese límite paga un recargo del 55 %. La medida está prevista por tres años, hasta fines de 2028."
+  },
+  {
+   "p": "Brasil completó su cuota de 2026, de 1.106.000 toneladas, según confirmó el Ministerio de Comercio chino el 29 de septiembre. Desde principios de octubre, la carne que excede ese volumen paga un arancel total del 67 %. Los embarques ya se habían frenado casi por completo en el tercer trimestre, a medida que se acercaba el tope."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Brasil llenó su cupo chino en nueve meses",
+   "sub": "Cuota de carne vacuna de Brasil en China",
+   "fuente": "CNN Brasil, Agência Brasil, Agrolink y TV Sim",
+   "items": [
+    {
+     "f": "1 de enero de 2026",
+     "t": "Empieza la salvaguardia china, con cuotas por país."
+    },
+    {
+     "f": "29 de septiembre",
+     "t": "China confirma que Brasil completó sus 1.106.000 toneladas."
+    },
+    {
+     "f": "Principios de octubre",
+     "t": "Lo que excede la cuota pasa a pagar 67 %."
+    },
+    {
+     "f": "Noviembre",
+     "t": "Se recuperan los embarques, con carne que llegará a China en 2027."
+    },
+    {
+     "f": "1 de enero de 2027",
+     "t": "Arranca la cuota nueva: 1.128.000 toneladas."
+    }
+   ]
+  },
+  {
+   "h": "Cuánto puede durar la cuota nueva"
+  },
+  {
+   "p": "Una parte del cupo de 2027 ya está comprometida: unas 300.000 toneladas embarcadas a fines de 2026 llegarán a China en enero y febrero, según TV Sim. En septiembre, la asociación de frigoríficos exportadores de Brasil, Abiec, calculó que la cuota podría agotarse entre marzo y abril. Una estimación del sector difundida en diciembre la estira hasta agosto. Son proyecciones: dependen del ritmo de embarques."
+  },
+  {
+   "h": "A dónde fue la carne brasileña"
+  },
+  {
+   "p": "Entre enero y noviembre de 2026, Brasil envió 381.900 toneladas a Estados Unidos y 153.700 a Chile, más que un año antes en los dos casos. A China fueron 1,10 millones de toneladas, contra 1,52 millones en 2025. En noviembre los envíos a China se recuperaron, a 140.100 toneladas, porque las empresas empezaron a programar carne para la cuota de 2027."
+  },
+  {
+   "g": "barras",
+   "titulo": "Brasil vendió menos carne a China y más a Estados Unidos y Chile",
+   "sub": "Variación de las toneladas exportadas, enero a noviembre de 2026 frente a 2025",
+   "fuente": "Abiec, publicado por Agrolink",
+   "items": [
+    {
+     "n": "Estados Unidos",
+     "b": "us",
+     "v": 56.2,
+     "t": "+56,2 %",
+     "d": true
+    },
+    {
+     "n": "Chile",
+     "b": "cl",
+     "v": 28.8,
+     "t": "+28,8 %",
+     "d": true
+    },
+    {
+     "n": "China",
+     "b": "cn",
+     "v": -27.9,
+     "t": "−27,9 %"
+    }
+   ]
+  },
+  {
+   "h": "Por qué importa para Paraguay"
+  },
+  {
+   "p": "Chile y Estados Unidos son los dos principales compradores de carne vacuna de Paraguay. China no figura entre los cinco primeros, así que la cuota pesa sobre todo por la carne brasileña que puede desviarse hacia esos mercados."
+  },
+  {
+   "g": "barras",
+   "titulo": "Los dos primeros compradores de la carne paraguaya",
+   "sub": "Carne vacuna sin menudencias, toneladas, enero a noviembre de 2026",
+   "fuente": "Banco Central del Paraguay, publicado por Forbes Paraguay",
+   "items": [
+    {
+     "n": "Chile",
+     "b": "cl",
+     "v": 78800,
+     "t": "78.800",
+     "d": true
+    },
+    {
+     "n": "Estados Unidos",
+     "b": "us",
+     "v": 54700,
+     "t": "54.700",
+     "d": true
+    },
+    {
+     "n": "Israel",
+     "b": "il",
+     "v": 37500,
+     "t": "37.500"
+    },
+    {
+     "n": "Taiwán",
+     "b": "tw",
+     "v": 32500,
+     "t": "32.500"
+    },
+    {
+     "n": "Canadá",
+     "b": "ca",
+     "v": 11100,
+     "t": "11.100"
+    }
+   ]
+  },
+  {
+   "p": "El gerente general de la Cámara Paraguaya de Carnes, Daniel Burt, ya había advertido a principios de septiembre, por el veto europeo a la carne brasileña, que cualquier mercado que se cierre para Brasil tiene impacto en Paraguay, y que lo más probable era que ese país apuntara a Chile y a Estados Unidos."
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "li": "Si Brasil reparte la cuota entre los exportadores, como propuso Abiec, para estirarla durante el año."
+  },
+  {
+   "li": "Cuándo se completa el cupo de 2027 y cuánta carne vuelve a buscar otros destinos."
+  },
+  {
+   "li": "Cómo responden los precios en Chile y Estados Unidos si crece la oferta brasileña."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "CNN Brasil",
+   "titulo": "China confirma que Brasil atingiu 100% da cota de carne bovina",
+   "url": "https://www.cnnbrasil.com.br/agro/china-confirma-que-brasil-atingiu-100-da-cota-de-carne-bovina/",
+   "fecha": "29 de septiembre de 2026"
+  },
+  {
+   "medio": "Agência Brasil",
+   "titulo": "Carne brasileira vai pagar tarifa de 67% para entrar na China",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/carne-brasileira-vai-pagar-tarifa-de-67-para-entrar-na-china",
+   "fecha": "octubre de 2026"
+  },
+  {
+   "medio": "CNN Brasil",
+   "titulo": "Corrida para abastecer a China com carne bovina já começou",
+   "url": "https://www.cnnbrasil.com.br/agro/corrida-para-abastecer-a-china-com-carne-bovina-ja-comecou/",
+   "fecha": "17 de septiembre de 2026"
+  },
+  {
+   "medio": "The AgriBiz",
+   "titulo": "Em 2027, cota chinesa para carne pode durar só 3 meses, diz Abiec",
+   "url": "https://www.theagribiz.com/empresas/frigorificos/em-2027-cota-chinesa-para-carne-pode-durar-so-3-meses-diz-abiec",
+   "fecha": "17 de septiembre de 2026"
+  },
+  {
+   "medio": "TV Sim",
+   "titulo": "China fixa cota de carne bovina do Brasil para 2027",
+   "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/21/china-fixa-cota-carne-bovina-brasileira-2027-tarifa",
+   "fecha": "21 de diciembre de 2026"
+  },
+  {
+   "medio": "Agrolink",
+   "titulo": "Exportações de carne bovina crescem 26,6% em novembro",
+   "url": "https://www.agrolink.com.br/noticias/exportacoes-brasileiras-de-carne-bovina-crescem-26-6--em-relacao-a-outubro-e-somam-2-96-milhoes-de-toneladas-no-ano_522000.html",
+   "fecha": "7 de diciembre de 2026"
+  },
+  {
+   "medio": "La Política Online",
+   "titulo": "Por el veto europeo, Brasil apunta a los mercados ya conquistados por la carne paraguaya",
+   "url": "https://www.lapoliticaonline.com/paraguay/economia-py/por-el-veto-europeo-brasil-apunta-a-chile-y-eeuu-y-preocupa-a-los-exportadores-paraguayos-2189/",
+   "fecha": "2 de septiembre de 2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "BRA",
+   "PRY",
+   "CHL"
+  ],
+  "zoom": 1
+ },
+ "instagram": "https://www.instagram.com/reel/Dhntwq6zeD0/",
+ "youtube": "gyr0Rla3qNA"
+}
