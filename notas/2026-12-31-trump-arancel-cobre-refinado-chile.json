@@ -1,0 +1,161 @@
+{
+ "tipo": "placa",
+ "slug": "trump-arancel-cobre-refinado-chile",
+ "fecha": "2026-12-31",
+ "hora": "09:00",
+ "etiqueta": "Economía, Estados Unidos",
+ "titulo": "Trump pone un arancel del 15 % al cobre refinado desde el 1 de enero: Chile, el principal proveedor",
+ "bajada": "La tasa sube al 30 % en 2028. Chile aporta el 46 % del cobre refinado que importa Estados Unidos, y el precio del metal saltó en Londres y Shanghái tras el anuncio.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "eeuu",
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "CHL",
+   "PER"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "15 %",
+   "texto": "arancel al cobre refinado desde el 1 de enero de 2027"
+  },
+  {
+   "valor": "30 %",
+   "texto": "la tasa prevista desde el 1 de enero de 2028"
+  },
+  {
+   "valor": "46 %",
+   "texto": "del cobre refinado que importa EE. UU. viene de Chile, según la consultora CRU"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El presidente de Estados Unidos, Donald Trump, firmó el 30 de diciembre una proclamación que impone un arancel del 15 % al cobre refinado importado, incluidas sus aleaciones, desde el 1 de enero de 2027. A partir del 1 de enero de 2028 la tasa será del 30 %. Se suma a los demás impuestos de importación que ya se pagan."
+  },
+  {
+   "g": "puntos",
+   "titulo": "Casi la mitad del cobre refinado que importa Estados Unidos es chileno",
+   "sub": "Parte de las importaciones de cobre refinado de EE. UU.",
+   "fuente": "CRU, citada por Reuters",
+   "n": 46,
+   "grande": "46 %",
+   "texto": "del cobre refinado que Estados Unidos compra en el exterior sale de Chile"
+  },
+  {
+   "h": "A quién le pega"
+  },
+  {
+   "p": "Chile es el principal proveedor. Lo siguen, en ese orden, Canadá, la República Democrática del Congo, Perú y México. La proclamación no exime a ningún país. Estados Unidos importa cerca de la mitad del cobre que consume cada año, y en 2026 las compras de refinado ya marcaron un récord."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Estados Unidos importó más cobre refinado que nunca en 2026",
+   "sub": "Importaciones de cobre refinado y aleaciones, en millones de toneladas",
+   "fuente": "Reuters, citada por Quartz",
+   "items": [
+    {
+     "n": "2025, año completo",
+     "v": 1.64,
+     "t": "1,64"
+    },
+    {
+     "n": "2026, enero a octubre",
+     "v": 1.79,
+     "t": "1,79",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Qué pasó con el precio"
+  },
+  {
+   "p": "El cobre llegó a subir 9,02 % en Londres y tocó en Shanghái el límite diario de suba, del 9 %. La medida tomó por sorpresa a parte del mercado, que daba por hecho que el metal refinado no iba a pagar arancel. Según CRU, Estados Unidos tiene almacenadas alrededor de 1,7 millones de toneladas, lo que alcanza para cerca de un año de consumo."
+  },
+  {
+   "h": "Por qué lo hace la Casa Blanca"
+  },
+  {
+   "p": "El Gobierno invoca la seguridad nacional: sostiene que el país depende demasiado del cobre importado y que perdió fundiciones. Hoy tiene dos en funcionamiento, de Freeport-McMoRan y Rio Tinto. El arancel también puede encarecer los insumos de los fabricantes de autos y de equipos eléctricos."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El camino del arancel al cobre",
+   "sub": "Fechas principales",
+   "fuente": "Casa Blanca y Reuters",
+   "items": [
+    {
+     "f": "Febrero de 2025",
+     "t": "Empieza la investigación por seguridad nacional."
+    },
+    {
+     "f": "Julio de 2025",
+     "t": "Trump fija un 50 % para ciertos productos de cobre."
+    },
+    {
+     "f": "30 de diciembre de 2026",
+     "t": "Firma el arancel al cobre refinado."
+    },
+    {
+     "f": "1 de enero de 2027",
+     "t": "Empieza a regir el 15 %."
+    },
+    {
+     "f": "1 de enero de 2028",
+     "t": "La tasa pasa al 30 %."
+    }
+   ]
+  },
+  {
+   "h": "Qué puede venir"
+  },
+  {
+   "p": "El texto habilita a negociar con los socios comerciales. Washington podrá suspender o modificar el arancel para los países con los que haya cerrado un acuerdo comercial antes del 1 de enero de 2028. CRU espera que Chile y otros proveedores pidan excepciones, y que durante 2027 siga llegando mucho cobre a Estados Unidos antes de que suba la tasa."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Casa Blanca",
+   "titulo": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "Casa Blanca",
+   "titulo": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "TimesLIVE (Reuters)",
+   "titulo": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-31-trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "Infobae (Reuters)",
+   "titulo": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "Quartz en Español",
+   "titulo": "Analistas del mercado del cobre reaccionan al arancel del 15% de EE. UU. sobre las importaciones de cobre refinado",
+   "url": "https://es.qz.com/analysts-react-trump-refined-copper-import-tariff-123126",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "BioBioChile",
+   "titulo": "Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile",
+   "url": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml",
+   "fecha": "31/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhm96aFH66z/"
+}
