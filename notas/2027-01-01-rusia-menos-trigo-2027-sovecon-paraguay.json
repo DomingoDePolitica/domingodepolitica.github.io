@@ -1,0 +1,154 @@
+{
+ "slug": "rusia-menos-trigo-2027-sovecon-paraguay",
+ "fecha": "2027-01-01",
+ "hora": "17:30",
+ "tipo": "reel",
+ "etiqueta": "Campo, Rusia y Paraguay",
+ "titulo": "Rusia sembraría mucho menos trigo en 2027: la cosecha sería la más baja desde 2021",
+ "bajada": "La consultora SovEcon proyecta 78,4 millones de toneladas, 10,2 millones menos que en 2026. Paraguay exportó unas 693.000 toneladas de trigo en 2026, casi todo a Brasil.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "europa",
+  "latam"
+ ],
+ "datos": [
+  {
+   "valor": "78,4 Mt",
+   "texto": "cosecha rusa de trigo proyectada para 2027 (SovEcon)"
+  },
+  {
+   "valor": "−10,2 Mt",
+   "texto": "frente a la estimación de 2026, de 88,6 millones de toneladas"
+  },
+  {
+   "valor": "693.000 t",
+   "texto": "de trigo exportó Paraguay en 2026, según Capeco"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Rusia, el mayor exportador de trigo del mundo, se encamina a una cosecha mucho más chica en 2027. La consultora rusa SovEcon proyecta unos 78,4 millones de toneladas, 10,2 millones menos que su estimación para 2026 (88,6 millones). Sería la producción más baja desde 2021 y quedaría cerca de 15 % por debajo del promedio de los últimos cinco años."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Rusia cosecharía 10,2 millones de toneladas menos de trigo",
+   "sub": "Cosecha de trigo de Rusia, en millones de toneladas. 2027: proyección",
+   "fuente": "SovEcon, vía Reuters y Agroexpert",
+   "items": [
+    {
+     "n": "2026 (estimación)",
+     "v": 88.6,
+     "t": "88,6"
+    },
+    {
+     "n": "2027 (proyección)",
+     "v": 78.4,
+     "t": "78,4",
+     "d": true
+    }
+   ]
+  },
+  {
+   "h": "Por qué se siembra menos"
+  },
+  {
+   "p": "La caída viene sobre todo del área. Según SovEcon, la superficie con trigo bajaría en 2 millones de hectáreas, hasta 23,7 millones, y en cuatro años se habría achicado alrededor de una quinta parte. El trigo de primavera pasaría de 9,7 a 8,4 millones de hectáreas, el área más chica desde 1922, y el de invierno, de 16 a 15,3 millones, la menor desde 2018."
+  },
+  {
+   "p": "Detrás hay un problema de rentabilidad: los precios del grano dentro de Rusia cayeron con fuerza y los costos subieron. Los productores recortan gastos en insumos, lo que dejaría los rendimientos algo por debajo de su tendencia. SovEcon advierte que, aun con un clima relativamente favorable, la caída puede ser importante."
+  },
+  {
+   "h": "Qué puede cambiar en el mercado"
+  },
+  {
+   "p": "En la Bolsa de Chicago, el trigo terminó 2026 cerca de 200 dólares por tonelada, alrededor de 30 % por debajo del máximo de fines de agosto. Si la oferta rusa baja, otros exportadores pueden ganar espacio en los mercados que hoy abastece Rusia."
+  },
+  {
+   "p": "Pero es una proyección, y no la única: otra consultora rusa, IKAR, calcula una cosecha de entre 80 y 87 millones de toneladas. Faltan meses para la siembra de primavera y el clima todavía puede mover el número."
+  },
+  {
+   "h": "Dónde queda Paraguay"
+  },
+  {
+   "p": "Paraguay exportó unas 693.000 toneladas de trigo en 2026, según la Cámara Paraguaya de Exportadores y Comercializadores de Cereales y Oleaginosas (Capeco). Su comprador casi exclusivo es Brasil: en la zafra 2025, que se embarcó entre octubre de 2025 y junio de 2026, se llevó el 99 % de 602.728 toneladas."
+  },
+  {
+   "g": "puntos",
+   "n": 99,
+   "grande": "99 de cada 100",
+   "texto": "toneladas de trigo paraguayo de la zafra 2025 fueron a Brasil",
+   "titulo": "Brasil compra casi todo el trigo de Paraguay",
+   "sub": "Exportaciones de la zafra 2025 (octubre de 2025 a junio de 2026)",
+   "fuente": "Capeco, vía Última Hora y Bichos de Campo"
+  },
+  {
+   "p": "En 2026 hubo además una novedad: por primera vez, Paraguay embarcó trigo hacia Argentina, 672 toneladas. La compra se explica por la calidad: la cosecha argentina fue récord, pero escaseaba el trigo apto para pan. Un menor volumen ruso no asegura por sí solo mejores precios para el trigo paraguayo, que depende sobre todo de la demanda brasileña."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "MarketScreener (Reuters)",
+   "titulo": "Sovecon consultancy says Russia's 2027 wheat crop expected at 78.4 mmt, down 10.2 mmt from 2026",
+   "url": "https://www.marketscreener.com/news/sovecon-consultancy-says-russia-s-2027-wheat-crop-expected-at-78-4-mmt-down-10-2-mmt-from-2026-ce7959d8da8bf321",
+   "fecha": "29/12/2026"
+  },
+  {
+   "medio": "Agroexpert",
+   "titulo": "SovEcon expects Russia's wheat harvest to fall by 11.5% in 2027",
+   "url": "https://agroexpert.press/en/news-en/sovecon-forecasts-an-11-5-fall-in-russias-wheat-harvest-in-2027",
+   "fecha": "29/12/2026"
+  },
+  {
+   "medio": "CNN Brasil",
+   "titulo": "Rússia pode perder um quinto da área de trigo em quatro anos, e ter a menor produção desde 2021",
+   "url": "https://www.cnnbrasil.com.br/agro/russia-pode-perder-um-quinto-da-area-de-trigo-em-quatro-anos-e-ter-a-menor-producao-desde-2021/",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "Charter97",
+   "titulo": "Spring Wheat Plantings In Russia Could Drop To Their Lowest Level Since The Famine Of 1922",
+   "url": "https://charter97.org/en/news/2026/12/30/710562",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "XTB",
+   "titulo": "El trigo se mantiene cerca de mínimos de varios meses pese a la persistencia de los riesgos de oferta",
+   "url": "https://www.xtb.com/es/analisis-de-mercado/el-trigo-se-mantiene-cerca-de-minimos-de-varios-meses-pese-a-la-persistencia-de-los-riesgos-de-oferta",
+   "fecha": "30/12/2026"
+  },
+  {
+   "medio": "La Nación (Paraguay)",
+   "titulo": "Paraguay cierra 2026 con 16 millones de toneladas de granos exportados",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/17/paraguay-cierra-2026-con-16-millones-de-toneladas-de-granos-exportados/",
+   "fecha": "17/12/2026"
+  },
+  {
+   "medio": "Última Hora",
+   "titulo": "Envíos de trigo crecen 30% y superan los USD 92 millones",
+   "url": "https://www.ultimahora.com/envios-de-trigo-crecen-30-y-superan-los-usd-92-millones",
+   "fecha": "23/07/2026"
+  },
+  {
+   "medio": "Bichos de Campo",
+   "titulo": "Histórico: Buscando abastecer a la industria con materia prima de calidad, Argentina importó por primera vez trigo desde… Paraguay",
+   "url": "https://bichosdecampo.com/historico-buscando-abastecer-a-la-industria-con-materia-prima-de-calidad-argentina-importo-por-primera-vez-trigo-desde-paraguay/",
+   "fecha": "22/07/2026"
+  },
+  {
+   "medio": "iProfesional",
+   "titulo": "Por qué Argentina tuvo que comprarle trigo de Paraguay por primera vez en la historia",
+   "url": "https://www.iprofesional.com/comex/460644-por-que-argentina-tuvo-que-comprarle-trigo-de-paraguay-por-primera-vez-en-la-historia",
+   "fecha": "27/07/2026"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "RUS"
+  ],
+  "zoom": 0.84
+ },
+ "instagram": "https://www.instagram.com/reel/DhqSfqnOGeL/",
+ "youtube": "fduwDjKmLDM"
+}
