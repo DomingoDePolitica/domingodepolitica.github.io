@@ -1,0 +1,172 @@
+{
+ "tipo": "placa",
+ "slug": "corea-del-sur-exportaciones-billon-dolares-chips",
+ "fecha": "2027-01-01",
+ "hora": "09:00",
+ "etiqueta": "Economía, Corea del Sur",
+ "titulo": "Corea del Sur superó el billón de dólares en exportaciones en 2026, impulsada por los chips",
+ "bajada": "Las ventas externas crecieron 68,2 %, el mayor salto desde 1973, según el dato preliminar del Gobierno. Los semiconductores se triplicaron y el país quedaría como cuarto exportador mundial.",
+ "datos": [
+  {
+   "valor": "1,19 billones",
+   "texto": "de dólares exportó Corea del Sur en 2026 (preliminar)"
+  },
+  {
+   "valor": "68,2 %",
+   "texto": "creció frente a 2025, el mayor salto desde 1973"
+  },
+  {
+   "valor": "534.200 M",
+   "texto": "de dólares vendió en semiconductores, el triple que un año antes"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Corea del Sur cerró 2026 con exportaciones por 1,19 billones de dólares, un 68,2 % más que en 2025, informó el 1 de enero el Ministerio de Comercio, Industria y Recursos. Es la primera vez que el país supera el billón de dólares en un año y el mayor aumento porcentual desde 1973. La cifra es preliminar."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Corea del Sur exportó 484.000 millones de dólares más que en 2025",
+   "sub": "Exportaciones anuales, en miles de millones de dólares",
+   "fuente": "Ministerio de Comercio de Corea del Sur",
+   "items": [
+    {
+     "n": "2025",
+     "v": 709.3,
+     "t": "709"
+    },
+    {
+     "n": "2026 (preliminar)",
+     "v": 1193.1,
+     "t": "1.193",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "La marca del billón se cruzó el 19 de noviembre. Antes, solo Alemania, Estados Unidos y China habían llegado a ese monto en un año."
+  },
+  {
+   "h": "¿Qué explica el salto?"
+  },
+  {
+   "p": "Los semiconductores. Las ventas de chips crecieron 208 % y llegaron a 534.200 millones de dólares, cerca del 45 % del total, por la demanda que genera la inteligencia artificial. Las computadoras también se dispararon: 62.900 millones, casi 358 % más. Los autos, en cambio, bajaron 1,3 %."
+  },
+  {
+   "g": "barras",
+   "titulo": "Los chips venden más de siete veces lo que los autos en Corea del Sur",
+   "sub": "Exportaciones de algunos rubros en 2026, en miles de millones de dólares",
+   "fuente": "Ministerio de Comercio de Corea del Sur, citado por Xinhua",
+   "items": [
+    {
+     "n": "Semiconductores",
+     "v": 534.2,
+     "t": "534,2",
+     "d": true
+    },
+    {
+     "n": "Autos",
+     "v": 71.1,
+     "t": "71,1"
+    },
+    {
+     "n": "Computadoras",
+     "v": 62.9,
+     "t": "62,9"
+    },
+    {
+     "n": "Autopartes",
+     "v": 20.5,
+     "t": "20,5"
+    },
+    {
+     "n": "Electrodomésticos",
+     "v": 6.7,
+     "t": "6,7"
+    }
+   ]
+  },
+  {
+   "p": "Diciembre fue récord mensual, con 141.300 millones de dólares, un 103,3 % más que un año antes."
+  },
+  {
+   "h": "¿A quién le vende?"
+  },
+  {
+   "p": "Las ventas a China se duplicaron, hasta 261.100 millones de dólares. A Estados Unidos crecieron 92 %, hasta 235.400 millones. El superávit con Washington llegó a 144.400 millones, contra 55.600 millones en 2024, el récord anterior."
+  },
+  {
+   "h": "¿Qué lugar ocupa en el mundo?"
+  },
+  {
+   "p": "El ministerio prevé que Corea del Sur quede como cuarto exportador mundial por primera vez, detrás de China, Estados Unidos y Alemania. En los primeros nueve meses del año figuraba quinta, según la Organización Mundial del Comercio. Las importaciones subieron 24,7 %, hasta 788.300 millones, y el superávit comercial total llegó a 404.800 millones, más de cuatro veces el récord anterior, de 95.200 millones en 2017."
+  },
+  {
+   "h": "¿Qué queda abierto?"
+  },
+  {
+   "p": "Cuánto dura el impulso de los chips. La asociación de comercio exterior surcoreana (KITA) proyecta exportaciones por 1,4 billones de dólares en 2027, un 18,6 % más, aunque advierte que los precios de los semiconductores son inciertos. El instituto estatal KIET es más cauto: calcula 1,32 billones y prevé una leve baja en el segundo semestre, en parte porque espera que se abaraten las memorias."
+  },
+  {
+   "p": "El Gobierno suma otros riesgos para este año: el proteccionismo en Estados Unidos y la Unión Europea, los cambios en las cadenas de suministro y la incertidumbre geopolítica."
+  }
+ ],
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "KOR"
+  ],
+  "zoom": 0.76
+ },
+ "fuentes": [
+  {
+   "medio": "Seoul Economic Daily",
+   "titulo": "Korea's 2026 Exports Hit $1.19 Trillion, Ranking 4th in World",
+   "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-reach-11931-trillion-seen-ranking-4th",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "Business Recorder (Reuters)",
+   "titulo": "South Korea exports post best year in more than half a century on AI boom",
+   "url": "https://www.brecorder.com/news/40456318/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "AJP",
+   "titulo": "Chip boom drives Korea's exports to record $1.19 trillion",
+   "url": "https://www.ajupress.com/view/20270101094709051",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "The Korea Times (Yonhap)",
+   "titulo": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+   "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "Xinhua",
+   "titulo": "S. Korea's 2026 exports hit record high of 1.19 tln USD on AI chip boom",
+   "url": "https://english.news.cn/20270101/fdc440646eb34017b23d8bead996601b/c.html",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "Infobae (EFE)",
+   "titulo": "Corea del Sur se convierte en la cuarta economía en exportar un billón de dólares anuales",
+   "url": "https://www.infobae.com/america/agencias/2026/11/19/corea-del-sur-se-convierte-en-la-cuarta-economia-en-exportar-un-billon-de-dolares-anuales/",
+   "fecha": "19/11/2026"
+  },
+  {
+   "medio": "The Nation Thailand",
+   "titulo": "South Korean exports forecast to reach a record US$1.4 trillion in 2027",
+   "url": "https://www.nationthailand.com/news/world/40074421",
+   "fecha": "8/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhpiv1ZHhQ-/"
+}
