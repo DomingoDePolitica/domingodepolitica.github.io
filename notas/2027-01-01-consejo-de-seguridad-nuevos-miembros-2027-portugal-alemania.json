@@ -1,0 +1,180 @@
+{
+ "tipo": "placa",
+ "slug": "consejo-de-seguridad-nuevos-miembros-2027-portugal-alemania",
+ "fecha": "2027-01-01",
+ "hora": "14:00",
+ "etiqueta": "Geopolítica, ONU",
+ "titulo": "Cinco países entran al Consejo de Seguridad de la ONU y Alemania, por primera vez, perdió la elección",
+ "bajada": "Portugal, Austria, Kirguistán, Zimbabue y Trinidad y Tobago ocupan desde el 1 de enero bancas por dos años. Portugal preside el Consejo en enero, con la crisis de Cuba abierta y la ONU a cargo de una secretaria general interina.",
+ "datos": [
+  {
+   "valor": "5",
+   "texto": "países entran como miembros no permanentes para 2027-2028"
+  },
+  {
+   "valor": "104",
+   "texto": "votos sacó Alemania; Austria, que ganó el último lugar de su grupo, tuvo 131"
+  },
+  {
+   "valor": "15",
+   "texto": "miembros tiene el Consejo: 5 permanentes con veto y 10 electos"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Desde este 1 de enero, Portugal, Austria, Kirguistán, Zimbabue y Trinidad y Tobago integran el Consejo de Seguridad de la ONU como miembros no permanentes, por el período 2027-2028. La Asamblea General los eligió el 3 de junio de 2026. Reemplazan a Dinamarca, Grecia, Pakistán, Somalia y Panamá, cuyos mandatos terminaron el 31 de diciembre."
+  },
+  {
+   "g": "barras",
+   "titulo": "Alemania quedó a 27 votos de Austria en la elección del Consejo de Seguridad",
+   "sub": "Votos en la Asamblea General por los dos lugares de Europa occidental y otros Estados, 3 de junio de 2026",
+   "fuente": "Naciones Unidas",
+   "items": [
+    {
+     "n": "Portugal",
+     "v": 134,
+     "t": "134",
+     "b": "pt",
+     "d": true
+    },
+    {
+     "n": "Austria",
+     "v": 131,
+     "t": "131",
+     "b": "at",
+     "d": true
+    },
+    {
+     "n": "Alemania",
+     "v": 104,
+     "t": "104",
+     "b": "de"
+    }
+   ]
+  },
+  {
+   "h": "¿Por qué quedó afuera Alemania?"
+  },
+  {
+   "p": "Tres países competían por dos lugares y hacían falta dos tercios de los votos. Portugal y Austria los consiguieron en la primera vuelta. Es la primera vez que Alemania pierde una elección para el Consejo, donde ya estuvo seis veces."
+  },
+  {
+   "p": "El canciller alemán, Johann Wadephul, habló de una derrota amarga. Señaló que su país entró tarde en la carrera y atribuyó parte del resultado a su apoyo a Ucrania y a su postura sobre Israel y Gaza."
+  },
+  {
+   "h": "¿Quiénes son los nuevos miembros?"
+  },
+  {
+   "p": "Kirguistán llega por primera vez desde que ingresó a la ONU, en 1992. Le ganó a Filipinas en la cuarta vuelta, por 142 votos a 49. Zimbabue (182 votos) y Trinidad y Tobago (181) no tuvieron rivales en sus regiones."
+  },
+  {
+   "p": "Portugal y Austria ya habían estado tres veces cada uno; Zimbabue, dos, y Trinidad y Tobago, una. Siguen hasta fines de 2027 Baréin, Colombia, República Democrática del Congo, Letonia y Liberia."
+  },
+  {
+   "h": "¿Qué tienen por delante?"
+  },
+  {
+   "p": "Portugal asume la presidencia, que rota cada mes según el orden alfabético de los países en inglés. Da el manejo de la agenda, pero no el veto: ese poder es solo de China, Estados Unidos, Francia, Reino Unido y Rusia."
+  },
+  {
+   "p": "Recibe el cargo en plena crisis por el ataque de Estados Unidos a Cuba. La sesión de emergencia del 29 de diciembre terminó sin que se votara una resolución. El Gobierno portugués pidió \"máxima contención de todos\" y no condenó de forma expresa a Washington, algo que le criticó la izquierda de su país."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Lo que viene en el Consejo de Seguridad",
+   "sub": "Fechas de comienzos de 2027",
+   "fuente": "EFE (Swissinfo), El Cotidiano",
+   "items": [
+    {
+     "f": "1 de enero",
+     "t": "Entran los cinco nuevos miembros y Portugal asume la presidencia."
+    },
+    {
+     "f": "19 de enero",
+     "t": "El primer ministro portugués, Luís Montenegro, encabeza en Nueva York un debate sobre seguridad marítima, alimentaria y energética."
+    },
+    {
+     "f": "Febrero",
+     "t": "La presidencia pasa a Rusia. En marzo le toca a Trinidad y Tobago."
+    },
+    {
+     "f": "28 de febrero",
+     "t": "Vence el mandato de la secretaria general interina, Catherine Pollard."
+    }
+   ]
+  },
+  {
+   "p": "El Consejo también tiene que retomar la búsqueda del sucesor de António Guterres, que dejó el cargo el 31 de diciembre sin que las potencias acordaran un nombre. La guyanesa Pollard dirige la ONU de forma interina y no puede ser candidata."
+  }
+ ],
+ "secciones": [
+  "geopolitica",
+  "politica"
+ ],
+ "regiones": [
+  "europa",
+  "asia",
+  "africa",
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "PRT",
+   "AUT",
+   "KGZ",
+   "ZWE"
+  ],
+  "puntos": [
+   [
+    -61.22,
+    10.69
+   ]
+  ]
+ },
+ "fuentes": [
+  {
+   "medio": "Naciones Unidas",
+   "titulo": "General Assembly Elects Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe to Security Council",
+   "url": "https://press.un.org/en/2026/ga12762.doc.htm",
+   "fecha": "3/6/2026"
+  },
+  {
+   "medio": "Noticias ONU",
+   "titulo": "Kyrgyzstan wins seat on UN Security Council for first time ever",
+   "url": "https://news.un.org/en/story/2026/06/1167636",
+   "fecha": "3/6/2026"
+  },
+  {
+   "medio": "The National",
+   "titulo": "Germany fails to gain UN Security Council seat for first time as five members elected",
+   "url": "https://www.thenationalnews.com/news/us/2026/06/03/germany-fails-to-gain-un-security-council-seat-for-first-time-as-five-new-members-elected/",
+   "fecha": "3/6/2026"
+  },
+  {
+   "medio": "PassBlue",
+   "titulo": "Five New Countries Elected to the UN Security Council's 2027-28 Term",
+   "url": "https://passblue.com/2026/06/03/five-new-countries-elected-to-the-un-security-councils-2027-28-term/",
+   "fecha": "3/6/2026"
+  },
+  {
+   "medio": "EFE (Swissinfo)",
+   "titulo": "Portugal preside el Consejo de Seguridad en plena crisis por el ataque de EEUU a Cuba",
+   "url": "https://www.swissinfo.ch/spa/portugal-preside-el-consejo-de-seguridad-en-plena-crisis-por-el-ataque-de-eeuu-a-cuba/92620919",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "El Cotidiano",
+   "titulo": "Portugal regresa al Consejo de Seguridad de la ONU y asume su presidencia en enero",
+   "url": "https://elcotidiano.es/portugal-presidencia-consejo-seguridad-onu-enero-2027/",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "CiberCuba",
+   "titulo": "Portugal asume la presidencia del Consejo de Seguridad tras evitar una condena expresa al ataque de EE.UU. a Cuba",
+   "url": "https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349872-portugal-asume-presidencia-consejo-seguridad-tras-evitar",
+   "fecha": "1/1/2027"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhpi5SegFyu/"
+}
