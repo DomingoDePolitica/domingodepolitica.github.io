@@ -1,0 +1,174 @@
+{
+ "slug": "trump-arancel-35-autos-canada-carney",
+ "fecha": "2027-01-01",
+ "hora": "12:30",
+ "etiqueta": "Comercio, Canadá",
+ "titulo": "Trump sube al 35 % el arancel a los autos de Canadá y Carney lo califica de injustificado",
+ "bajada": "La tasa sobre autos y autopartes canadienses pasa del 25 % al 35 %. Ottawa todavía no anunció represalias, pero el gobierno de Ontario ya pide cobrar lo mismo a los autos de Estados Unidos.",
+ "secciones": [
+  "economia",
+  "geopolitica"
+ ],
+ "regiones": [
+  "eeuu"
+ ],
+ "datos": [
+  {
+   "valor": "35 %",
+   "texto": "nuevo arancel a autos y autopartes de Canadá (antes, 25 %)"
+  },
+  {
+   "valor": "1 semana",
+   "texto": "después del aviso oficial del Departamento de Comercio empieza a regir"
+  },
+  {
+   "valor": "1,9 millones",
+   "texto": "empleos directos del auto en América del Norte, según las cifras de Carney"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "El presidente de Estados Unidos, Donald Trump, firmó el 31 de diciembre una proclamación que eleva del 25 % al 35 % el arancel a los autos de pasajeros y a las autopartes principales fabricados en Canadá. La medida se apoya en la Sección 232 de la ley de comercio de 1962, que permite imponer aranceles por motivos de seguridad nacional."
+  },
+  {
+   "p": "El nuevo arancel empieza a regir una semana después de que el Departamento de Comercio publique el aviso formal en el Federal Register, el registro oficial del gobierno estadounidense."
+  },
+  {
+   "h": "¿Qué pasa con los autos que cumplen el tratado?"
+  },
+  {
+   "p": "Los vehículos y autopartes que califican para el trato preferencial del tratado comercial de América del Norte, que une a Estados Unidos, México y Canadá, pagan el 35 % solo sobre el valor del contenido que no es estadounidense. En la práctica, cuantos más componentes de Estados Unidos lleva un auto, menos arancel paga."
+  },
+  {
+   "g": "columnas",
+   "titulo": "El arancel a los autos de Canadá sube 10 puntos",
+   "sub": "Arancel de Estados Unidos a los autos de pasajeros canadienses, en %",
+   "fuente": "Casa Blanca, vía AP",
+   "items": [
+    {
+     "n": "Hasta ahora",
+     "v": 25,
+     "t": "25 %"
+    },
+    {
+     "n": "Con la nueva orden",
+     "v": 35,
+     "t": "35 %",
+     "d": true
+    },
+    {
+     "n": "Amenaza de agosto",
+     "v": 50,
+     "t": "50 %"
+    }
+   ]
+  },
+  {
+   "h": "Qué dice Washington"
+  },
+  {
+   "p": "La Casa Blanca presenta la suba como una respuesta a los aranceles de represalia que Canadá aplica a los autos estadounidenses desde abril de 2025. Trump acusó a Canadá de aprovecharse de Estados Unidos durante años, y la proclamación calcula en 90.000 millones de dólares el déficit comercial de su país con el vecino. Carney sostiene que esa cifra es incorrecta."
+  },
+  {
+   "h": "Qué responde Canadá"
+  },
+  {
+   "p": "El primer ministro canadiense, Mark Carney, calificó la medida de totalmente injustificada y dijo que viola las obligaciones de Estados Unidos bajo el tratado. Afirmó que, en bienes manufacturados, el superávit es de Estados Unidos: 56.000 millones de dólares canadienses. También advirtió que, si el arancel se aplica, Canadá no dudará en tomar medidas para proteger a sus trabajadores y empresas."
+  },
+  {
+   "p": "Según Carney, la industria automotriz de América del Norte emplea en forma directa a cerca de un millón de personas en Estados Unidos, 800.000 en México y 125.000 en Canadá."
+  },
+  {
+   "g": "barras",
+   "titulo": "El auto emplea a ocho veces más personas en Estados Unidos que en Canadá",
+   "sub": "Empleos directos en la industria automotriz, según el primer ministro de Canadá",
+   "fuente": "Mark Carney, citado por Al Jazeera y Law Commentary",
+   "items": [
+    {
+     "n": "Estados Unidos",
+     "b": "us",
+     "v": 1000000,
+     "t": "1.000.000"
+    },
+    {
+     "n": "México",
+     "b": "mx",
+     "v": 800000,
+     "t": "800.000"
+    },
+    {
+     "n": "Canadá",
+     "b": "ca",
+     "v": 125000,
+     "t": "125.000",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "El comercio de autos, camiones y autopartes entre Estados Unidos y Canadá sumó casi 80.000 millones de dólares entre enero y octubre de 2026, según datos oficiales estadounidenses."
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "p": "Ottawa todavía no anunció represalias concretas. El jefe de gobierno de Ontario, la provincia donde se concentran las plantas automotrices, Doug Ford, pidió que Canadá responda con un arancel del 35 % a los vehículos estadounidenses. Ford sostuvo que la disputa solo va a encarecer los autos para los consumidores estadounidenses y poner en riesgo empleos del sector en Estados Unidos."
+  },
+  {
+   "p": "El 35 % queda por debajo del 50 % con el que Trump había amenazado en agosto, para aplicar desde el 1 de enero si no había un acuerdo comercial más amplio. Ese mes se cortaron las negociaciones, y las conversaciones de diciembre, durante la cumbre del G20 en Florida, avanzaron poco."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "The Korea Times (AP)",
+   "titulo": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "url": "https://www.koreatimes.co.kr/world/20270101/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
+   "fecha": "1 de enero de 2027"
+  },
+  {
+   "medio": "Law Commentary",
+   "titulo": "Trump Raises Tariffs on Canadian Cars and Auto Parts to 35%",
+   "url": "https://www.lawcommentary.com/articles/trump-canada-auto-tariffs-35-percent",
+   "fecha": "31 de diciembre de 2026"
+  },
+  {
+   "medio": "Corporate INTL",
+   "titulo": "Trump Canada Auto Tariffs: What the 35% Proclamation Changes and When It Takes Effect",
+   "url": "https://corp-intl.com/news/trump-canada-auto-tariffs-35-percent-proclamation",
+   "fecha": "1 de enero de 2027"
+  },
+  {
+   "medio": "MLQ",
+   "titulo": "Canada vows to respond as Trump raises tariff on its cars to 35% from 25%",
+   "url": "https://mlq.ai/news/trump-hikes-tariffs-on-canadian-autos-and-core-parts-to-35-from-25/",
+   "fecha": "31 de diciembre de 2026"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "fecha": "1 de enero de 2027"
+  },
+  {
+   "medio": "Fox Business",
+   "titulo": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back",
+   "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+   "fecha": "31 de diciembre de 2026"
+  }
+ ],
+ "mapa": {
+  "puntos": [
+   [
+    -83.0,
+    42.3
+   ],
+   [
+    -79.7,
+    43.6
+   ]
+  ],
+  "zoom": 0.8
+ },
+ "instagram": "https://www.instagram.com/reel/Dhp3i_voCUK/",
+ "youtube": "6HwXAQ-cBZE"
+}
