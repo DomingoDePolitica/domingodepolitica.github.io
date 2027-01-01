@@ -1,0 +1,172 @@
+{
+ "tipo": "placa",
+ "slug": "salario-minimo-por-hora-europa-2027-irlanda-alemania-lituania",
+ "fecha": "2027-01-01",
+ "hora": "16:30",
+ "etiqueta": "Economía, Europa",
+ "titulo": "Irlanda paga casi el doble por hora de salario mínimo que Lituania en 2027",
+ "bajada": "Desde el 1 de enero, la hora mínima vale 14,94 euros en Irlanda, 14,60 en Alemania y 7,61 en Lituania. Son montos brutos y el costo de vida difiere mucho entre países.",
+ "datos": [
+  {
+   "valor": "14,94 €",
+   "texto": "por hora es el mínimo en Irlanda desde los 20 años (+5,6 %)"
+  },
+  {
+   "valor": "14,60 €",
+   "texto": "por hora en Alemania (+5 %)"
+  },
+  {
+   "valor": "1.245 €",
+   "texto": "al mes es el mínimo en Lituania (7,61 € por hora)"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Los salarios mínimos subieron en varios países de Europa con el cambio de año. En Irlanda, el mínimo desde los 20 años pasó de 14,15 a 14,94 euros brutos por hora; en Alemania, de 13,90 a 14,60 euros; y en Lituania, de 7,05 a 7,61 euros, o 1.245 euros por mes. Una hora mínima irlandesa vale así casi el doble que una lituana."
+  },
+  {
+   "g": "barras",
+   "titulo": "Una hora mínima en Irlanda vale casi el doble que en Lituania",
+   "sub": "Salario mínimo bruto por hora desde el 1 de enero de 2027, en euros",
+   "fuente": "Gobiernos de Alemania y Lituania; The Irish Times",
+   "items": [
+    {
+     "n": "Irlanda",
+     "b": "ie",
+     "v": 14.94,
+     "t": "14,94 €",
+     "d": true
+    },
+    {
+     "n": "Alemania",
+     "b": "de",
+     "v": 14.6,
+     "t": "14,60 €"
+    },
+    {
+     "n": "Lituania",
+     "b": "lt",
+     "v": 7.61,
+     "t": "7,61 €"
+    }
+   ]
+  },
+  {
+   "h": "¿Cuánto subió?"
+  },
+  {
+   "p": "El aumento fue de 5,6 % en Irlanda y de 5 % en Alemania. Lituania parte de más abajo y subió más: un 8 %, de 1.153 a 1.245 euros mensuales. Es menos que en 2026, cuando el ajuste fue de 11 %."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Lituania sube más en porcentaje",
+   "sub": "Aumento del salario mínimo 2027 frente a 2026, en %",
+   "fuente": "Cálculo sobre cifras oficiales",
+   "items": [
+    {
+     "n": "Lituania",
+     "v": 8.0,
+     "t": "8 %",
+     "d": true
+    },
+    {
+     "n": "Irlanda",
+     "v": 5.6,
+     "t": "5,6 %"
+    },
+    {
+     "n": "Alemania",
+     "v": 5.0,
+     "t": "5 %"
+    }
+   ]
+  },
+  {
+   "h": "¿A cuántas personas alcanza?"
+  },
+  {
+   "li": "Alemania: hasta siete millones de personas podrían beneficiarse, según el Gobierno, que cita a la oficina de estadística."
+  },
+  {
+   "li": "Irlanda: unas 200.000 personas ganan el mínimo, según The Irish Times. Los menores de 20 años cobran menos: 13,45 euros a los 19, 11,95 a los 18 y 10,46 por debajo de esa edad."
+  },
+  {
+   "li": "Lituania: unos 140.000 empleados, según el Ministerio de Seguridad Social y Trabajo, que calcula un ingreso de al menos 902 euros por mes después de impuestos."
+  },
+  {
+   "h": "¿Quién decide el monto?"
+  },
+  {
+   "p": "En Alemania lo propone una comisión de empleadores y sindicatos, que toma como una de sus referencias el 60 % del salario mediano de tiempo completo, y el Gobierno lo aprueba. En Irlanda, el valor surge de la recomendación de una comisión de salarios bajos. En Lituania lo fijó el Gobierno, con una propuesta intermedia del ministerio."
+  },
+  {
+   "p": "En Alemania el tema sigue abierto: la cámara del comercio minorista pide una pausa en las subas por la debilidad de la economía, y la organización social SoVD la rechaza. La comisión presenta en junio su próxima recomendación."
+  },
+  {
+   "h": "¿Qué límites tiene la comparación?"
+  },
+  {
+   "p": "Son montos brutos, antes de impuestos y aportes, y no tienen en cuenta el costo de vida. Con los valores de julio de 2026, el mínimo mensual irlandés era más alto que el alemán en euros (2.391 contra 2.343), pero ajustado por el poder de compra quedaba por debajo: 1.756 contra 2.164 unidades, según datos de Eurostat citados por Euronews. Además, cinco países de la Unión Europea no tienen salario mínimo legal: Austria, Dinamarca, Finlandia, Italia y Suecia, donde los pisos se acuerdan entre sindicatos y empleadores."
+  }
+ ],
+ "secciones": [
+  "economia",
+  "sociedad"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "IRL",
+   "DEU",
+   "LTU"
+  ]
+ },
+ "fuentes": [
+  {
+   "medio": "Gobierno de Alemania",
+   "titulo": "So hoch liegt der Mindestlohn 2027",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2391010",
+   "fecha": "1 de enero de 2027"
+  },
+  {
+   "medio": "Ministerio de Seguridad Social y Trabajo de Lituania",
+   "titulo": "Minimum Monthly Wage to Increase in 2027",
+   "url": "https://socmin.lrv.lt/en/news/minimum-monthly-wage-to-increase-in-2027-a3P",
+   "fecha": "2 de julio de 2026"
+  },
+  {
+   "medio": "The Irish Times",
+   "titulo": "Increase of 79c per hour to minimum wage recommended to Minister by pay commission",
+   "url": "https://www.irishtimes.com/business/work/2026/07/16/increase-of-79c-per-hour-to-minimum-wage-recommended-to-minister-by-pay-commission/",
+   "fecha": "16 de julio de 2026"
+  },
+  {
+   "medio": "Access Financial",
+   "titulo": "Minimum Wage Ireland 2027: €14.94 Employer Guide",
+   "url": "https://accessfinancial.com/minimum-wage-ireland-2027/",
+   "fecha": "9 de diciembre de 2026"
+  },
+  {
+   "medio": "LRT",
+   "titulo": "Minimum wage in Lithuania to rise to €1,245 before tax",
+   "url": "https://www.lrt.lt/en/news-in-english/19/2977300/minimum-wage-in-lithuania-to-rise-to-eur1-245-before-tax",
+   "fecha": "1 de julio de 2026"
+  },
+  {
+   "medio": "t-online (dpa)",
+   "titulo": "Mindestlohn steigt - Minister erwartet Impulse",
+   "url": "https://www.t-online.de/finanzen/aktuelles/id_101595814/mindestlohn-steigt-minister-erwartet-impulse.html",
+   "fecha": "29 de diciembre de 2026"
+  },
+  {
+   "medio": "Euronews",
+   "titulo": "Minimum wages in Europe: Purchasing power versus pay in 2026",
+   "url": "https://www.euronews.com/2026/08/04/minimum-wages-in-europe-purchasing-power-versus-pay-in-2026",
+   "fecha": "4 de agosto de 2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/Dhpi2oroBRf/"
+}
