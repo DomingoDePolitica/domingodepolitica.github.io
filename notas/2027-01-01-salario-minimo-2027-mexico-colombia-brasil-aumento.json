@@ -1,0 +1,175 @@
+{
+ "tipo": "placa",
+ "slug": "salario-minimo-2027-mexico-colombia-brasil-aumento",
+ "fecha": "2027-01-01",
+ "hora": "11:30",
+ "etiqueta": "Economía, Latinoamérica",
+ "titulo": "Salario mínimo 2027: cómo decidieron sus aumentos México (10,5 %), Colombia (10,1 %) y Brasil (7,5 %)",
+ "bajada": "Los nuevos montos rigen desde el 1 de enero. México sumó un monto fijo y un porcentaje, Colombia llegó a un acuerdo por primera vez desde 2022 y Brasil aplicó una fórmula atada a la inflación y al PIB.",
+ "datos": [
+  {
+   "valor": "10,5 %",
+   "texto": "sube el mínimo general en México: 348,12 pesos por día"
+  },
+  {
+   "valor": "10,1 %",
+   "texto": "aumenta en Colombia, hasta 1.927.746 pesos por mes"
+  },
+  {
+   "valor": "7,5 %",
+   "texto": "sube en Brasil, hasta 1.743 reales por mes"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "México, Colombia y Brasil empezaron 2027 con salarios mínimos más altos. Los tres aumentos rigen desde el 1 de enero, pero cada país llegó a su número por un camino distinto: 10,5 % en México, 10,1 % en Colombia y 7,5 % en Brasil."
+  },
+  {
+   "g": "barras",
+   "titulo": "México y Colombia, con aumentos de dos dígitos",
+   "sub": "Aumento del salario mínimo vigente desde el 1 de enero de 2027, en %",
+   "fuente": "Conasami (México), Gobierno de Colombia y Gobierno de Brasil, diciembre de 2026",
+   "items": [
+    {
+     "n": "México",
+     "b": "mx",
+     "v": 10.5,
+     "t": "10,5 %",
+     "d": true
+    },
+    {
+     "n": "Colombia",
+     "b": "co",
+     "v": 10.1,
+     "t": "10,1 %"
+    },
+    {
+     "n": "Brasil",
+     "b": "br",
+     "v": 7.5,
+     "t": "7,5 %"
+    }
+   ]
+  },
+  {
+   "h": "México: un monto fijo más un porcentaje"
+  },
+  {
+   "p": "El mínimo general pasa de 315,04 a 348,12 pesos por día, unos 10.588 pesos por mes. El cálculo tiene dos partes: primero se suman 11,83 pesos fijos, llamados monto independiente de recuperación, y después se aplica un 6,5 %. En la frontera norte, donde el mínimo ya era más alto, no hubo monto fijo: sube 5 %, hasta 462,91 pesos por día."
+  },
+  {
+   "p": "La comisión que fija los salarios mínimos, con representantes del Gobierno, los empresarios y los trabajadores, lo aprobó por unanimidad. El Gobierno estima que alcanza a 7,4 millones de personas. Es el aumento más bajo desde 2019."
+  },
+  {
+   "h": "Colombia: un acuerdo a mitad de camino"
+  },
+  {
+   "p": "El mínimo pasa de 1.750.905 a 1.927.746 pesos por mes. Con el auxilio de transporte, que sube 18,13 %, el ingreso llega a 2.222.000 pesos. Fue el primer acuerdo desde 2022 entre el Gobierno, los empresarios y la mayoría de las centrales sindicales. Los sindicatos habían empezado pidiendo 16 % y los empresarios, ofreciendo 6,77 %."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Colombia: el acuerdo quedó entre las dos ofertas",
+   "sub": "Aumento del salario mínimo para 2027: segunda propuesta de cada parte y cifra acordada, en %",
+   "fuente": "Forbes Colombia y Portafolio, 15/12/2026",
+   "items": [
+    {
+     "n": "Empresarios",
+     "v": 8.86,
+     "t": "8,86 %"
+    },
+    {
+     "n": "Acuerdo",
+     "v": 10.1,
+     "t": "10,1 %",
+     "d": true
+    },
+    {
+     "n": "Sindicatos",
+     "v": 14.4,
+     "t": "14,4 %"
+    }
+   ]
+  },
+  {
+   "p": "La central CUT no acompañó el acuerdo y mantuvo su pedido de 14,4 %. El gremio de comerciantes Fenalco lo apoyó, aunque habló de un gran esfuerzo para los empresarios, sobre todo para las empresas más chicas."
+  },
+  {
+   "h": "Brasil: una fórmula fijada por ley"
+  },
+  {
+   "p": "El mínimo sube de 1.621 a 1.743 reales por mes, 122 más. La regla combina la inflación de los 12 meses hasta noviembre (4,89 %) con el crecimiento de la economía de dos años antes: 2,5 % en 2025, que es también el tope permitido. El mismo valor es el piso de las jubilaciones y de otros beneficios sociales."
+  },
+  {
+   "h": "¿Cuánto le ganan a la inflación?"
+  },
+  {
+   "p": "En Brasil, la suba real es de alrededor de 2,5 %. En Colombia, el aumento supera en casi 3,5 puntos a la inflación anual de noviembre, que fue de 6,62 %. Son comparaciones con los precios de 2026: lo que se pueda comprar con cada salario durante el año dependerá de la inflación de 2027. Los porcentajes tampoco indican en qué país se gana más, porque se miden en la moneda de cada uno."
+  }
+ ],
+ "secciones": [
+  "economia",
+  "sociedad"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "MEX",
+   "COL",
+   "BRA"
+  ]
+ },
+ "fuentes": [
+  {
+   "medio": "Por Esto",
+   "titulo": "Es oficial: salario mínimo en México subirá a 348.12 pesos diarios en 2027; DOF publica aumento",
+   "url": "https://www.poresto.com/mexico/2026/12/22/es-oficial-salario-minimo-mexico-subira-pesos-diarios-dof-publica-aumento.amp.html",
+   "fecha": "22/12/2026"
+  },
+  {
+   "medio": "Líder Empresarial",
+   "titulo": "¿Cuánto aumentará el salario mínimo en 2027 en México?",
+   "url": "https://www.liderempresarial.com/sheinbaum-anuncia-aumento-de-10-5-al-salario-minimo-en-2027-superara-los-10-mil-pesos-mensuales/",
+   "fecha": "7/12/2026"
+  },
+  {
+   "medio": "Xataka México",
+   "titulo": "El salario mínimo subirá en México: ahora será de 10,588 pesos al mes",
+   "url": "https://www.xataka.com.mx/empresas-y-economia/salario-minimo-mexico-subira-2027-asi-quedara-pago-mensual-que-recibiran-trabajadores-frontera",
+   "fecha": "7/12/2026"
+  },
+  {
+   "medio": "Forbes Colombia",
+   "titulo": "Salario mínimo de 2027 subirá 10,1% y llegará a $2.222.000 con auxilio de transporte",
+   "url": "https://forbes.co/2026/12/15/economia-y-finanzas/salario-minimo-de-2027-subira-101-y-llegara-a-2-222-000-con-auxilio-de-transporte/",
+   "fecha": "15/12/2026"
+  },
+  {
+   "medio": "Portafolio",
+   "titulo": "Colombia rompe tres años sin concertación salarial: así quedó el aumento del salario mínimo para el próximo año",
+   "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
+   "fecha": "15/12/2026"
+  },
+  {
+   "medio": "ABC Economía",
+   "titulo": "Hubo acuerdo para el salario mínimo 2027: sube 10,1% y auxilio de transporte 18,13%",
+   "url": "https://abceconomia.co/2026/12/15/salario-minimo-2027-colombia-10-1-auxilio-transporte-18-13-acuerdo-fenalco/",
+   "fecha": "15/12/2026"
+  },
+  {
+   "medio": "CNN Brasil",
+   "titulo": "Governo publica decreto e confirma salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027",
+   "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/",
+   "fecha": "24/12/2026"
+  },
+  {
+   "medio": "Brasil de Fato",
+   "titulo": "Salário mínimo será de R$ 1.743 em 2027, com alta de 7,5% e ganho real de 2,5%",
+   "url": "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/",
+   "fecha": "18/12/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhpixT4DNMG/"
+}
