@@ -1,0 +1,195 @@
+{
+ "slug": "trump-evalua-nuevo-ataque-iran-petroleo",
+ "fecha": "2027-01-01",
+ "hora": "19:30",
+ "etiqueta": "Geopolítica, Irán",
+ "titulo": "Trump evalúa volver a atacar Irán: el petróleo sube y Teherán convoca a sus vecinos",
+ "bajada": "El presidente dice que no hay nada inminente, pero que Irán «se porta mal». El Brent cerró 2026 en US$ 90 y Teherán anunció una reunión regional con cinco países.",
+ "secciones": [
+  "geopolitica",
+  "economia"
+ ],
+ "regiones": [
+  "medio",
+  "eeuu"
+ ],
+ "datos": [
+  {
+   "valor": "US$ 90,33",
+   "texto": "cerró el barril de Brent el 31 de diciembre"
+  },
+  {
+   "valor": "+48 %",
+   "texto": "subió el Brent en 2026, el año de la guerra"
+  },
+  {
+   "valor": "5",
+   "texto": "cancilleres fueron convocados a Teherán; su asistencia no está confirmada"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Donald Trump analiza si retoma los ataques contra Irán. Sus principales funcionarios de seguridad nacional repasaron las opciones militares el miércoles 30 de diciembre en Mar-a-Lago, su residencia en Florida, según Reuters y The New York Times. Todavía no hay una decisión, de acuerdo con funcionarios citados por Axios y The Wall Street Journal."
+  },
+  {
+   "p": "El jueves, ante periodistas, Trump dijo que no hay «nada inminente, pero Irán se porta mal». Cuando le preguntaron si iba a atacar, respondió que no lo contaría."
+  },
+  {
+   "h": "Por qué reaccionó el petróleo"
+  },
+  {
+   "p": "La posibilidad de nuevos bombardeos hizo subir el crudo más de 5 % el 31 de diciembre. El Brent, la referencia internacional, cerró en US$ 90,33 por barril, y el estadounidense WTI, en US$ 80,87. El mercado teme por el estrecho de Ormuz, la salida del petróleo del Golfo. El precio sigue lejos del máximo del año, de fines de marzo."
+  },
+  {
+   "g": "linea",
+   "titulo": "El petróleo cerró 2026 en US$ 90, lejos del pico de la guerra",
+   "sub": "Precio de cierre del barril de Brent, en dólares, en fechas elegidas",
+   "fuente": "cierres recopilados por Clash Report",
+   "items": [
+    {
+     "x": 0,
+     "n": "31 dic. 25",
+     "v": 60.85,
+     "t": "60,9"
+    },
+    {
+     "x": 3,
+     "n": "31 mar.",
+     "v": 118.35,
+     "t": "118,4"
+    },
+    {
+     "x": 6,
+     "n": "1 jul.",
+     "v": 71.57,
+     "t": "71,6"
+    },
+    {
+     "x": 10,
+     "n": "30 oct.",
+     "v": 117.64,
+     "t": "117,6"
+    },
+    {
+     "x": 12,
+     "n": "31 dic.",
+     "v": 90.33,
+     "t": "90,3"
+    }
+   ]
+  },
+  {
+   "h": "Qué pasa en Ormuz"
+  },
+  {
+   "p": "Estados Unidos mantiene el bloqueo naval de los puertos iraníes y siguen los ataques contra barcos. Irán afirmó esta semana que varios petroleros se incendiaron al chocar con minas marinas. Reuters no pudo verificarlo, y el Comando Central estadounidense ya había rechazado afirmaciones parecidas."
+  },
+  {
+   "p": "En la madrugada del 1 de enero, además, hubo reportes en redes sociales de explosiones en Bandar Abás, la isla de Qeshm y cerca de Isfahán. No hay una explicación oficial: medios estatales iraníes negaron que fueran ataques y el Comando Central negó cualquier actividad militar de su país."
+  },
+  {
+   "h": "Qué responde Teherán"
+  },
+  {
+   "p": "El canciller iraní, Abbas Araghchi, advirtió: «No nos amenacen. Estamos listos para la guerra, más que nunca»."
+  },
+  {
+   "p": "Al mismo tiempo, el portavoz de la cancillería, Esmaeil Baghaei, anunció una reunión regional en Teherán con los cancilleres de Arabia Saudita, Turquía, Catar, Egipto y Pakistán. El objetivo declarado es sostener el diálogo y generar confianza entre los países de la región. La cancillería no dio una fecha; la televisión estatal iraní y Axios hablan del domingo 3 de enero."
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Diez meses de guerra entre EE. UU., Israel e Irán",
+   "sub": "Hitos principales",
+   "fuente": "Reuters, Al Jazeera, Clash Report, The Defense Post",
+   "items": [
+    {
+     "f": "28 de febrero de 2026",
+     "t": "Estados Unidos e Israel atacan Irán y empieza la guerra."
+    },
+    {
+     "f": "Abril",
+     "t": "Hay una primera tregua de dos semanas y empieza el bloqueo de los puertos iraníes."
+    },
+    {
+     "f": "Junio",
+     "t": "Se firma un acuerdo provisional, que se cae a las pocas semanas."
+    },
+    {
+     "f": "30 de diciembre",
+     "t": "El equipo de seguridad de Trump repasa las opciones militares."
+    },
+    {
+     "f": "3 de enero de 2027",
+     "t": "Fecha prevista de la reunión en Teherán, según la televisión estatal iraní."
+    }
+   ]
+  },
+  {
+   "h": "Qué sigue abierto"
+  },
+  {
+   "p": "No se conoce ninguna orden de ataque. Falta saber qué decide Trump, quiénes viajan finalmente a Teherán y si esa reunión ayuda a retomar la negociación. Irán sostuvo esta semana que hablar directamente con Washington no tiene sentido sin un alivio de las sanciones y del bloqueo."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Reuters (vía Ynetnews)",
+   "titulo": "Trump: Iran is 'misbehaving,' but no new strikes are imminent",
+   "url": "https://www.ynetnews.com/article/h1teo5eg7l",
+   "fecha": "2027-01-01"
+  },
+  {
+   "medio": "Al Jazeera",
+   "titulo": "Iran to host meeting with five regional countries: Why it matters",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+   "fecha": "2027-01-01"
+  },
+  {
+   "medio": "The National",
+   "titulo": "'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/",
+   "fecha": "2027-01-01"
+  },
+  {
+   "medio": "Bloomberg (vía Free Malaysia Today)",
+   "titulo": "Trump says nothing imminent on Iran amid worries of new strikes",
+   "url": "https://freemalaysiatoday.com/category/world/2027/01/01/trump-says-nothing-imminent-on-iran-amid-worries-of-new-strikes",
+   "fecha": "2027-01-01"
+  },
+  {
+   "medio": "Euronews",
+   "titulo": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+   "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+   "fecha": "2027-01-01"
+  },
+  {
+   "medio": "The Defense Post",
+   "titulo": "Iran Says It Will Host Five Regional Foreign Ministers for Security Talks",
+   "url": "https://thedefensepost.com/2027/01/01/iran-regional-security-talks/",
+   "fecha": "2027-01-01"
+  },
+  {
+   "medio": "Clash Report",
+   "titulo": "Brent's War Year: Iran Conflict Drives Oil to a $118.35 Closing High in 2026",
+   "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa",
+   "fecha": "2026-12-31"
+  }
+ ],
+ "mapa": {
+  "paises": [
+   "IRN"
+  ],
+  "puntos": [
+   [
+    51.39,
+    35.69
+   ],
+   [
+    56.35,
+    26.55
+   ]
+  ]
+ },
+ "instagram": "https://www.instagram.com/reel/DhqgDesOJDH/",
+ "youtube": "wWPWrhr1UIk"
+}
