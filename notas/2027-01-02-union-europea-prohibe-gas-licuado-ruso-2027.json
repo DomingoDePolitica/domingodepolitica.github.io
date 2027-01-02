@@ -1,0 +1,202 @@
+{
+ "tipo": "placa",
+ "slug": "union-europea-prohibe-gas-licuado-ruso-2027",
+ "fecha": "2027-01-02",
+ "hora": "09:00",
+ "etiqueta": "Economía, Unión Europea",
+ "titulo": "La Unión Europea deja de comprar gas natural licuado ruso desde el 1 de enero de 2027",
+ "bajada": "La prohibición alcanza también a los contratos de largo plazo. El gas ruso por gasoducto tiene plazo hasta el 30 de septiembre, y Hungría y Eslovaquia buscan anular la norma en la Justicia europea.",
+ "secciones": [
+  "economia",
+  "geopolitica"
+ ],
+ "regiones": [
+  "europa"
+ ],
+ "mapa": {
+  "paises": [
+   "BEL",
+   "FRA",
+   "ESP",
+   "DEU",
+   "ITA",
+   "PRT",
+   "NLD",
+   "LUX",
+   "IRL",
+   "DNK",
+   "SWE",
+   "FIN",
+   "EST",
+   "LVA",
+   "LTU",
+   "POL",
+   "CZE",
+   "SVK",
+   "HUN",
+   "AUT",
+   "SVN",
+   "HRV",
+   "ROU",
+   "BGR",
+   "GRC",
+   "CYP",
+   "MLT"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "15 %",
+   "texto": "del GNL que importó la UE entre enero y noviembre de 2026 era ruso"
+  },
+  {
+   "valor": "54,7 %",
+   "texto": "de llenado tenían las reservas europeas de gas a fines de diciembre"
+  },
+  {
+   "valor": "30/9/2027",
+   "texto": "fecha límite para el gas ruso por gasoducto"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Desde el 1 de enero de 2027 está prohibido importar gas natural licuado (GNL) de Rusia en la Unión Europea. La medida alcanza también a los contratos de largo plazo firmados antes del 17 de junio de 2025, que pudieron seguir hasta el 31 de diciembre. Según la Comisión Europea, no hay excepciones."
+  },
+  {
+   "g": "barras",
+   "titulo": "Rusia era el segundo proveedor de gas licuado de Europa",
+   "sub": "Origen del GNL importado por la UE, en % del total, enero a noviembre de 2026",
+   "fuente": "To Vima y LB.ua",
+   "items": [
+    {
+     "n": "Estados Unidos",
+     "v": 63,
+     "t": "63 %",
+     "b": "us"
+    },
+    {
+     "n": "Rusia",
+     "v": 15,
+     "t": "15 %",
+     "b": "ru",
+     "d": true
+    },
+    {
+     "n": "Otros países",
+     "v": 22,
+     "t": "22 %"
+    }
+   ]
+  },
+  {
+   "h": "Quiénes le compraban"
+  },
+  {
+   "p": "Francia fue el mayor comprador europeo de GNL ruso en 2026, con 6,4 millones de toneladas, seguida por Bélgica (3,7 millones) y España (3,5 millones), según datos de S&P Global. En total, el bloque recibió unos 15,5 millones de toneladas. Medido en dinero, Rusia fue el segundo proveedor entre enero y octubre, con el 15,9 % del valor, de acuerdo con la agencia estatal rusa TASS."
+  },
+  {
+   "h": "Cómo se corta el gas ruso"
+  },
+  {
+   "g": "tiempo",
+   "titulo": "El calendario para dejar el gas ruso en Europa",
+   "sub": "Etapas del reglamento europeo, 2026-2027",
+   "fuente": "Arendt, Eunews y To Vima",
+   "items": [
+    {
+     "f": "26 de enero de 2026",
+     "t": "El Consejo de la UE aprueba el reglamento."
+    },
+    {
+     "f": "25 de abril de 2026",
+     "t": "Termina el GNL ruso con contratos de corto plazo."
+    },
+    {
+     "f": "17 de junio de 2026",
+     "t": "Termina el gas por gasoducto con contratos de corto plazo."
+    },
+    {
+     "f": "1 de enero de 2027",
+     "t": "Queda prohibido todo el GNL ruso, también en contratos largos."
+    },
+    {
+     "f": "30 de septiembre de 2027",
+     "t": "Límite para el gas por gasoducto, con posible prórroga al 1 de noviembre."
+    }
+   ]
+  },
+  {
+   "h": "Quién puede reemplazarlo"
+  },
+  {
+   "p": "Estados Unidos ya es el principal proveedor y aparece como el reemplazo más directo. Catar también podría vender más, aunque sus envíos a Europa casi desaparecieron en el verano europeo de 2026. Moscú dice que va a redirigir su gas a Asia."
+  },
+  {
+   "p": "El corte llega en pleno invierno y con reservas bajas: a fines de diciembre estaban al 54,7 %, contra un promedio de 73 % en los últimos cinco años. Si hay una emergencia declarada, la Comisión puede suspender la prohibición por hasta cuatro semanas."
+  },
+  {
+   "h": "Quiénes se oponen"
+  },
+  {
+   "p": "Hungría y Eslovaquia votaron en contra, Bulgaria se abstuvo y los otros 24 países apoyaron la norma. Los gobiernos húngaro y eslovaco, que reciben gas ruso por gasoducto, piden anularla ante el Tribunal de Justicia de la UE. Las empresas que no cumplan se exponen a multas de al menos 40 millones de euros, el 3,5 % de su facturación mundial o el triple del valor de la operación."
+  },
+  {
+   "h": "Qué queda pendiente"
+  },
+  {
+   "p": "Falta el gas por gasoducto, que puede entrar hasta el 30 de septiembre, o hasta el 1 de noviembre en los países con dificultades para llenar sus reservas. La Comisión Europea también quiere terminar con las compras de petróleo ruso para fines de 2027, pero esa prohibición todavía no está aprobada."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "To Vima",
+   "titulo": "EU Ends Russian LNG Imports, But Pipeline Gas Still Flows",
+   "url": "https://www.tovima.com/world/eu-ends-russian-lng-imports-but-pipeline-gas-still-flows/",
+   "fecha": "01/01/2027"
+  },
+  {
+   "medio": "LB.ua",
+   "titulo": "EU Ban on Russian Liquefied Natural Gas Imports Takes Effect on 1 January",
+   "url": "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html",
+   "fecha": "01/01/2027"
+  },
+  {
+   "medio": "EU Insider",
+   "titulo": "Europe's Ban on Russian LNG Is Now Complete. The Tankers Raced to Beat It",
+   "url": "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027",
+   "fecha": "01/01/2027"
+  },
+  {
+   "medio": "TASS",
+   "titulo": "Europe bans Russian liquefied natural gas imports starting January 1",
+   "url": "https://tass.com/economy/2243501",
+   "fecha": "01/01/2027"
+  },
+  {
+   "medio": "Reuters, en gCaptain",
+   "titulo": "EU Countries Give Final Approval to Russian Gas Ban",
+   "url": "https://gcaptain.com/eu-countries-give-final-approval-to-russian-gas-ban/",
+   "fecha": "26/01/2026"
+  },
+  {
+   "medio": "S&P Global",
+   "titulo": "EU finalizes ban on Russian gas, LNG by 2027",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/012626-eu-finalizes-ban-on-russian-gas-lng-by-2027",
+   "fecha": "26/01/2026"
+  },
+  {
+   "medio": "Eunews",
+   "titulo": "EU formally approves ban on Russian gas imports by autumn 2027",
+   "url": "https://www.eunews.it/en/2026/01/26/eu-formally-approves-ban-on-russian-gas-imports-by-autumn-2027/",
+   "fecha": "26/01/2026"
+  },
+  {
+   "medio": "Arendt",
+   "titulo": "EU adopts Regulation to phase out Russian gas and oil imports",
+   "url": "https://www.arendt.com/news-insights/news/eu-adopts-regulation-to-phase-out-russian-gas-and-oil-imports/",
+   "fecha": "02/02/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhsHfqHDAkV/"
+}
