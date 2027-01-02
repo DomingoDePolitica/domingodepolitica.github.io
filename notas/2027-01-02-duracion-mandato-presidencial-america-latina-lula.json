@@ -1,0 +1,211 @@
+{
+ "tipo": "placa",
+ "slug": "duracion-mandato-presidencial-america-latina-lula",
+ "fecha": "2027-01-02",
+ "hora": "16:30",
+ "etiqueta": "Política, América Latina",
+ "titulo": "Cuánto dura un presidente en América Latina: seis años en México y Venezuela, cuatro en Brasil y Argentina",
+ "bajada": "Lula asume el 5 de enero su cuarto mandato, de cuatro años. La duración es solo una parte: las reglas de reelección van de la prohibición total a la falta de límites.",
+ "secciones": [
+  "politica"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "BRA",
+   "MEX",
+   "VEN"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "6 años",
+   "texto": "dura el mandato en México y Venezuela"
+  },
+  {
+   "valor": "5 años",
+   "texto": "en Perú, Uruguay y Paraguay"
+  },
+  {
+   "valor": "4 años",
+   "texto": "en Brasil, Argentina y Colombia"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Un mandato presidencial dura seis años en México y Venezuela; cinco en Perú, Uruguay y Paraguay, y cuatro en Brasil, Argentina y Colombia. La comparación vuelve a tener actualidad porque Luiz Inácio Lula da Silva asume el martes 5 de enero su cuarto mandato en Brasil."
+  },
+  {
+   "g": "barras",
+   "titulo": "Seis años en México y Venezuela, cuatro en Brasil, Argentina y Colombia",
+   "sub": "Duración del mandato presidencial en ocho países seleccionados, en años",
+   "fuente": "Constituciones de cada país",
+   "items": [
+    {
+     "n": "México",
+     "v": 6,
+     "t": "6",
+     "d": true,
+     "b": "mx"
+    },
+    {
+     "n": "Venezuela",
+     "v": 6,
+     "t": "6",
+     "d": true,
+     "b": "ve"
+    },
+    {
+     "n": "Perú",
+     "v": 5,
+     "t": "5",
+     "b": "pe"
+    },
+    {
+     "n": "Uruguay",
+     "v": 5,
+     "t": "5",
+     "b": "uy"
+    },
+    {
+     "n": "Paraguay",
+     "v": 5,
+     "t": "5",
+     "b": "py"
+    },
+    {
+     "n": "Brasil",
+     "v": 4,
+     "t": "4",
+     "b": "br"
+    },
+    {
+     "n": "Argentina",
+     "v": 4,
+     "t": "4",
+     "b": "ar"
+    },
+    {
+     "n": "Colombia",
+     "v": 4,
+     "t": "4",
+     "b": "co"
+    }
+   ]
+  },
+  {
+   "h": "Qué otros países llegaron a los seis años"
+  },
+  {
+   "p": "México y Venezuela no son los únicos. Nicaragua amplió el período presidencial de cinco a seis años con una reforma constitucional impulsada por Daniel Ortega. El Salvador aprobó el mismo cambio el 31 de julio de 2025, con 57 de los 60 votos de la Asamblea, y acortó el mandato actual de Nayib Bukele para volver a votar en 2027."
+  },
+  {
+   "h": "Quién puede volver a presentarse"
+  },
+  {
+   "li": "Prohibida: en México, Paraguay y Colombia, quien ya fue presidente no puede ser elegido otra vez. Colombia permitió la reelección inmediata desde 2005 y la eliminó en 2015."
+  },
+  {
+   "li": "Solo después de una pausa: Perú, Uruguay y Chile no admiten dos mandatos seguidos, pero sí volver más adelante."
+  },
+  {
+   "li": "Una seguida: Brasil y Argentina permiten dos mandatos consecutivos; para un tercero hay que dejar pasar un período."
+  },
+  {
+   "li": "Sin límite: Venezuela desde la enmienda de 2009, Nicaragua desde la reforma de 2014 y El Salvador desde 2025."
+  },
+  {
+   "p": "Por eso conviene mirar las dos reglas juntas. Un presidente mexicano gobierna seis años y no puede repetir; uno brasileño o argentino puede sumar ocho años seguidos con dos mandatos de cuatro."
+  },
+  {
+   "h": "Cómo llega Lula a su cuarto mandato"
+  },
+  {
+   "g": "tiempo",
+   "titulo": "Lula: cuatro elecciones ganadas en 24 años",
+   "sub": "Victorias presidenciales y próxima asunción",
+   "fuente": "ICL Notícias (elección de 2026) y Cámara de Diputados de Brasil (asunción)",
+   "items": [
+    {
+     "f": "2002",
+     "t": "Gana la presidencia por primera vez."
+    },
+    {
+     "f": "2006",
+     "t": "Es reelegido y completa dos mandatos seguidos."
+    },
+    {
+     "f": "2022",
+     "t": "Vuelve a ganar, 12 años después de dejar el cargo."
+    },
+    {
+     "f": "25 de octubre de 2026",
+     "t": "Vence en segunda vuelta al senador Flávio Bolsonaro (PL), 51,79 % a 48,21 % de los votos válidos."
+    },
+    {
+     "f": "5 de enero de 2027",
+     "t": "Asume en Brasilia."
+    }
+   ]
+  },
+  {
+   "p": "Es la primera asunción presidencial brasileña en esa fecha. Hasta ahora era el 1 de enero, pero una enmienda constitucional de 2021 la movió por la dificultad de organizar la ceremonia en el feriado de Año Nuevo."
+  },
+  {
+   "p": "Lula dijo que será su último mandato. Empieza con una economía que se contrajo 0,4 % en el tercer trimestre, la primera caída desde 2021, y sin que Estados Unidos haya reconocido su victoria."
+  },
+  {
+   "h": "Qué no dice la duración"
+  },
+  {
+   "p": "Los años de mandato no miden por sí solos el poder de un presidente. También pesan la reelección, la fuerza que tenga en el Congreso y los controles de la Justicia."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Cámara de Diputados de Brasil",
+   "titulo": "Lula assume seu quarto mandato em 5 de janeiro com festa na Esplanada dos Ministérios",
+   "url": "https://www.camara.leg.br/noticias/1332451-lula-assume-seu-quarto-mandato-em-5-de-janeiro-com-festa-na-esplanada-dos-ministerios",
+   "fecha": "29/12/2026"
+  },
+  {
+   "medio": "ICL Notícias (Folhapress)",
+   "titulo": "Lula toma posse para quarto mandato em 5 de janeiro de 2027; entenda mudança",
+   "url": "https://iclnoticias.com.br/lula-toma-posse-para-quarto-mandato/",
+   "fecha": "26/10/2026"
+  },
+  {
+   "medio": "O Povo",
+   "titulo": "Lula inicia último mandato em meio a desafios econômicos e tensões com Trump",
+   "url": "https://www.opovo.com.br/noticias/mundo/2026/12/29/lula-inicia-ultimo-mandato-em-meio-a-desafios-economicos-e-tensoes-com-trump.html",
+   "fecha": "29/12/2026"
+  },
+  {
+   "medio": "La Nación (Argentina)",
+   "titulo": "Qué países tienen reelección indefinida en América Latina",
+   "url": "https://www.lanacion.com.ar/el-mundo/que-paises-tienen-reeleccion-indefinida-en-america-latina-nid04082025/",
+   "fecha": "4/8/2025"
+  },
+  {
+   "medio": "El Peruano",
+   "titulo": "La reelección presidencial: una medida electoral recurrente en América Latina",
+   "url": "https://elperuano.pe/noticia/235586-la-reeleccion-presidencial-una-medida-electoral-recurrente-en-america-latina",
+   "fecha": "10/2/2024"
+  },
+  {
+   "medio": "El Colombiano (DW)",
+   "titulo": "Reelección presidencial en América Latina: ¿qué países la permiten y cuáles riesgos conlleva?",
+   "url": "https://www.elcolombiano.com/internacional/paises-en-america-latina-que-permiten-la-reeleccion-presidencial-GN18733104",
+   "fecha": "28/9/2022"
+  },
+  {
+   "medio": "Universidad de Georgetown, comparación de constituciones",
+   "titulo": "Periodo de mandato y reelección",
+   "url": "https://pdba.georgetown.edu/Comp/Ejecutivo/Presidencia/periodo.html"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhsHnF_jYZD/"
+}
