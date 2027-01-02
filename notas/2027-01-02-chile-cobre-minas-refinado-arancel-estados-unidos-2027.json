@@ -1,0 +1,180 @@
+{
+ "tipo": "placa",
+ "slug": "chile-cobre-minas-refinado-arancel-estados-unidos-2027",
+ "fecha": "2027-01-02",
+ "hora": "14:00",
+ "etiqueta": "Economía, Chile",
+ "titulo": "Chile saca el 23 % del cobre del mundo, pero refina cada vez menos: qué alcanza el arancel de EE. UU.",
+ "bajada": "Extrajo 5,3 millones de toneladas en 2025 y refinó 1,7 millones. El 15 % que Estados Unidos cobra desde el 1 de enero recae solo sobre el cobre ya refinado.",
+ "secciones": [
+  "economia"
+ ],
+ "regiones": [
+  "latam",
+  "africa",
+  "asia"
+ ],
+ "mapa": {
+  "paises": [
+   "CHL"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "23 %",
+   "texto": "del cobre de mina del mundo salió de Chile en 2025"
+  },
+  {
+   "valor": "15 %",
+   "texto": "arancel de EE. UU. al cobre refinado desde el 1 de enero de 2027"
+  },
+  {
+   "valor": "48 %",
+   "texto": "del cobre refinado del mundo sale de China"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Las minas de todo el mundo produjeron unos 23 millones de toneladas de cobre en 2025 y Chile aportó 5,3 millones, el 23 %, según estimaciones del Servicio Geológico de Estados Unidos (USGS). Es casi uno de cada cuatro kilos. Lo siguen la República Democrática del Congo, que duplicó su producción desde 2020, Perú y China."
+  },
+  {
+   "g": "barras",
+   "titulo": "Chile, lejos del resto en cobre de mina",
+   "sub": "Producción de cobre de mina en 2025, en millones de toneladas (estimación)",
+   "fuente": "USGS, Mineral Commodity Summaries 2026",
+   "items": [
+    {
+     "n": "Chile",
+     "v": 5.3,
+     "t": "5,3",
+     "d": true,
+     "b": "cl"
+    },
+    {
+     "n": "RD del Congo",
+     "v": 3.2,
+     "t": "3,2",
+     "b": "cd"
+    },
+    {
+     "n": "Perú",
+     "v": 2.7,
+     "t": "2,7",
+     "b": "pe"
+    },
+    {
+     "n": "China",
+     "v": 1.8,
+     "t": "1,8",
+     "b": "cn"
+    },
+    {
+     "n": "Rusia",
+     "v": 1.3,
+     "t": "1,3",
+     "b": "ru"
+    }
+   ]
+  },
+  {
+   "h": "Extraer no es refinar"
+  },
+  {
+   "p": "El ranking mide el cobre que sale de las minas. Para llegar a la industria, ese mineral tiene que fundirse y refinarse, y ahí el orden cambia: China procesó unos 14 millones de toneladas en 2025, cerca del 48 % del total mundial. Chile refinó 1,7 millones, menos que la República Democrática del Congo, con 2,8 millones."
+  },
+  {
+   "g": "columnas",
+   "titulo": "Chile refina cada vez menos cobre",
+   "sub": "Producción de cobre refinado en Chile, en millones de toneladas",
+   "fuente": "USGS, citado por MeltValue y Geography Worlds",
+   "items": [
+    {
+     "n": "2020",
+     "v": 2.33,
+     "t": "2,33"
+    },
+    {
+     "n": "2024",
+     "v": 1.94,
+     "t": "1,94"
+    },
+    {
+     "n": "2025 (estimado)",
+     "v": 1.7,
+     "t": "1,7",
+     "d": true
+    }
+   ]
+  },
+  {
+   "p": "La baja es del 27 % en cinco años."
+  },
+  {
+   "h": "Qué alcanza el arancel de Estados Unidos"
+  },
+  {
+   "p": "Desde el 1 de enero de 2027, Estados Unidos cobra un 15 % a las importaciones de cobre refinado, y la tasa subirá al 30 % en enero de 2028. Los minerales, los concentrados y la chatarra quedaron afuera. La medida toca así la parte más elaborada de las ventas chilenas: los cátodos, que son las planchas de cobre ya refinado."
+  },
+  {
+   "p": "En 2025, Chile exportó cátodos a Estados Unidos por 7.800 millones de dólares, el 48 % de todos los que vendió al exterior, según el Consejo Minero. Hasta ahora entraban sin arancel."
+  },
+  {
+   "h": "Qué dice el Gobierno chileno"
+  },
+  {
+   "p": "El ministro de Minería, Daniel Mas, llamó a la calma y dijo que “va a venir una negociación probablemente”. La Cancillería sostiene que la decisión no está dirigida contra Chile y anunció que planteará sus preocupaciones a Washington. La norma permite suspender o modificar el cobro a los países que cierren acuerdos comerciales con Estados Unidos."
+  },
+  {
+   "h": "Qué falta saber"
+  },
+  {
+   "p": "Todavía no hay un calendario formal de negociación. La Comisión Chilena del Cobre (Cochilco) señala que el arancel lo pagarán en un primer momento los importadores estadounidenses y no espera un efecto directo sobre la producción de las minas. Las cifras de 2025 son estimaciones y pueden corregirse: Cochilco calcula para Chile una producción algo mayor, de 5,4 millones de toneladas."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "MeltValue (datos del USGS)",
+   "titulo": "Copper Production by Country: 2025 Mine and Refinery Ranking",
+   "url": "https://meltvalue.com/copper-production-by-country",
+   "fecha": "8/12/2026"
+  },
+  {
+   "medio": "BusinessStats (datos del USGS y Cochilco)",
+   "titulo": "Which Countries Mine the Most Copper, and Who Holds the Reserves?",
+   "url": "https://businesstats.com/copper-production-by-country/",
+   "fecha": "14/12/2026"
+  },
+  {
+   "medio": "Geography Worlds (datos del USGS)",
+   "titulo": "Which Countries Produce the Most Copper? Chile Digs It, China Refines It",
+   "url": "https://geographyworlds.com/blog/countries-that-produce-the-most-copper/",
+   "fecha": "4/11/2026"
+  },
+  {
+   "medio": "CNN Chile",
+   "titulo": "Arancel al cobre refinado comenzó a regir en EEUU: Gobierno chileno evalúa negociar con Washington",
+   "url": "https://www.cnnchile.com/pais/arancel-al-cobre-refinado-comenzo-a-regir-en-eeuu-gobierno-chileno-evalua-negociar-con-washington/",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "Emol",
+   "titulo": "Mas llama a la calma tras arancel de 15% al cobre y anticipa \"una negociación\" con EE.UU.",
+   "url": "https://www.emol.com/noticias/Economia/2027/01/01/1221533/mineria-daniel-mas-arancel-15.html",
+   "fecha": "1/1/2027"
+  },
+  {
+   "medio": "BioBioChile",
+   "titulo": "Gobierno dice que resguardará los intereses de los exportadores chilenos ante nuevo arancel al cobre",
+   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/31/gobierno-dice-que-resguardara-los-intereses-de-los-exportadores-chilenos-ante-nuevo-arancel-al-cobre.shtml",
+   "fecha": "31/12/2026"
+  },
+  {
+   "medio": "REDIMIN",
+   "titulo": "Chile abre camino a una negociación con Estados Unidos tras la entrada en vigor del arancel al cobre",
+   "url": "https://www.redimin.cl/chile-abre-camino-a-una-negociacion-con-estados-unidos-tras-la-entrada-en-vigor-del-arancel-al-cobre",
+   "fecha": "2/1/2027"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhsHio3Ddd5/"
+}
