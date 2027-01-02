@@ -1,0 +1,212 @@
+{
+ "tipo": "placa",
+ "slug": "jornada-laboral-america-latina-2027-mexico-46-horas",
+ "fecha": "2027-01-02",
+ "hora": "11:30",
+ "etiqueta": "Sociedad, América Latina",
+ "titulo": "Jornada laboral 2027: México baja a 46 horas por semana, pero Argentina y Perú siguen en 48",
+ "bajada": "Brasil, Colombia y Chile ya están en 42 horas, y Ecuador, en 40. México hará un recorte de dos horas por año hasta 2030, sin baja de salarios.",
+ "secciones": [
+  "sociedad",
+  "economia"
+ ],
+ "regiones": [
+  "latam"
+ ],
+ "mapa": {
+  "paises": [
+   "MEX",
+   "ARG",
+   "PER"
+  ]
+ },
+ "datos": [
+  {
+   "valor": "46 h",
+   "texto": "por semana: nuevo máximo legal en México desde el 1 de enero"
+  },
+  {
+   "valor": "40 h",
+   "texto": "meta de México para 2030"
+  },
+  {
+   "valor": "48 h",
+   "texto": "siguen vigentes en Argentina y Perú"
+  }
+ ],
+ "cuerpo": [
+  {
+   "p": "Desde el 1 de enero de 2027, la jornada máxima legal en México bajó de 48 a 46 horas semanales. Es el primer paso de una reforma constitucional publicada el 3 de marzo de 2026, que recorta dos horas por año hasta llegar a 40 en 2030. La norma prohíbe usar el cambio para bajar sueldos o prestaciones."
+  },
+  {
+   "p": "Aun con el recorte, México permite más horas que Brasil, Colombia, Chile y Ecuador. Argentina y Perú conservan el tope de 48, el más alto de los siete países comparados."
+  },
+  {
+   "g": "barras",
+   "titulo": "Argentina y Perú tienen la jornada legal más larga",
+   "sub": "Jornada máxima legal por semana, en horas, enero de 2027, países seleccionados",
+   "fuente": "Leyes laborales de cada país, según los medios citados al pie",
+   "items": [
+    {
+     "n": "Argentina",
+     "v": 48,
+     "t": "48",
+     "b": "ar"
+    },
+    {
+     "n": "Perú",
+     "v": 48,
+     "t": "48",
+     "b": "pe"
+    },
+    {
+     "n": "México",
+     "v": 46,
+     "t": "46",
+     "b": "mx",
+     "d": true
+    },
+    {
+     "n": "Brasil",
+     "v": 42,
+     "t": "42",
+     "b": "br"
+    },
+    {
+     "n": "Colombia",
+     "v": 42,
+     "t": "42",
+     "b": "co"
+    },
+    {
+     "n": "Chile",
+     "v": 42,
+     "t": "42",
+     "b": "cl"
+    },
+    {
+     "n": "Ecuador",
+     "v": 40,
+     "t": "40",
+     "b": "ec"
+    }
+   ]
+  },
+  {
+   "h": "Quiénes ya recortaron"
+  },
+  {
+   "li": "Brasil pasó de 44 a 42 horas el 16 de diciembre de 2026, con dos días de descanso pagos por semana. Bajará a 40 el 16 de diciembre de 2027."
+  },
+  {
+   "li": "Colombia llegó a 42 horas el 15 de julio de 2026, último paso de la Ley 2101 de 2021, que partió de 48."
+  },
+  {
+   "li": "Chile bajó a 42 horas el 26 de abril de 2026 por la Ley 21.561 y llegará a 40 en abril de 2028."
+  },
+  {
+   "li": "Ecuador ya tenía una jornada de 40 horas, repartida en cinco días."
+  },
+  {
+   "h": "Cómo sigue el calendario en México"
+  },
+  {
+   "g": "columnas",
+   "titulo": "México recorta dos horas por año hasta 2030",
+   "sub": "Jornada máxima legal por semana en México, en horas",
+   "fuente": "Reforma constitucional del 3 de marzo de 2026",
+   "items": [
+    {
+     "n": "2026",
+     "v": 48,
+     "t": "48"
+    },
+    {
+     "n": "2027",
+     "v": 46,
+     "t": "46",
+     "d": true
+    },
+    {
+     "n": "2028",
+     "v": 44,
+     "t": "44"
+    },
+    {
+     "n": "2029",
+     "v": 42,
+     "t": "42"
+    },
+    {
+     "n": "2030",
+     "v": 40,
+     "t": "40"
+    }
+   ]
+  },
+  {
+   "p": "El Gobierno mexicano estima que la reforma beneficia a más de 13 millones de personas. Rige para el sector privado. No suma un segundo día de descanso obligatorio: la ley sigue exigiendo uno por cada seis trabajados."
+  },
+  {
+   "p": "Las empresas de más de 250 empleados deberán registrar los horarios de forma electrónica desde el 1 de mayo de 2027. Las medianas y las pequeñas tendrán plazo hasta 2029 y 2030, y las de hasta diez empleados quedan exceptuadas."
+  },
+  {
+   "h": "Qué pasa en Argentina"
+  },
+  {
+   "p": "La reforma laboral publicada en marzo de 2026 (Ley 27.802) mantuvo como regla general las 48 horas semanales, pero habilitó los bancos de horas, que permiten compensar jornadas más largas con otras más cortas."
+  },
+  {
+   "h": "Qué mide y qué no"
+  },
+  {
+   "p": "La comparación muestra el máximo que fija la ley para la jornada ordinaria, no las horas que la gente trabaja de verdad. No incluye las horas extra ni los regímenes especiales por sector, y quienes tienen un empleo informal suelen quedar fuera de esos límites."
+  }
+ ],
+ "fuentes": [
+  {
+   "medio": "Infobae México",
+   "titulo": "Jornada laboral de 46 horas: cómo aplicarán el recorte de 2 horas en tu turno",
+   "url": "https://www.infobae.com/mexico/2026/12/29/jornada-laboral-de-46-horas-como-aplicaran-el-recorte-de-2-horas-en-tu-turno/",
+   "fecha": "29/12/2026"
+  },
+  {
+   "medio": "H&CO",
+   "titulo": "Reforma laboral 2027 México: ajustes que entran en vigor en enero",
+   "url": "https://www.hco.com/es/insights/reforma-laboral-2027-mexico-ajustes-que-entran-en-vigor-en-enero",
+   "fecha": "23/12/2026"
+  },
+  {
+   "medio": "InfoMoney",
+   "titulo": "Fim da escala 6×1: o que muda na jornada de trabalho em 2027",
+   "url": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/",
+   "fecha": "02/01/2027"
+  },
+  {
+   "medio": "Gazeta do Povo",
+   "titulo": "Escala 5×2 começa nesta quarta-feira. Veja o que muda nos salários, folgas e horas extras",
+   "url": "https://www.gazetadopovo.com.br/economia/fim-escala-6x1-16-12-2026-o-que-voce-precisa-saber/",
+   "fecha": "15/12/2026"
+  },
+  {
+   "medio": "El Imparcial",
+   "titulo": "Así quedan las jornadas laborales en América Latina con Colombia en 42 horas, Chile rumbo a 40 y México a la espera de iniciar su reducción gradual",
+   "url": "https://www.elimparcial.com/mexico/2026/07/17/asi-quedan-las-jornadas-laborales-en-america-latina-con-colombia-en-42-horas-chile-rumbo-a-40-y-mexico-a-la-espera-de-iniciar-su-reduccion-gradual/",
+   "fecha": "16/07/2026"
+  },
+  {
+   "medio": "La FM",
+   "titulo": "¿Qué países de América Latina tienen una jornada laboral de 40 horas?",
+   "url": "https://www.lafm.com.co/sociedad/jornada-laboral-40-horas-america-latina-405311",
+   "fecha": "17/07/2026"
+  },
+  {
+   "medio": "BBC News Mundo (Teletica)",
+   "titulo": "¿Cómo se compara la semana laboral de 40 horas aprobada en México con América Latina?",
+   "url": "https://www.teletica.com/bbc-news-mundo/como-se-compara-la-semana-laboral-de-40-horas-aprobada-en-mexico-con-america-latina_403014",
+   "fecha": "26/02/2026"
+  }
+ ],
+ "publicada": true,
+ "instagram": "https://www.instagram.com/p/DhsHg7fl-M5/"
+}
